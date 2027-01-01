@@ -1,0 +1,316 @@
+[
+ {
+  "page": 17,
+  "n_rows": 14,
+  "header": [
+   [
+    "",
+    "",
+    "MM Group",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "p-"
+   ],
+   [
+    "Variable",
+    "Device Group",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "MM Group",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "p-"
+   ],
+   [
+    "Variable",
+    "Device Group",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "valuea"
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "b Age, years",
+    "N=492 45.7 (9.7) 46.7 [18.1, 61.0]",
+    "N=476 46.2 (10.0) 47.6 [18.4, 60.9]",
+    "0.491"
+   ],
+   [
+    "Time from stroke to randomization, days",
+    "N=499 130 (70) 117 [10, 277]",
+    "N=481 130 (69) 121 [10, 286]",
+    "0.891"
+   ],
+   [
+    "Sex, male",
+    "268/499 (53.7%)",
+    "268/481 (55.7%)",
+    "0.564"
+   ],
+   [
+    "Previous myocardial infarction",
+    "5/499 (1.0%)",
+    "2/481 (0.4%)",
+    "0.452"
+   ],
+   [
+    "Previous transient ischemic attack",
+    "58/499 (11.6%)",
+    "61/481 (12.7%)",
+    "0.626"
+   ],
+   [
+    "Stroke prior to qualifying cryptogenic stroke",
+    "53/499 (10.6%)",
+    "51/481 (10.6%)",
+    "1.000"
+   ],
+   [
+    "Substantial Shunt at Rest or Valsalvac",
+    "247/499 (49.5%)",
+    "231/481 (48.0%)",
+    "0.655"
+   ],
+   [
+    "Atrial septal aneurysmd",
+    "180/499 (36.1%)",
+    "170/481 (35.3%)",
+    "0.842"
+   ]
+  ]
+ },
+ {
+  "page": 18,
+  "n_rows": 11,
+  "header": [
+   [
+    "Variable",
+    "",
+    "Device Group",
+    "",
+    "",
+    "MM Group",
+    "",
+    "p-valuea"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Current Smoker",
+    "75/499 (15.0%)",
+    "",
+    "",
+    "55/481 (11.4%)",
+    "",
+    "",
+    "0.109"
+   ]
+  ],
+  "rows": [
+   [
+    "Variable",
+    "",
+    "Device Group",
+    "",
+    "",
+    "MM Group",
+    "",
+    "p-valuea"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Current Smoker",
+    "75/499 (15.0%)",
+    "",
+    "",
+    "55/481 (11.4%)",
+    "",
+    "",
+    "0.109"
+   ],
+   [
+    "Former smoker",
+    "134/499 (26.9%)",
+    "",
+    "",
+    "143/481 (29.7%)",
+    "",
+    "",
+    "0.322"
+   ],
+   [
+    "Diabetes mellitus",
+    "33/499 (6.6%)",
+    "",
+    "",
+    "41/481 (8.5%)",
+    "",
+    "",
+    "0.278"
+   ],
+   [
+    "Hypercholesterolemia",
+    "196/499 (39.3%)",
+    "",
+    "",
+    "195/481 (40.5%)",
+    "",
+    "",
+    "0.696"
+   ],
+   [
+    "Hypertension",
+    "160/499 (32.1%)",
+    "",
+    "",
+    "153/481 (31.8%)",
+    "",
+    "",
+    "0.945"
+   ],
+   [
+    "Atrial fibrillation",
+    "0/453 (0.0%)",
+    "",
+    "",
+    "1/442 (0.2%)",
+    "",
+    "",
+    "0.494"
+   ],
+   [
+    "Birth control/HRT",
+    "41/499 (8.2%)",
+    "",
+    "",
+    "51/481 (10.6%)",
+    "",
+    "",
+    "0.228"
+   ],
+   [
+    "Migraine",
+    "195/499 (39.1%)",
+    "",
+    "",
+    "186/481 (38.7%)",
+    "",
+    "",
+    "0.948"
+   ],
+   [
+    "Other risk factor",
+    "37/456 (8.1%)",
+    "",
+    "",
+    "40/443 (9.0%)",
+    "",
+    "",
+    "0.636"
+   ]
+  ]
+ },
+ {
+  "page": 18,
+  "n_rows": 9,
+  "header": [
+   [
+    "Cause of Death",
+    "Subjects"
+   ],
+   [
+    "Device Subjects (n=6)1",
+    ""
+   ],
+   [
+    "Cancer",
+    "2"
+   ]
+  ],
+  "rows": [
+   [
+    "Cause of Death",
+    "Subjects"
+   ],
+   [
+    "Device Subjects (n=6)1",
+    ""
+   ],
+   [
+    "Cancer",
+    "2"
+   ],
+   [
+    "Respiratory failure as a result of acute",
+    "1"
+   ],
+   [
+    "stroke/intracerebral hemorrhage",
+    ""
+   ],
+   [
+    "Pulmonary embolism",
+    "1"
+   ],
+   [
+    "Drug overdose (non-study medication)",
+    "1"
+   ],
+   [
+    "Asystole as a result of coronary artery disease",
+    "1"
+   ],
+   [
+    "MM Subjects (N=10)",
+    ""
+   ]
+  ]
+ }
+]

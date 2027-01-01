@@ -1,0 +1,1165 @@
+[
+ {
+  "page": 10,
+  "n_rows": 12,
+  "header": [
+   [
+    "",
+    "Order",
+    "",
+    "",
+    "Secondary Endpoint",
+    "",
+    "",
+    "Alternative Hypothesis",
+    ""
+   ],
+   [
+    "#1",
+    "",
+    "",
+    "Proportion of MR severity \u2264 2+ at 12 months",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "#2",
+    "",
+    "",
+    "All-cause mortality at 12 months",
+    "",
+    "",
+    "A D C",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Order",
+    "",
+    "",
+    "Secondary Endpoint",
+    "",
+    "",
+    "Alternative Hypothesis",
+    ""
+   ],
+   [
+    "#1",
+    "",
+    "",
+    "Proportion of MR severity \u2264 2+ at 12 months",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "#2",
+    "",
+    "",
+    "All-cause mortality at 12 months",
+    "",
+    "",
+    "A D C",
+    "",
+    ""
+   ],
+   [
+    "#3",
+    "",
+    "",
+    "Hierarchical composite of all-cause mortality and recurrent HF hospitalization (analyzed when the last subject completes 12 months of follow-up)",
+    "",
+    "",
+    "\ud835\udc3b\ud835\udc3b : \ud835\udc43\ud835\udc43 \u2212 \ud835\udc43\ud835\udc43 \u2260 0 Either rate of death or \ud835\udc3b\ud835\udc3bA: \ud835\udc3b\ud835\udc3b\ud835\udc45\ud835\udc45 < 1.5 rate of recurrent HF \ud835\udc3b\ud835\udc3bho A s:p italization is lower in the Device group compared to the Control group.",
+    "",
+    ""
+   ],
+   [
+    "#4",
+    "",
+    "",
+    "Change in quality of life (QoL) at 12 months from baseline, as measured by the Kansas City Cardiomyopathy Questionnaire (KCCQ)",
+    "",
+    "",
+    "\ud835\udc3b\ud835\udc3bA: \ud835\udf07\ud835\udf07D \u2212 \ud835\udf07\ud835\udf07C \u2260 0",
+    "",
+    ""
+   ],
+   [
+    "#5",
+    "",
+    "",
+    "Change in distance walked on the 6 Minute Walk Test (6MWT distance or 6MWD) at 12 months over baseline",
+    "",
+    "",
+    "\ud835\udc3b\ud835\udc3bA: \ud835\udf07\ud835\udf07D \u2212 \ud835\udf07\ud835\udf07C \u2260 0",
+    "",
+    ""
+   ],
+   [
+    "#6",
+    "",
+    "",
+    "Recurrent hospitalizations - all-cause (analyzed when the last subject completes 12 months of follow-up)",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "#7",
+    "",
+    "",
+    "Proportion of New York Heart Association (NYHA) Functional Class I/II at 12 months",
+    "",
+    "",
+    "\ud835\udc3b\ud835\udc3bA: \ud835\udc45\ud835\udc45\ud835\udc45\ud835\udc45\ud835\udc45\ud835\udc45 \u2260 0",
+    "",
+    ""
+   ],
+   [
+    "#8",
+    "",
+    "",
+    "Change in Left Ventricular End Diastolic Volume (LVEDV) at 12 months over baseline",
+    "",
+    "",
+    "\ud835\udc3b\ud835\udc3bA: \ud835\udc43\ud835\udc43D \u2212 \ud835\udc43\ud835\udc43C \u2260 0",
+    "",
+    ""
+   ],
+   [
+    "#9",
+    "",
+    "",
+    "All-cause mortality at 24 months",
+    "",
+    "",
+    "\ud835\udc3b\ud835\udc3bA: \ud835\udf07\ud835\udf07D \u2212 \ud835\udf07\ud835\udf07C \u2260 0",
+    "",
+    ""
+   ],
+   [
+    "#10",
+    "",
+    "",
+    "Freedom from all-cause mortality, stroke, myocardial infarction, or non-elective cardiovascular surgery for device related complications in the MitraClip group at 30 days",
+    "",
+    "",
+    "\ud835\udc3b\ud835\udc3bA: \ud835\udc3b\ud835\udc3b\ud835\udc45\ud835\udc45 \u2260 1 \ud835\udc3b\ud835\udc3bA: \ud835\udc43\ud835\udc43\ud835\udc37\ud835\udc37(30) > 0.80",
+    "",
+    ""
+   ],
+   [
+    "P: proportion; \u03bc: mean. HR: hazard ratio; RRR: relative risk reduction. Subscript D: Device; Subscript C: Control.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 11,
+  "n_rows": 7,
+  "header": [
+   [
+    "Analysis Population",
+    "Definition",
+    "",
+    "Number of Patients",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "Device",
+    "",
+    "",
+    "Control",
+    ""
+   ],
+   [
+    "Intention-to-Treat (ITT)",
+    "All randomized subjects",
+    "302",
+    "",
+    "",
+    "312",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Analysis Population",
+    "Definition",
+    "",
+    "Number of Patients",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "Device",
+    "",
+    "",
+    "Control",
+    ""
+   ],
+   [
+    "Intention-to-Treat (ITT)",
+    "All randomized subjects",
+    "302",
+    "",
+    "",
+    "312",
+    "",
+    ""
+   ],
+   [
+    "As Treated (AT)",
+    "Randomized subjects who received the treatment as randomized",
+    "294",
+    "",
+    "",
+    "320",
+    "",
+    ""
+   ],
+   [
+    "Per Protocol (PP)",
+    "Subjects who met major inclusion and none of the major exclusion criteria and received the treatment as randomized",
+    "270",
+    "",
+    "",
+    "289",
+    "",
+    ""
+   ],
+   [
+    "Safety Analysis (SA)",
+    "All ITT subjects in the Device group with an attempted implant procedure*",
+    "293",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "*Attempted implant procedure is defined as administration of anesthesia for the MitraClip procedure.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 13,
+  "n_rows": 26,
+  "header": [
+   [
+    "",
+    "Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "Device (N=302)",
+    "Control",
+    "P-Value\u2020"
+   ],
+   [
+    "",
+    "",
+    "(N=312)",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "Device (N=302)",
+    "Control",
+    "P-Value\u2020"
+   ],
+   [
+    "",
+    "",
+    "(N=312)",
+    ""
+   ],
+   [
+    "Age at Registration (year)",
+    "71.7 \u00b1 11.8 (302)",
+    "72.8 \u00b1 10.5 (312)",
+    "0.2186"
+   ],
+   [
+    "Male",
+    "66.6% (201/302)",
+    "61.5% (192/312)",
+    "0.1953"
+   ],
+   [
+    "Race/Ethnicity",
+    "",
+    "",
+    ""
+   ],
+   [
+    "White or Caucasian",
+    "74.5% (225/302)",
+    "74.4% (232/312)",
+    "0.9673"
+   ],
+   [
+    "Non-white",
+    "25.5% (77/302)",
+    "25.6% (80/312)",
+    ""
+   ],
+   [
+    "Height (cm)",
+    "170.8 \u00b1 10.4 (301)",
+    "169.9 \u00b1 10.8 (306)",
+    "0.2500"
+   ],
+   [
+    "Weight (kg)",
+    "78.8 \u00b1 17.2 (301)",
+    "78.4 \u00b1 20.1 (307)",
+    "0.8002"
+   ],
+   [
+    "Body Mass Index (kg/m2)",
+    "27.0 \u00b1 5.8 (300)",
+    "27.1 \u00b1 5.9 (305)",
+    "0.9880"
+   ],
+   [
+    "Serum Creatinine (mg/dL)",
+    "1.8 \u00b1 1.2 (300)",
+    "1.8 \u00b1 1.4 (306)",
+    "0.8362"
+   ],
+   [
+    "Creatinine Clearance (mL/min)",
+    "50.9 \u00b1 28.5 (299)",
+    "47.8 \u00b1 25.0 (302)",
+    "0.1552"
+   ],
+   [
+    "Creatinine Clearance \u2264 60 mL/min",
+    "71.6% (214/299)",
+    "75.2% (227/302)",
+    "0.3189"
+   ],
+   [
+    "BNP (pg/mL)",
+    "1014.8 \u00b1 1086.0 (208)",
+    "1017.1 \u00b1 1212.8 (209)",
+    "0.9833"
+   ],
+   [
+    "NT-proBNP (pg/mL)",
+    "5174.3 \u00b1 6566.6 (74)",
+    "5943.9 \u00b1 8437.6 (85)",
+    "0.5194"
+   ],
+   [
+    "Elevated BNP or NT-proBNP prior to Enrollment",
+    "93.4% (267/286)",
+    "93.1% (282/303)",
+    "0.8898"
+   ],
+   [
+    "Extremely High Risk for MV Surgery",
+    "68.6% (205/299)",
+    "69.9% (218/312)",
+    "0.7258"
+   ],
+   [
+    "KCCQ Overall Summary Score",
+    "53.2 \u00b1 22.8 (302)",
+    "51.6 \u00b1 23.3 (309)",
+    "0.3907"
+   ],
+   [
+    "Six Minute Walk Test Distance (meters)",
+    "249.6 \u00b1 123.8 (296)",
+    "234.5 \u00b1 123.5 (305)",
+    "0.1359"
+   ],
+   [
+    "NYHA Functional Class",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Class I",
+    "0.3% (1/302)",
+    "0.0% (0/311)",
+    "0.4927"
+   ],
+   [
+    "Class II",
+    "42.7% (129/302)",
+    "35.4% (110/311)",
+    "0.0623"
+   ],
+   [
+    "Class III",
+    "51.0% (154/302)",
+    "54.0% (168/311)",
+    "0.4532"
+   ],
+   [
+    "Class IV",
+    "6.0% (18/302)",
+    "10.6% (33/311)",
+    "0.0371"
+   ],
+   [
+    "SF-36 Quality of Life Physical Component Score",
+    "33.0 \u00b1 9.1 (299)",
+    "32.6 \u00b1 10.0 (308)",
+    "0.6336"
+   ]
+  ]
+ },
+ {
+  "page": 14,
+  "n_rows": 32,
+  "header": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "P-Value\u2020"
+   ],
+   [
+    "",
+    "Device (N=302)",
+    "Control",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "P-Value\u2020"
+   ],
+   [
+    "",
+    "Device (N=302)",
+    "Control",
+    ""
+   ],
+   [
+    "",
+    "",
+    "(N=312)",
+    ""
+   ],
+   [
+    "SF-36 Quality of Life Mental Component Score",
+    "46.7 \u00b1 12.7 (299)",
+    "45.3 \u00b1 13.0 (308)",
+    "0.1883"
+   ],
+   [
+    "Cardiovascular Event History",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Ischemic Cardiomyopathy",
+    "60.9% (184/302)",
+    "60.6% (189/312)",
+    "0.9292"
+   ],
+   [
+    "Non-Ischemic Cardiomyopathy",
+    "39.1% (118/302)",
+    "39.4% (123/312)",
+    ""
+   ],
+   [
+    "Prior TIA",
+    "8.6% (26/302)",
+    "5.4% (17/312)",
+    "0.1250"
+   ],
+   [
+    "Prior Stroke",
+    "12.3% (37/302)",
+    "11.2% (35/312)",
+    "0.6906"
+   ],
+   [
+    "Prior Stroke or TIA",
+    "18.5% (56/302)",
+    "15.7% (49/312)",
+    "0.3505"
+   ],
+   [
+    "Prior Myocardial Infarction",
+    "51.7% (156/302)",
+    "51.3% (160/312)",
+    "0.9262"
+   ],
+   [
+    "Coronary Artery Disease (CAD)",
+    "72.2% (218/302)",
+    "73.1% (228/312)",
+    "0.8044"
+   ],
+   [
+    "Hypertension",
+    "80.5% (243/302)",
+    "80.4% (251/312)",
+    "0.9963"
+   ],
+   [
+    "Hypercholesterolemia",
+    "55.0% (166/302)",
+    "52.2% (163/312)",
+    "0.4988"
+   ],
+   [
+    "Angina",
+    "16.9% (51/302)",
+    "23.4% (73/312)",
+    "0.0446"
+   ],
+   [
+    "Chronic Obstructive Pulmonary Disease",
+    "23.5% (71/302)",
+    "23.1% (72/312)",
+    "0.8990"
+   ],
+   [
+    "Arrhythmia Event History",
+    "66.6% (201/302)",
+    "64.4% (201/312)",
+    "0.5783"
+   ],
+   [
+    "Ventricular Fibrillation",
+    "5.6% (17/302)",
+    "8.0% (25/312)",
+    "0.2421"
+   ],
+   [
+    "Ventricular Flutter",
+    "0.0% (0/302)",
+    "0.0% (0/312)",
+    "1.0000"
+   ],
+   [
+    "Ventricular Tachycardia",
+    "24.8% (75/302)",
+    "22.4% (70/312)",
+    "0.4842"
+   ],
+   [
+    "Atrial Flutter",
+    "10.3% (31/302)",
+    "10.9% (34/312)",
+    "0.7990"
+   ],
+   [
+    "Atrial Fibrillation",
+    "55.6% (168/302)",
+    "51.0% (159/312)",
+    "0.2465"
+   ],
+   [
+    "Atrial Fibrillation or Flutter",
+    "57.3% (173/302)",
+    "53.2% (166/312)",
+    "0.3095"
+   ],
+   [
+    "Any Hospitalization 12 months prior to enrollment",
+    "67.5% (204/302)",
+    "65.1% (203/312)",
+    "0.5148"
+   ],
+   [
+    "Heart Failure",
+    "58.3% (176/302)",
+    "56.1% (175/312)",
+    "0.5838"
+   ],
+   [
+    "Other-Cardiovascular",
+    "11.6% (35/302)",
+    "9.3% (29/312)",
+    "0.3523"
+   ],
+   [
+    "Non-Cardiovascular",
+    "7.9% (24/302)",
+    "7.1% (22/312)",
+    "0.6734"
+   ],
+   [
+    "Co-morbidity",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Diabetes",
+    "35.1% (106/302)",
+    "39.4% (123/312)",
+    "0.2680"
+   ],
+   [
+    "Peripheral Vascular Disease",
+    "17.2% (52/302)",
+    "18.3% (57/312)",
+    "0.7334"
+   ],
+   [
+    "Renal Disease",
+    "57.0% (172/302)",
+    "56.7% (177/312)",
+    "0.9555"
+   ]
+  ]
+ },
+ {
+  "page": 15,
+  "n_rows": 33,
+  "header": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "P-Value\u2020"
+   ],
+   [
+    "",
+    "Device (N=302)",
+    "Control",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "P-Value\u2020"
+   ],
+   [
+    "",
+    "Device (N=302)",
+    "Control",
+    ""
+   ],
+   [
+    "",
+    "",
+    "(N=312)",
+    ""
+   ],
+   [
+    "History of Anemia",
+    "22.5% (68/302)",
+    "24.4% (76/312)",
+    "0.5901"
+   ],
+   [
+    "History of Major Bleeds or Bleeding Disorder",
+    "7.6% (23/302)",
+    "7.1% (22/312)",
+    "0.7884"
+   ],
+   [
+    "STS Replacement Score (%)",
+    "7.8 \u00b1 5.5 (302)",
+    "8.5 \u00b1 6.2 (312)",
+    "0.1565"
+   ],
+   [
+    "STS Repair Score (%)",
+    "5.6 \u00b1 5.6 (302)",
+    "6.0 \u00b1 5.4 (312)",
+    "0.3939"
+   ],
+   [
+    "Prior Cardiac Interventions",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Coronary Artery Bypass Craft (CABG)",
+    "40.1% (121/302)",
+    "40.4% (126/312)",
+    "0.9359"
+   ],
+   [
+    "PTCA/Stents/Atherectomy",
+    "43.0% (130/302)",
+    "49.0% (153/312)",
+    "0.1364"
+   ],
+   [
+    "Device Implantation",
+    "",
+    "",
+    ""
+   ],
+   [
+    "None",
+    "33.1% (100/302)",
+    "33.0% (103/312)",
+    "0.9790"
+   ],
+   [
+    "ICD",
+    "30.1% (91/302)",
+    "32.4% (101/312)",
+    "0.5496"
+   ],
+   [
+    "CRT-P",
+    "1.7% (5/302)",
+    "1.9% (6/312)",
+    "0.8028"
+   ],
+   [
+    "CRT-D",
+    "36.4% (110/302)",
+    "33.0% (103/312)",
+    "0.3747"
+   ],
+   [
+    "Pacemaker",
+    "6.0% (18/302)",
+    "8.0% (25/312)",
+    "0.3191"
+   ],
+   [
+    "Defibrillator (ICD or CRT-D)",
+    "62.6% (189/302)",
+    "61.5% (192/312)",
+    "0.7898"
+   ],
+   [
+    "Resynchronization (CRT-D or CRT-P)",
+    "38.1% (115/302)",
+    "34.9% (109/312)",
+    "0.4185"
+   ],
+   [
+    "Pacing (CRT-P or Pacemaker)",
+    "7.3% (22/302)",
+    "9.9% (31/312)",
+    "0.2422"
+   ],
+   [
+    "Prior Cardiac Valve Interventions",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Aortic Valve Intervention",
+    "3.3% (10/302)",
+    "4.5% (14/312)",
+    "0.4523"
+   ],
+   [
+    "Pulmonic Valve Intervention",
+    "0.0% (0/302)",
+    "0.0% (0/312)",
+    "1.0000"
+   ],
+   [
+    "Tricuspid Valve Intervention",
+    "0.0% (0/302)",
+    "0.0% (0/312)",
+    "1.0000"
+   ],
+   [
+    "Mitral Valve Intervention",
+    "0.3% (1/302)",
+    "0.0% (0/312)",
+    "0.4919"
+   ],
+   [
+    "Echocardiographic Core Laboratory Measures",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Mitral regurgitation severity",
+    "",
+    "",
+    ""
+   ],
+   [
+    "3+: Moderate-to-Severe",
+    "49.0% (148/302)",
+    "55.3% (172/311)",
+    "0.1186"
+   ],
+   [
+    "4+: Severe",
+    "51.0% (154/302)",
+    "44.7% (139/311)",
+    ""
+   ],
+   [
+    "Effective Regurgitant Orifice Area (EROA, cm2)",
+    "0.41 \u00b1 0.15 (289)",
+    "0.40 \u00b1 0.15 (302)",
+    "0.4203"
+   ],
+   [
+    "Left Ventricular Ejection Fraction (LVEF, %)",
+    "31.3 \u00b1 9.1 (281)",
+    "31.3 \u00b1 9.6 (294)",
+    "0.9717"
+   ],
+   [
+    "\u2264 40 %",
+    "82.2% (231/281)",
+    "82.0% (241/294)",
+    "0.9418"
+   ],
+   [
+    "Left Ventricular End Systolic Dimension (LVESD, cm)",
+    "5.3 \u00b1 0.9 (301)",
+    "5.3 \u00b1 0.9 (306)",
+    "0.8172"
+   ]
+  ]
+ },
+ {
+  "page": 16,
+  "n_rows": 20,
+  "header": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "P-Value\u2020"
+   ],
+   [
+    "",
+    "Device (N=302)",
+    "Control (N=312)",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "P-Value\u2020"
+   ],
+   [
+    "",
+    "Device (N=302)",
+    "Control (N=312)",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Left Ventricular End Diastolic Dimension (LVEDD, cm)",
+    "6.2 \u00b1 0.7 (301)",
+    "6.2 \u00b1 0.8 (307)",
+    "0.7958"
+   ],
+   [
+    "Left Ventricular End Systolic Volume (LVESV, mL)",
+    "135.5 \u00b1 56.1 (281)",
+    "134.3 \u00b1 60.3 (294)",
+    "0.8085"
+   ],
+   [
+    "Left Ventricular End Diastolic Volume (LVEDV, mL)",
+    "194.4 \u00b1 69.2 (281)",
+    "191.0 \u00b1 72.9 (294)",
+    "0.5667"
+   ],
+   [
+    "LVEDV Index (mL/m2)",
+    "102.3 \u00b1 33.7 (279)",
+    "100.6 \u00b1 35.0 (288)",
+    "0.5570"
+   ],
+   [
+    "Right Ventricular Systolic Pressure (RVSP, mmHg)",
+    "44.0 \u00b1 13.4 (253)",
+    "44.6 \u00b1 14.0 (275)",
+    "0.6090"
+   ],
+   [
+    "Medication Use at Baseline",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Beta-blocker",
+    "91.1% (275/302)",
+    "89.7% (280/312)",
+    "0.5802"
+   ],
+   [
+    "ACEI, ARB or ARNI",
+    "71.5% (216/302)",
+    "62.8% (196/312)",
+    "0.0218"
+   ],
+   [
+    "Mineralocorticoid receptor antagonist",
+    "50.7% (153/302)",
+    "49.7% (155/312)",
+    "0.8076"
+   ],
+   [
+    "Nitrate",
+    "6.3% (19/302)",
+    "8.0% (25/312)",
+    "0.4084"
+   ],
+   [
+    "Hydralazine",
+    "16.6% (50/302)",
+    "17.6% (55/312)",
+    "0.7243"
+   ],
+   [
+    "Diuretic",
+    "89.4% (270/302)",
+    "88.8% (277/312)",
+    "0.8048"
+   ],
+   [
+    "Chronic oral anticoagulant",
+    "46.4% (140/302)",
+    "40.1% (125/312)",
+    "0.1155"
+   ],
+   [
+    "Aspirin",
+    "57.6% (174/302)",
+    "64.7% (202/312)",
+    "0.0699"
+   ],
+   [
+    "P2Y12 receptor inhibitor",
+    "25.2% (76/302)",
+    "22.8% (71/312)",
+    "0.4843"
+   ],
+   [
+    "Statin",
+    "62.6% (189/302)",
+    "60.6% (189/312)",
+    "0.6095"
+   ]
+  ]
+ },
+ {
+  "page": 20,
+  "n_rows": 10,
+  "header": [
+   [
+    "Secondary Endpoints (hierarchical order)",
+    "Device (N=302)",
+    "Control (N=312)",
+    "HR or Difference [95% CI]",
+    "Lower",
+    "P-Value*"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "95%",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "confidence",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Secondary Endpoints (hierarchical order)",
+    "Device (N=302)",
+    "Control (N=312)",
+    "HR or Difference [95% CI]",
+    "Lower",
+    "P-Value*"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "95%",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "confidence",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "limit",
+    ""
+   ],
+   [
+    "#3 Finkelstein- Schoenfeld Analysis of a Hierarchical Composite of All- Cause Mortality and Recurrent HF Hospitalization through 24 Months",
+    "-",
+    "-",
+    "-",
+    "-",
+    "< 0.0001"
+   ],
+   [
+    "#4 Change in KCCQ Overall Summary Score at 12 Months over Baseline; least square means (SE) [95% CI]",
+    "12.50 (1.82) [8.93, 16.08]",
+    "-3.56 (1.85) [-7.21, 0.08]",
+    "16.07 [10.97, 21.17]",
+    "-",
+    "< 0.0001"
+   ],
+   [
+    "#5 Change in 6MWD at 12 Months over Baseline; least square means (SE) [95% CI]",
+    "-2.17 (9.12) [-20.10, 15.76]",
+    "-60.03 (8.99) [-77.69, - 42.36]",
+    "57.86 [32.67, 83.05]",
+    "-",
+    "< 0.0001"
+   ],
+   [
+    "#6 All-Cause Recurrent Hospitalizations through 24 Months;\u2020 annualized rate [95% CI]",
+    "1.062 [0.970, 1.162]",
+    "1.464 [1.352, 1.585]",
+    "0.760 [0.602, 0.960]",
+    "-",
+    "0.0213"
+   ],
+   [
+    "#7 Proportion of NYHA Functional Class of I/II at 12- Month; % (no./total no.) [95% CI]",
+    "72.2% (171/237) [65.98%, 77.76%]",
+    "49.6% (115/232) [42.96%, 56.19%]",
+    "-",
+    "-",
+    "< 0.0001"
+   ],
+   [
+    "#8 Change in Left Ventricular End Diastolic Volume at 12 Months over Baseline; least square means (SE) [95% CI]",
+    "-3.71 (5.08) [-13.71, 6.28]",
+    "17.06 (5.10) [7.03, 27.08]",
+    "-20.77 [- 34.93, -6.62]",
+    "-",
+    "0.0041"
+   ]
+  ]
+ }
+]

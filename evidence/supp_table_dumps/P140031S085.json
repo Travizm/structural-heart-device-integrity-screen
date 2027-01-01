@@ -1,0 +1,702 @@
+[
+ {
+  "page": 13,
+  "n_rows": 7,
+  "header": [
+   [
+    "",
+    "30-day Visit",
+    "",
+    "1 Year Visit",
+    ""
+   ],
+   [
+    "Patient Accountability",
+    "TAVR",
+    "SAVR",
+    "TAVR",
+    "SAVR"
+   ],
+   [
+    "",
+    "(N=496)",
+    "(N=454)",
+    "(N=496)",
+    "(N=454)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "30-day Visit",
+    "",
+    "1 Year Visit",
+    ""
+   ],
+   [
+    "Patient Accountability",
+    "TAVR",
+    "SAVR",
+    "TAVR",
+    "SAVR"
+   ],
+   [
+    "",
+    "(N=496)",
+    "(N=454)",
+    "(N=496)",
+    "(N=454)"
+   ],
+   [
+    "Visit not yet due",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Eligible",
+    "494",
+    "443",
+    "490",
+    "424"
+   ],
+   [
+    "Follow-up visit completed",
+    "96.5% (493)",
+    "96.5% (438)",
+    "97.8% (485)",
+    "91.2% (414)"
+   ],
+   [
+    "Missed visit",
+    "0.2% (1)",
+    "1.1% (5)",
+    "1.0% (5)",
+    "2.2% (10)"
+   ]
+  ]
+ },
+ {
+  "page": 13,
+  "n_rows": 21,
+  "header": [
+   [
+    "",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "TAVR",
+    "SAVR"
+   ],
+   [
+    "",
+    "(N = 496)",
+    "(N = 454)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "TAVR",
+    "SAVR"
+   ],
+   [
+    "",
+    "(N = 496)",
+    "(N = 454)"
+   ],
+   [
+    "Age - years",
+    "73.3 \u00b1 5.8",
+    "73.6 \u00b1 6.1"
+   ],
+   [
+    "Male sex",
+    "67.5% (335/496)",
+    "71.1% (323/454)"
+   ],
+   [
+    "Society of Thoracic Surgeons (STS) score, %",
+    "1.9 \u00b1 0.7",
+    "1.9 \u00b1 0.6"
+   ],
+   [
+    "New York Heart Association (NYHA) class",
+    "",
+    ""
+   ],
+   [
+    "I/II",
+    "68.8% (341/496)",
+    "76.2% (346/454)"
+   ],
+   [
+    "III/IV",
+    "31.1% (155/496)",
+    "23.8% (108/454)"
+   ],
+   [
+    "Previous myocardial infarction",
+    "5.7% (28/495)",
+    "5.8% (26/452)"
+   ],
+   [
+    "Previous intervention",
+    "",
+    ""
+   ],
+   [
+    "Coronary artery bypass grafting (CABG)",
+    "3.0% (15/494)",
+    "1.8% (8/451)"
+   ],
+   [
+    "Percutaneous coronary intervention (PCI)",
+    "18.8% (93/494)",
+    "16.2% (73/452)"
+   ],
+   [
+    "Stroke or cerebrovascular accident (CVA)",
+    "3.4% (17/496)",
+    "5.1% (23/453)"
+   ],
+   [
+    "Peripheral vascular disease (PVD)",
+    "6.9% (34/494)",
+    "7.3% (33/453)"
+   ],
+   [
+    "Atrial fibrillation",
+    "15.7% (78/496)",
+    "18.8% (85/453)"
+   ],
+   [
+    "Atrial flutter",
+    "3.0% (15/496)",
+    "2.4% (11/452)"
+   ],
+   [
+    "Permanent pacemaker or defibrillator",
+    "2.4% (12/496)",
+    "2.9% (13/454)"
+   ],
+   [
+    "Hostile chest",
+    "0.0% (0/496)",
+    "0.0% (0/454)"
+   ],
+   [
+    "Echocardiographic findings (Valve Implant Population)",
+    "",
+    ""
+   ],
+   [
+    "Valve area (cm2)",
+    "0.8 \u00b1 0.2 (459)",
+    "0.8 \u00b1 0.2 (424)"
+   ]
+  ]
+ },
+ {
+  "page": 14,
+  "n_rows": 7,
+  "header": [
+   [
+    "",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "TAVR",
+    "SAVR"
+   ],
+   [
+    "",
+    "(N = 496)",
+    "(N = 454)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "TAVR",
+    "SAVR"
+   ],
+   [
+    "",
+    "(N = 496)",
+    "(N = 454)"
+   ],
+   [
+    "Mean gradient (mmHg)",
+    "49.4 \u00b1 12.8 (484)",
+    "48.3 \u00b1 11.8 (442)"
+   ],
+   [
+    "Mean left ventricular ejection fraction (LVEF), %",
+    "65.7 \u00b1 9.0 (472)",
+    "66.2 \u00b1 8.6 (436)"
+   ],
+   [
+    "Moderate or severe aortic regurgitation",
+    "3.9% (19/484)",
+    "2.5% (11/446)"
+   ],
+   [
+    "Moderate or severe mitral regurgitation",
+    "1.3% (6/477)",
+    "3.2% (14/437)"
+   ]
+  ]
+ },
+ {
+  "page": 14,
+  "n_rows": 10,
+  "header": [
+   [
+    "",
+    "Kaplan-Meier Rate*",
+    "",
+    "Difference of KM",
+    "",
+    "Non-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "95% CI for the",
+    ""
+   ],
+   [
+    "Event",
+    "TAVR",
+    "SAVR",
+    "Estimate",
+    "",
+    "inferiority"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Kaplan-Meier Rate*",
+    "",
+    "Difference of KM",
+    "",
+    "Non-"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "95% CI for the",
+    ""
+   ],
+   [
+    "Event",
+    "TAVR",
+    "SAVR",
+    "Estimate",
+    "",
+    "inferiority"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "Difference",
+    ""
+   ],
+   [
+    "",
+    "(N=496)",
+    "(N=454)",
+    "(TAVR \u2013 SAVR)",
+    "",
+    "Criterion"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "All-cause death, all stroke, or rehospitalization",
+    "8.5% (42)",
+    "15.1% (68)",
+    "-6.65%",
+    "[-10.77%, -2.52%]",
+    "Pass"
+   ],
+   [
+    "All-cause death",
+    "1.0% (5)",
+    "2.5% (11)",
+    "-1.44%",
+    "[-3.13%, 0.24%]",
+    ""
+   ],
+   [
+    "All stroke",
+    "1.2% (6)",
+    "3.1% (14)",
+    "-1.90%",
+    "[-3.77%, -0.02%]",
+    ""
+   ],
+   [
+    "Rehospitalization",
+    "7.3% (36)",
+    "11.0% (49)",
+    "-3.74%",
+    "[-7.45%, -0.02%]",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 16,
+  "n_rows": 11,
+  "header": [
+   [
+    "",
+    "",
+    "Summary Statistics*",
+    "",
+    "Difference",
+    "",
+    "p-value"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "95% CI for the",
+    ""
+   ],
+   [
+    "No.",
+    "Endpoint",
+    "TAVR",
+    "SAVR",
+    "(TAVR \u2013",
+    "",
+    "(Superiority"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "Summary Statistics*",
+    "",
+    "Difference",
+    "",
+    "p-value"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "95% CI for the",
+    ""
+   ],
+   [
+    "No.",
+    "Endpoint",
+    "TAVR",
+    "SAVR",
+    "(TAVR \u2013",
+    "",
+    "(Superiority"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Difference",
+    ""
+   ],
+   [
+    "",
+    "",
+    "(N=496)",
+    "(N=454)",
+    "SAVR)",
+    "",
+    "Test Result)"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "2",
+    "Length of index hospitalization (days)",
+    "2.9 \u00b1 0.1 (496)",
+    "7.4 \u00b1 0.2 (454)",
+    "-4.5",
+    "[-4.8, -4.1]",
+    "<.0001 (pass)"
+   ],
+   [
+    "3",
+    "All-cause death, all stroke, or rehospitalization at 1 year",
+    "8.5% (42)",
+    "15.1% (68)",
+    "-6.6%",
+    "[-10.8%, -2.5%]",
+    "0.0016 (pass)"
+   ],
+   [
+    "4",
+    "Death, KCCQ < 45 or KCCQ decrease from baseline \u2265 10 points at 30 days",
+    "3.9% (19/492)",
+    "30.6% (133/435)",
+    "-26.7%",
+    "[-31.4%, -22.1%]",
+    "<.0001 (pass)"
+   ],
+   [
+    "5",
+    "Death or all stroke at 30 days",
+    "1.0% (5/496)",
+    "3.3% (15/454)",
+    "-2.3%",
+    "[-4.2%, -0.4%]",
+    "0.0214 (pass)"
+   ],
+   [
+    "6",
+    "All stroke at 30 days",
+    "0.6% (3/496)",
+    "2.4% (11/454)",
+    "-1.8%",
+    "[-3.4%, -0.2%]",
+    "0.0284 (pass)"
+   ]
+  ]
+ },
+ {
+  "page": 24,
+  "n_rows": 23,
+  "header": [
+   [
+    "",
+    "Kaplan-Meier Rate*",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "30 Days",
+    "",
+    "1 Year",
+    ""
+   ],
+   [
+    "Event",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Kaplan-Meier Rate*",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "30 Days",
+    "",
+    "1 Year",
+    ""
+   ],
+   [
+    "Event",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "TAVR",
+    "SAVR",
+    "TAVR",
+    "SAVR"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N=496)",
+    "(N=454)",
+    "(N=496)",
+    "(N=454)"
+   ],
+   [
+    "All cause death",
+    "0.4% (2, 2)",
+    "1.1% (5, 5)",
+    "1.0% (5, 5)",
+    "2.5% (11, 11)"
+   ],
+   [
+    "Cardiovascular death",
+    "0.4% (2, 2)",
+    "0.9% (4, 4)",
+    "0.8% (4, 4)",
+    "2.0% (9, 9)"
+   ],
+   [
+    "All stroke",
+    "0.6% (3, 3)",
+    "2.4% (11, 11)",
+    "1.2% (6, 6)",
+    "3.1% (14, 14)"
+   ],
+   [
+    "Disabling stroke",
+    "0.0% (0, 0)",
+    "0.4% (2, 2)",
+    "0.2% (1, 1)",
+    "0.9% (4, 4)"
+   ],
+   [
+    "Non-disabling stroke",
+    "0.6% (3, 3)",
+    "2.0% (9, 9)",
+    "1.0% (5, 5)",
+    "2.2% (10, 10)"
+   ],
+   [
+    "Death or stroke",
+    "1.0% (5, 5)",
+    "3.3% (16, 15)",
+    "1.8% (11, 9)",
+    "4.9% (25, 22)"
+   ],
+   [
+    "Death or disabling stroke",
+    "0.4% (2, 2)",
+    "1.3% (7, 6)",
+    "1.0% (6, 5)",
+    "2.9% (15, 13)"
+   ],
+   [
+    "Major vascular complications",
+    "2.2% (12, 11)",
+    "1.5% (8, 7)",
+    "2.8% (15, 14)",
+    "1.5% (8, 7)"
+   ],
+   [
+    "Life-threatening / disabling, or major bleeding",
+    "3.6% (22, 18)",
+    "24.5% (123, 111)",
+    "7.7% (45, 38)",
+    "25.9% (132, 117)"
+   ],
+   [
+    "Life-threatening / disabling bleeding",
+    "1.2% (9, 6)",
+    "11.9% (58, 54)",
+    "2.8% (17, 14)",
+    "12.8% (63, 58)"
+   ],
+   [
+    "Major bleeding",
+    "2.6% (13, 13)",
+    "13.5% (65, 61)",
+    "5.3% (28, 26)",
+    "14.2% (69, 64)"
+   ],
+   [
+    "Myocardial infarction",
+    "1.0% (5, 5)",
+    "1.3% (6, 6)",
+    "1.2% (6, 6)",
+    "2.2% (10, 10)"
+   ],
+   [
+    "Requirement for renal replacement\u2020",
+    "0.2% (1, 1)",
+    "0.7% (3, 3)",
+    "0.2% (1, 1)",
+    "0.7% (3, 3)"
+   ],
+   [
+    "New permanent pacemaker implantation resulting from new or worsened conduction disturbances\u2021",
+    "6.5% (32, 32)",
+    "4.0% (18, 18)",
+    "7.3% (36, 36)",
+    "5.4% (24, 24)"
+   ],
+   [
+    "Coronary obstruction requiring intervention",
+    "0.2% (1, 1)",
+    "0.7% (3, 3)",
+    "0.2% (1, 1)",
+    "0.7% (3, 3)"
+   ],
+   [
+    "New onset atrial fibrillation",
+    "5.0% (21, 21)",
+    "39.5% (145, 145)",
+    "7.0% (29, 29)",
+    "40.9% (150, 150)"
+   ],
+   [
+    "Rehospitalization\u2016",
+    "3.4% (18, 17)",
+    "6.5% (30, 29)",
+    "7.3% (39, 36)",
+    "11.0% (59, 49)"
+   ]
+  ]
+ }
+]

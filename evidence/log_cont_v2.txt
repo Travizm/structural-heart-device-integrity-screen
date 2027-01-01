@@ -1,0 +1,396 @@
+names(res): pval_cont_calculated_pvalues, pval_cont_reported_pvalues, pval_cont_ft_diff_calc_rep_p, pval_cont_results, pval_cont_check, all_results 
+names(res$all_results): pval_cont_baseline_pvalues_data, pval_cont_diff_calc_rep_p, pval_cont_diff_calc_rep_p_summary, pval_cont_reported_pvalues, pval_cont_auc_reported_pvalues, pval_cont_calculated_pvalues, pval_cont_auc_calculated_pvalues, sims, graph_data_rep, graph_data_calc, auc_data_rep, auc_data_calc 
+   sims = 200 
+
+pval_cont_check:
+         study
+1      P100009
+2      P100009
+3      P100009
+4      P120021
+5      P120021
+6      P130009
+7      P130009
+8      P130009
+9      P130009
+10     P130009
+11     P130009
+12     P180029
+13     P180029
+14     P180029
+15     P180029
+16     P180029
+17     P180029
+18     P180029
+19     P180029
+20     P190023
+21     P190023
+22     P190023
+23     P190023
+24     P190023
+25     P190023
+26     P190023
+27     P190023
+28     P190023
+29     P190023
+30     P220003
+31     P220003
+32     P220003
+33     P220003
+34     P220003
+35     P220003
+36     P220003
+37     P230007
+38     P230007
+39     P230007
+40     P230007
+41     P230007
+42     P110021
+43     P110021
+44     P110021
+45     P100041
+46     P100041
+47 P140031S182
+48 P140031S182
+49 P140031S182
+50 P140031S182
+51 P140031S182
+52 P140031S085
+53 P140031S085
+54 P140031S085
+55 P140031S085
+56 P140031S085
+57 P130021S033
+58 P130021S033
+59 P130021S033
+60 P130021S058
+61 P130021S058
+62 P130021S058
+63 P130021S058
+64 P100009S028
+65 P100009S028
+66 P100009S028
+67 P100009S028
+68 P100009S028
+69 P100009S028
+70 P100009S028
+71 P100009S028
+72 P100009S028
+73 P100009S028
+74 P100009S028
+75 P100009S028
+76 P100009S028
+77 P100009S028
+78 P100009S028
+79 P100009S028
+80 P100009S028
+81 P100009S028
+82 P100009S028
+83 P100009S028
+84 P100009S028
+85 P100009S028
+86 P220003S029
+87 P220003S029
+88 P220003S029
+89 P220003S029
+90 P220003S029
+91 P220003S029
+92 P220003S029
+93 P220003S029
+94 P130009S057
+95 P130021S002
+96 P130021S002
+                                                                 variable
+1                                              Age (years); Mean ± SD (N)
+2                                 LV Ejection Fraction (%); Mean ± SD (N)
+3                        LV Internal Diameter systole (cm); Mean ± SD (N)
+4                                                              Age; years
+5                                 Time from stroke to randomization; days
+6                                                                Age – yr
+7                                                              STS score†
+8                                                     Logistic EuroSCORE‡
+9                                                 Aortic-valve area — cm2
+10                                      Mean aortic-valve gradient — mmHg
+11                                                          Mean LVEF — %
+12                                         Age at time of consent (years)
+13                                                     EuroSCORE 2011 (%)
+14                                                          STS Score (%)
+15                           Mini-cognitive assessment for dementia score
+16                            Katz Index Activities of Daily Living score
+17                          Gait speed average to walk 5 meters (seconds)
+18                                             Falls in the past 6 months
+19                                     Maximal grip strength average (kg)
+20                                                      Age; mean (SD); y
+21                                                              Mean (SD)
+22                                                        EuroSCORE II; %
+23                              Total frailty score (out of 4); mean (SD)
+24                                               KCCQ-OS score; mean (SD)
+25                                           EQ-5D Index score; mean (SD)
+26                                 Six-minute walk distance; mean (SD); m
+27                                      Aortic valve area; mean (SD); cm2
+28                                        Mean gradient; mean (SD); mm Hg
+29                                        Ejection fraction; mean (SD); %
+30                                                            Age (years)
+31                                                Body mass index (kg/m²)
+32                           Left ventricular ejection fraction (LVEF; %)
+33 Society of Thoracic Surgeons (STS) score for mitral valve replacement 
+34                                  STS score for mitral valve repair (%)
+35 European System for Cardiac Operative Risk Evaluation (EuroSCORE) II (
+36 Total number of days hospitalized for heart failure in the last 12 mon
+37                                                                    Age
+38                                           Body mass index (BMI; kg/m2)
+39                                                    Coaptation gap (mm)
+40                                                                  (174)
+41                                                                  (169)
+42 Table 9 - Patient Baseline Demogra phics TAVI (SAPIEN) AVR (Control) C
+43                                             0.82 STS score b; mean-iSD
+44 0.64 Echocardiographic findings Aortic valve area - cm2 0.7±0.2. 0.11I
+45                                                      Age (yr); mean±SD
+46                                                   S TS scoreb; mean±SD
+47 Table 3. Patient Demographics and Baseline Characteristics (ITT Popula
+48                               Society of Thoracic Surgeons (STS) score
+49                     Echocardiographic findings Aortic valve area (cm2)
+50                                      Aortic valve mean gradient (mmHg)
+51                          Left ventricular ejection fraction (LVEF) (%)
+52                  Demographics and Baseline Characteristics Age - years
+53                            Society of Thoracic Surgeons (STS) score; %
+54 Echocardiographic findings (Valve Implant Population) Valve area (cm2)
+55         Demographics and Baseline Characteristics Mean gradient (mmHg)
+56                      Mean left ventricular ejection fraction (LVEF); %
+57                  Demographics and Baseline Characteristics Age (years)
+58                STS Score (risk of mortality; %) Logistic EuroScore (%)
+59 Echocardiographic findings—Implanted Population Effective orifice area
+60                  Demographics and Baseline Characteristics Age (years)
+61                                                           STS score; %
+62 Echocardiographic findings - Implanted Population Aortic valve area (c
+63                                                   Mean gradient (mmHg)
+64   Demographics and Baseline Characteristics Age at Registration (year)
+65                                                            Height (cm)
+66                                                            Weight (kg)
+67                                                Body Mass Index (kg/m2)
+68                                               Serum Creatinine (mg/dL)
+69                                          Creatinine Clearance (mL/min)
+70                                                            BNP (pg/mL)
+71                                                      NT-proBNP (pg/mL)
+72                                             KCCQ Overall Summary Score
+73                                 Six Minute Walk Test Distance (meters)
+74                         SF-36 Quality of Life Physical Component Score
+75 Demographics and Baseline Characteristics SF-36 Quality of Life Mental
+76                                              STS Replacement Score (%)
+77                                                   STS Repair Score (%)
+78                         Effective Regurgitant Orifice Area (EROA; cm2)
+79                           Left Ventricular Ejection Fraction (LVEF; %)
+80                    Left Ventricular End Systolic Dimension (LVESD; cm)
+81 Demographics and Baseline Characteristics Left Ventricular End Diastol
+82                       Left Ventricular End Systolic Volume (LVESV; mL)
+83                      Left Ventricular End Diastolic Volume (LVEDV; mL)
+84                                                    LVEDV Index (mL/m2)
+85                       Right Ventricular Systolic Pressure (RVSP; mmHg)
+86 ient Demographics and Baseline Characteristics - mITT Population. Demo
+87                                                Body mass index (kg/m2)
+88                    Tricuspid valve coaptation gap (septo-lateral) (mm)
+89       Health status Demographics and Baseline Characteristics KCCQ-OSS
+90                                                          6MWD (meters)
+91                          STS mortality score (mitral valve repair) (%)
+92                                                       EuroSCORE II (%)
+93                                  Katz activities of daily living score
+94                                         Demographics & Characteristic*
+95                                      Demographic Demographic Age (yrs)
+96                                                     STS Score (Risk of
+   reported_pvalue pvalue_flag_either.var min_possible_p_either.var
+1           0.3210                                           0.2930
+2           0.6490                                           0.5940
+3           0.1610                                           0.0030
+4           0.4910                                           0.3180
+5           0.8910                                           0.0240
+6           0.4439                                           0.3374
+7           0.1461                                           0.0881
+8           0.2994                   flag                    0.0853
+9           0.7702                                           0.0000
+10          0.9655                                           0.8654
+11          0.7558                   flag                    0.6029
+12              NA                                           0.6930
+13              NA                                           0.7940
+14              NA                                           0.2840
+15              NA                                           0.0360
+16              NA                                           0.0010
+17              NA                                           0.7600
+18              NA                                           0.0320
+19              NA                                           0.2460
+20              NA                                           0.1310
+21              NA                                           0.2210
+22              NA                                           0.5400
+23              NA                                           0.0010
+24              NA                                           0.4880
+25              NA                                           0.1440
+26              NA                                           0.8690
+27              NA                                           0.0880
+28              NA                                           0.6350
+29              NA                                           0.8080
+30          0.9260                                           0.8430
+31          0.4990                   flag                    0.6110
+32          0.3460                                           0.3100
+33          0.4370                   flag                    0.1160
+34          0.4760                   flag                    0.1130
+35          0.7360                                           0.5210
+36          0.6780                   flag                    0.6900
+37              NA                                           0.6990
+38              NA                                           0.7320
+39              NA                                           0.0500
+40              NA                                           0.4310
+41              NA                                           0.3170
+42          0.0700                                           0.0400
+43          0.6100                                           0.4300
+44          0.4200                                           0.3600
+45          0.9500                                           0.8200
+46          0.2100                                           0.1500
+47              NA                                           0.2110
+48              NA                                           0.0010
+49              NA                                           0.0000
+50              NA                                           0.1940
+51              NA                                           0.8210
+52              NA                                           0.2960
+53              NA                                           0.0100
+54              NA                                           0.0000
+55              NA                                           0.1360
+56              NA                                           0.3020
+57              NA                                           0.3170
+58              NA                                           0.2930
+59              NA                                           0.3110
+60              NA                                           0.0530
+61              NA                                           0.0040
+62              NA                                           0.0000
+63              NA                                           0.4390
+64          0.2186                                           0.1813
+65          0.2500                                           0.2400
+66          0.8002                                           0.7410
+67          0.9880                                           0.6720
+68          0.8362                                           0.3264
+69          0.1552                                           0.1431
+70          0.9833                                           0.9830
+71          0.5194                                           0.5193
+72          0.3907                                           0.3613
+73          0.1359                                           0.1323
+74          0.6336                                           0.4967
+75          0.1883                                           0.1494
+76          0.1565                                           0.0883
+77          0.3939                                           0.2561
+78          0.4203                                           0.0942
+79          0.9717                                           0.8975
+80          0.8172                                           0.1478
+81          0.7958                                           0.0793
+82          0.8085                                           0.7888
+83          0.5667                                           0.5547
+84          0.5570                                           0.5320
+85          0.6090                                           0.5560
+86              NA                                           0.0860
+87              NA                                           0.7070
+88              NA                                           0.6180
+89              NA                                           0.2510
+90              NA                                           0.2780
+91              NA                                           0.4780
+92              NA                                           0.0060
+93              NA                                           0.0180
+94              NA                                           0.3090
+95          0.5102                                           0.3973
+96          0.2680                                           0.1660
+   max_possible_p_either.var
+1                     0.3590
+2                     0.7140
+3                     0.3920
+4                     0.5480
+5                     1.0000
+6                     0.4936
+7                     0.2018
+8                     0.1171
+9                     1.0000
+10                    1.0000
+11                    0.7290
+12                    1.0000
+13                    1.0000
+14                    0.7290
+15                    1.0000
+16                    1.0000
+17                    1.0000
+18                    1.0000
+19                    0.3950
+20                    0.2650
+21                    0.6920
+22                    0.8410
+23                    1.0000
+24                    0.5650
+25                    1.0000
+26                    0.8860
+27                    1.0000
+28                    0.8140
+29                    1.0000
+30                    1.0000
+31                    0.8060
+32                    0.3910
+33                    0.2960
+34                    0.3290
+35                    0.8340
+36                    0.7770
+37                    0.8990
+38                    1.0000
+39                    0.3550
+40                    0.4810
+41                    0.3250
+42                    0.1100
+43                    1.0000
+44                    0.4700
+45                    1.0000
+46                    0.2900
+47                    0.4540
+48                    1.0000
+49                    1.0000
+50                    0.3130
+51                    1.0000
+52                    0.6080
+53                    1.0000
+54                    1.0000
+55                    0.2200
+56                    0.4970
+57                    0.7430
+58                    0.6050
+59                    0.4730
+60                    0.2050
+61                    1.0000
+62                    1.0000
+63                    0.6460
+64                    0.2704
+65                    0.3600
+66                    0.8439
+67                    1.0000
+68                    1.0000
+69                    0.1716
+70                    0.9844
+71                    0.5265
+72                    0.4227
+73                    0.1378
+74                    0.7137
+75                    0.2151
+76                    0.2095
+77                    0.5036
+78                    1.0000
+79                    1.0000
+80                    1.0000
+81                    1.0000
+82                    0.8213
+83                    0.5786
+84                    0.5800
+85                    0.6770
+86                    0.1630
+87                    1.0000
+88                    1.0000
+89                    0.2940
+90                    0.2890
+91                    0.7320
+92                    1.0000
+93                    1.0000
+94                    0.7380
+95                    0.6770
+96                    0.6550
+
+flag counts:
+< table of extent 0 >

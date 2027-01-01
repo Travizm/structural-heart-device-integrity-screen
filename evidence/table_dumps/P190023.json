@@ -1,0 +1,1733 @@
+[
+ {
+  "page": 23,
+  "n_rows": 11,
+  "header": [
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Table 13: Summary of Analysis Populations and Patient Accountability",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Table 13: Summary of Analysis Populations and Patient Accountability",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Definition",
+    "Cohort",
+    ""
+   ],
+   [
+    "Analysis",
+    "",
+    "Portico",
+    "CAV (N)"
+   ],
+   [
+    "Populations",
+    "",
+    "valve",
+    ""
+   ],
+   [
+    "",
+    "",
+    "(N)",
+    ""
+   ],
+   [
+    "Intention-to- Treat (ITT; primary)",
+    "All randomized patients, with the date of randomization considered Day 0",
+    "381",
+    "369"
+   ],
+   [
+    "As-Treated (AT)",
+    "All randomized patients in whom treatment was initiated (defined as entering the procedure room), with date of the index procedure considered Day 0.",
+    "375",
+    "362"
+   ],
+   [
+    "Per protocol (PP)",
+    "All randomized patients who were successfully treated with the assigned valve implant and had no deviation for inclusion/exclusion in the study, with date of the index procedure considered Day 0",
+    "350",
+    "348"
+   ],
+   [
+    "Modified As- Treated (mod AT)",
+    "All randomized patients who were implanted with one or more valves per the assigned treatment (Portico valve or CAV) at the time of the index procedure. Patients that died during procedure, were converted to surgery or received a valve different than assigned were excluded. Date of the index procedure considered Day 0",
+    "366",
+    "361"
+   ]
+  ]
+ },
+ {
+  "page": 24,
+  "n_rows": 18,
+  "header": [
+   [
+    "Table 14: Overall Disposition and Study Compliance",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Study Exits",
+    "",
+    "Follow-up"
+   ],
+   [
+    "",
+    "Visit",
+    "Completed",
+    "Expected",
+    "Missed",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 14: Overall Disposition and Study Compliance",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Study Exits",
+    "",
+    "Follow-up"
+   ],
+   [
+    "",
+    "Visit",
+    "Completed",
+    "Expected",
+    "Missed",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Group",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Compliance"
+   ],
+   [
+    "",
+    "Interval",
+    "Visits",
+    "Visits1",
+    "Visits",
+    "Death",
+    "Withdrawal2",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "%"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Baseline",
+    "381",
+    "381",
+    "0",
+    "N/A",
+    "N/A",
+    "100.0%"
+   ],
+   [
+    "Portico",
+    "Procedure",
+    "375",
+    "375",
+    "0",
+    "0",
+    "6",
+    "100.0%"
+   ],
+   [
+    "Valve",
+    "Discharge",
+    "368",
+    "369",
+    "1",
+    "6",
+    "0",
+    "99.7%"
+   ],
+   [
+    "(Intention-",
+    "30 Days",
+    "346",
+    "356",
+    "10",
+    "13",
+    "1",
+    "97.2%"
+   ],
+   [
+    "to-Treat)",
+    "6 Months",
+    "307",
+    "330",
+    "23",
+    "19",
+    "7",
+    "93.0%"
+   ],
+   [
+    "",
+    "12 Months3",
+    "302",
+    "308",
+    "6",
+    "18",
+    "4",
+    "98.1%"
+   ],
+   [
+    "",
+    "Baseline",
+    "369",
+    "369",
+    "N/A",
+    "N/A",
+    "N/A",
+    "100.0%"
+   ],
+   [
+    "CAV",
+    "Procedure",
+    "362",
+    "362",
+    "0",
+    "2",
+    "5",
+    "100.0%"
+   ],
+   [
+    "(Intention-",
+    "Discharge",
+    "360",
+    "360",
+    "0",
+    "2",
+    "0",
+    "100.0%"
+   ],
+   [
+    "to-Treat)",
+    "30 Days",
+    "347",
+    "356",
+    "9",
+    "4",
+    "0",
+    "97.5%"
+   ],
+   [
+    "",
+    "6 Months",
+    "314",
+    "334",
+    "20",
+    "19",
+    "3",
+    "94.0%"
+   ]
+  ]
+ },
+ {
+  "page": 25,
+  "n_rows": 31,
+  "header": [
+   [
+    "Table 15: Study Population Demographics and Baseline Parameters (ITT population)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Portico valve (N=381)",
+    "CAV (N=369)"
+   ],
+   [
+    "Demographics",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 15: Study Population Demographics and Baseline Parameters (ITT population)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Portico valve (N=381)",
+    "CAV (N=369)"
+   ],
+   [
+    "Demographics",
+    "",
+    ""
+   ],
+   [
+    "Age, mean (SD), y",
+    "83.0 (7.6)",
+    "83.7 (7.0)"
+   ],
+   [
+    "Female",
+    "198 (52.0%)",
+    "197 (53.4%)"
+   ],
+   [
+    "NYHA functional class",
+    "",
+    ""
+   ],
+   [
+    "NYHA II",
+    "109 (28.6%)",
+    "100 (27.1%)"
+   ],
+   [
+    "NYHA III",
+    "229 (60.1%)",
+    "234 (63.4%)"
+   ],
+   [
+    "NYHA IV",
+    "43 (11.3%)",
+    "35 (9.5%)"
+   ],
+   [
+    "STS PROM Score1, %",
+    "",
+    ""
+   ],
+   [
+    "Mean (SD)",
+    "6.4 (3.4)",
+    "6.6 (3.4)"
+   ],
+   [
+    "STS <4%",
+    "102 (26.8%)",
+    "88 (23.8%)"
+   ],
+   [
+    "STS 4-7.9%",
+    "182 (47.8%)",
+    "173 (46.9%)"
+   ],
+   [
+    "STS \u22658%",
+    "97 (25.5%)",
+    "108 (29.3%)"
+   ],
+   [
+    "EuroSCORE II, %",
+    "6.8 (7.6)",
+    "6.6 (5.8)"
+   ],
+   [
+    "Extreme risk",
+    "70 (18.4%)",
+    "63 (17.1%)"
+   ],
+   [
+    "High risk",
+    "311 (81.6%)",
+    "306 (82.9%)"
+   ],
+   [
+    "Comorbidities",
+    "",
+    ""
+   ],
+   [
+    "Hypertension",
+    "358 (94.0%)",
+    "331 (89.7%)"
+   ],
+   [
+    "Diabetes mellitus",
+    "143 (37.5%)",
+    "142 (38.5%)"
+   ],
+   [
+    "Oral controlled",
+    "73/143 (51.0%)",
+    "71/142 (50.0%)"
+   ],
+   [
+    "Kidney disease",
+    "96 (25.2%)",
+    "94 (25.5%)"
+   ],
+   [
+    "Atrial fibrillation",
+    "125 (32.8%)",
+    "145 (39.3%)"
+   ],
+   [
+    "Permanent pacemaker",
+    "57 (15.0%)",
+    "63 (17.1%)"
+   ],
+   [
+    "Pre-existing RBBB",
+    "56 (14.7%)",
+    "43 (11.7%)"
+   ],
+   [
+    "Prior stroke",
+    "29 (7.6%)",
+    "49 (13.3%)"
+   ],
+   [
+    "Prior transient ischemic attack",
+    "33 (8.7%)",
+    "25 (6.8%)"
+   ],
+   [
+    "Carotid artery disease",
+    "93/380 (24.5%)",
+    "82 (22.2%)"
+   ],
+   [
+    "Coronary artery disease",
+    "266 (69.8%)",
+    "256 (69.4%)"
+   ],
+   [
+    "Prior coronary stenting",
+    "108 (28.3%)",
+    "107 (29.0%)"
+   ],
+   [
+    "Prior bypass graft surgery",
+    "88 (23.1%)",
+    "76 (20.6%)"
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "n_rows": 24,
+  "header": [
+   [
+    "Table 15: Study Population Demographics and Baseline Parameters (ITT population)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Portico valve (N=381)",
+    "CAV (N=369)"
+   ],
+   [
+    "Prior myocardial infarction",
+    "55 (14.4%)",
+    "43 (11.7%)"
+   ]
+  ],
+  "rows": [
+   [
+    "Table 15: Study Population Demographics and Baseline Parameters (ITT population)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Portico valve (N=381)",
+    "CAV (N=369)"
+   ],
+   [
+    "Prior myocardial infarction",
+    "55 (14.4%)",
+    "43 (11.7%)"
+   ],
+   [
+    "Peripheral vascular disease",
+    "72 (18.9%)",
+    "65 (17.6%)"
+   ],
+   [
+    "Chronic lung disease",
+    "158 (41.5%)",
+    "148 (40.1%)"
+   ],
+   [
+    "Hostile chest/Prohibitive chest deformity",
+    "11 (2.9%)",
+    "19 (5.1%)"
+   ],
+   [
+    "Porcelain aorta",
+    "11 (2.9%)",
+    "10 (2.7%)"
+   ],
+   [
+    "Severe liver disease",
+    "4 (1.0%)",
+    "3 (0.8%)"
+   ],
+   [
+    "Pulmonary hypertension",
+    "131 (34.4%)",
+    "126 (34.1%)"
+   ],
+   [
+    "Total frailty score (out of 4), mean (SD)",
+    "1.8 (0.9)",
+    "1.9 (0.8)"
+   ],
+   [
+    "Katz index of activities of daily living, \u22644",
+    "40 (10.5%)",
+    "41 (11.1%)"
+   ],
+   [
+    "Grip strength, <BMI and height-based cut-off",
+    "298/379 (78.6%)",
+    "302 (81.8%)"
+   ],
+   [
+    "15-foot (5m) walk test \u2265Height and sex-based cut-off",
+    "268/359 (74.7%)",
+    "256/342 (74.9%)"
+   ],
+   [
+    "Albumin < 3.5g/dl",
+    "87/380 (22.9%)",
+    "93/366 (25.4%)"
+   ],
+   [
+    "KCCQ-OS score, mean (SD)",
+    "55.0 (23.2) (375)",
+    "53.9 (23.7) (358)"
+   ],
+   [
+    "EQ-5D Index score, mean (SD)",
+    "0.73 (0.19) (373)",
+    "0.74 (0.19) (359)"
+   ],
+   [
+    "Six-minute walk distance, mean (SD), m",
+    "207.5 (116.5) (320)",
+    "208.9 (110.2) (306)"
+   ],
+   [
+    "Echocardiographic parameters2",
+    "",
+    ""
+   ],
+   [
+    "Aortic valve area, mean (SD), cm2",
+    "0.68 (0.17)",
+    "0.67 (0.16) (367)"
+   ],
+   [
+    "Mean gradient, mean (SD), mm Hg",
+    "46.2 (11.2) (379)",
+    "45.9 (11.9) (368)"
+   ],
+   [
+    "Ejection fraction, mean (SD), %",
+    "57.3 (11.5) (377)",
+    "57.4 (11.1) (367)"
+   ],
+   [
+    "Mitral insufficiency (moderate/severe)",
+    "78/380 (20.5%)",
+    "83/367 (22.6%)"
+   ],
+   [
+    "Tricuspid insufficiency (moderate/severe)",
+    "70/380 (18.4%)",
+    "67/367 (18.3%)"
+   ],
+   [
+    "Data are presented as n (%), mean (SD), n/N (%) or mean (SD) (n). KCCQ-OS= Kansas City Cardiomyopathy Questionnaire Overall Summary. NYHA= New York Heart Association. STS PROM= Society of Thoracic Surgeons predicted risk of mortality. EuroSCORE= European System for Cardiac Operative Risk Evaluation. EQ-5D= EuroQol- 5 Dimension. RBBB= Right Bundle Branch Block. 1 Patients screened after November 15, 2018 were evaluated using risk models developed using STS data from 2011 to 2014 and validated using 2014 to 2016 data. 2 Site-reported echo data",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 30,
+  "n_rows": 10,
+  "header": [
+   [
+    "",
+    "Table 20: Non-Inferiority Testing of Secondary Endpoints (ITT population)",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Secondary Endpoints at 1 year",
+    "",
+    "Portico valve (N=381)",
+    "CAV (N=369)",
+    "Difference (Portico- CAV)",
+    "",
+    "95% Upper or",
+    "",
+    "P-value",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Lower",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Table 20: Non-Inferiority Testing of Secondary Endpoints (ITT population)",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Secondary Endpoints at 1 year",
+    "",
+    "Portico valve (N=381)",
+    "CAV (N=369)",
+    "Difference (Portico- CAV)",
+    "",
+    "95% Upper or",
+    "",
+    "P-value",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Lower",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Confidence",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Limit",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Severe aortic regurgitation",
+    "",
+    "0.4% (1/269)",
+    "0.0% (0/269)",
+    "0.4%",
+    "2.34%1",
+    "",
+    "",
+    "0.00125",
+    ""
+   ],
+   [
+    "Kansas City Cardiomyopathy Questionnaire (KCCQ) Overall Score",
+    "",
+    "75.4 (274)",
+    "75.9 (283)",
+    "-0.5",
+    "-3.502",
+    "",
+    "",
+    "<0.00016",
+    ""
+   ],
+   [
+    "Moderate or severe aortic regurgitation",
+    "",
+    "7.8% (21/269)",
+    "1.5% (4/269)",
+    "6.3%",
+    "9.24%3",
+    "",
+    "",
+    "0.57145",
+    ""
+   ],
+   [
+    "6-minute walk distance (m)",
+    "",
+    "235.0 (227)",
+    "231.5 (225)",
+    "3.5",
+    "-15.364",
+    "",
+    "",
+    "No test6",
+    ""
+   ],
+   [
+    "Note: all available data for randomized patients 1 If the one-sided 95% upper confidence limit for the difference of proportions (Portico \u2013 CAV) is < 4%, then non-inferiority is demonstrated. 2 If the one-sided 95% lower confidence limit for the difference of score (Portico \u2013 CAV) is > -10, then non-inferiority is demonstrated. 3 If the one-sided 95% upper confidence limit for the difference of proportions (Portico \u2013 CAV is < 6%, then non-inferiority is demonstrated. 4 If the one-sided 95% lower confidence limit for the difference of score (Portico \u2013 CAV) is > -36m, then non-inferiority is demonstrated. 5 Farrington-Manning test 6 Hypothesis testing was stopped after non-inferiority was not met for moderate or severe aortic regurgitation non-inferiority.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 34,
+  "n_rows": 8,
+  "header": [
+   [
+    "Table 21: Reintervention to Treat Aortic Regurgitation at 1 Year",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Implanted Population",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 21: Reintervention to Treat Aortic Regurgitation at 1 Year",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Implanted Population",
+    ""
+   ],
+   [
+    "Characteristic",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Portico",
+    "CAV"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N=371)",
+    "(N=361)"
+   ],
+   [
+    "Reintervention for Aortic Regurgitation",
+    "2.2% (8/371)",
+    "0.3% (1/361)"
+   ]
+  ]
+ },
+ {
+  "page": 35,
+  "n_rows": 9,
+  "header": [
+   [
+    "Table 22: KCCQ Quality of Life Scores Through 1 Year (ITT population)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Portico valve",
+    "CAV"
+   ],
+   [
+    "Characteristic",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 22: KCCQ Quality of Life Scores Through 1 Year (ITT population)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Portico valve",
+    "CAV"
+   ],
+   [
+    "Characteristic",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N=381)",
+    "(N=369)"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "KCCQ score at Baseline",
+    "54.99 \u00b1 23.17 (375)",
+    "53.93 \u00b1 23.71 (358)"
+   ],
+   [
+    "KCCQ score at 30 days",
+    "69.59 \u00b1 22.98 (335)",
+    "72.05 \u00b1 22.22 (340)"
+   ],
+   [
+    "KCCQ score at 6 months",
+    "73.49 \u00b1 22.70 (297)",
+    "75.66 \u00b1 21.16 (302)"
+   ],
+   [
+    "KCCQ score at 1 year",
+    "75.43 \u00b1 22.18 (274)",
+    "75.94 \u00b1 20.48 (283)"
+   ]
+  ]
+ },
+ {
+  "page": 35,
+  "n_rows": 26,
+  "header": [
+   [
+    "Table 23: VARC-2 Clinical Events (ITT population)",
+    "",
+    ""
+   ],
+   [
+    "Outcomes",
+    "Portico valve (N=381)",
+    "CAV (N=369)"
+   ],
+   [
+    "At 30 Days1",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 23: VARC-2 Clinical Events (ITT population)",
+    "",
+    ""
+   ],
+   [
+    "Outcomes",
+    "Portico valve (N=381)",
+    "CAV (N=369)"
+   ],
+   [
+    "At 30 Days1",
+    "",
+    ""
+   ],
+   [
+    "All-cause mortality",
+    "13 (3.5%)",
+    "7 (1.9%)"
+   ],
+   [
+    "Cardiovascular",
+    "12 (3.2%)",
+    "6 (1.6%)"
+   ],
+   [
+    "Non-cardiovascular",
+    "1 (0.3%)",
+    "1 (0.3%)"
+   ],
+   [
+    "All stroke",
+    "10 (2.7%)",
+    "9 (2.5%)"
+   ],
+   [
+    "Disabling stroke",
+    "6 (1.6%)",
+    "4 (1.1%)"
+   ],
+   [
+    "Non-disabling stroke",
+    "4 (1.1%)",
+    "5 (1.4%)"
+   ],
+   [
+    "Transient ischemic attack",
+    "4 (1.1%)",
+    "1 (0.3%)"
+   ],
+   [
+    "All Bleeding",
+    "40 (10.6%)",
+    "30 (8.2%)"
+   ],
+   [
+    "Life threatening or disabling bleeding",
+    "22 (5.9%)",
+    "14 (3.8%)"
+   ],
+   [
+    "Life threatening or disabling bleeding requiring transfusion",
+    "17 (4.5%)",
+    "13 (3.6%)"
+   ],
+   [
+    "Major bleeding",
+    "19 (5.1%)",
+    "16 (4.4%)"
+   ],
+   [
+    "Minor bleeding",
+    "33 (8.8%)",
+    "34 (9.3%)"
+   ],
+   [
+    "Major vascular complications",
+    "36 (9.6%)",
+    "23 (6.3%)"
+   ],
+   [
+    "Minor vascular complications",
+    "35 (9.3%)",
+    "32 (8.8%)"
+   ],
+   [
+    "Acute kidney injury",
+    "22 (5.9%)",
+    "26 (7.1%)"
+   ],
+   [
+    "Stage 1",
+    "10 (2.7%)",
+    "19 (5.2%)"
+   ],
+   [
+    "Stage 2",
+    "5 (1.3%)",
+    "3 (0.8%)"
+   ],
+   [
+    "Stage 3",
+    "7 (1.9%)",
+    "4 (1.1%)"
+   ],
+   [
+    "Acute kidney injury requiring dialysis",
+    "4 (1.1%)",
+    "3 (0.8%)"
+   ],
+   [
+    "Atrial fibrillation",
+    "15 (4.0%)",
+    "17 (4.7%)"
+   ],
+   [
+    "New permanent pacemaker3",
+    "88 (27.7%)",
+    "35 (11.6%)"
+   ],
+   [
+    "Valve intervention due to prosthetic valve thrombosis4",
+    "0 (0%)",
+    "0 (0%)"
+   ],
+   [
+    "Valve intervention due to endocarditis4",
+    "0 (0%)",
+    "0 (0%)"
+   ]
+  ]
+ },
+ {
+  "page": 45,
+  "n_rows": 17,
+  "header": [
+   [
+    "Table 33: Overall Disposition and Compliance in FlexNav Cohorts",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Study Exits",
+    "",
+    "Follow-up"
+   ],
+   [
+    "",
+    "Visit",
+    "Completed",
+    "Expected",
+    "Missed",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 33: Overall Disposition and Compliance in FlexNav Cohorts",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Study Exits",
+    "",
+    "Follow-up"
+   ],
+   [
+    "",
+    "Visit",
+    "Completed",
+    "Expected",
+    "Missed",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Group",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Compliance"
+   ],
+   [
+    "",
+    "Interval",
+    "Visits",
+    "Visits1",
+    "Visits",
+    "Death",
+    "Withdrawal2",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "%"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "FlexNav PMA Analysis Cohort",
+    "Baseline",
+    "100",
+    "100",
+    "0",
+    "N/A",
+    "N/A",
+    "100.0%"
+   ],
+   [
+    "",
+    "Procedure",
+    "100",
+    "100",
+    "0",
+    "0",
+    "0",
+    "100.0%"
+   ],
+   [
+    "",
+    "Discharge",
+    "100",
+    "100",
+    "0",
+    "0",
+    "0",
+    "100.0%"
+   ],
+   [
+    "",
+    "30 Days",
+    "99",
+    "100",
+    "1",
+    "0",
+    "0",
+    "99.0%"
+   ],
+   [
+    "Global FlexNav Cohort",
+    "Baseline",
+    "193",
+    "193",
+    "0",
+    "N/A",
+    "N/A",
+    "100.0%"
+   ],
+   [
+    "",
+    "Procedure",
+    "193",
+    "193",
+    "0",
+    "0",
+    "0",
+    "100.0%"
+   ],
+   [
+    "",
+    "Discharge",
+    "193",
+    "193",
+    "0",
+    "0",
+    "0",
+    "100.0%"
+   ],
+   [
+    "",
+    "30 Days",
+    "189",
+    "191",
+    "2",
+    "2",
+    "0",
+    "99.0%"
+   ],
+   [
+    "",
+    "12 Months",
+    "179",
+    "180",
+    "1",
+    "8",
+    "3",
+    "99.4%"
+   ],
+   [
+    "1 Expected = Completed + Missed 2 Withdrawals include Lost to Follow-up.",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 45,
+  "n_rows": 17,
+  "header": [
+   [
+    "Table 34: Study Population Demographics and Baseline Parameters",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Characteristic",
+    "PORTICO RCT (As-Treated)",
+    "",
+    "FlexNav PMA Analysis Cohort (N=100)",
+    "Global FlexNav Cohort (N=193)"
+   ],
+   [
+    "",
+    "Portico valve (N=375)",
+    "CAV (N=362)",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 34: Study Population Demographics and Baseline Parameters",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Characteristic",
+    "PORTICO RCT (As-Treated)",
+    "",
+    "FlexNav PMA Analysis Cohort (N=100)",
+    "Global FlexNav Cohort (N=193)"
+   ],
+   [
+    "",
+    "Portico valve (N=375)",
+    "CAV (N=362)",
+    "",
+    ""
+   ],
+   [
+    "Demographics",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Age, mean (SD), y",
+    "82.96 (7.6)",
+    "83.58 (7.02)",
+    "85.2 (5.7)",
+    "84.8 (5.7)"
+   ],
+   [
+    "Female",
+    "193 (51.5%)",
+    "193 (53.3%)",
+    "60 (60.0%)",
+    "115 (59.6%)"
+   ],
+   [
+    "NYHA II",
+    "108 (28.8%)",
+    "98 (27.1%)",
+    "35 (35.0%)",
+    "77 (39.9%)"
+   ],
+   [
+    "NYHA III",
+    "225 (60.0%)",
+    "230 (63.5%)",
+    "61 (61.0%)",
+    "109 (56.5%)"
+   ],
+   [
+    "NYHA IV",
+    "42 (11.2%)",
+    "34 (9.4%)",
+    "4 (4.0%)",
+    "7 (3.6%)"
+   ],
+   [
+    "STS PROM Score1, %, Mean (SD)",
+    "6.3 (3.4)",
+    "6.6 (3.4)",
+    "5.0 (2.4)",
+    "5.2 (2.8)"
+   ],
+   [
+    "STS <4%",
+    "102 (27.2%)",
+    "87 (24.0%)",
+    "42 (42.0%)",
+    "84 (43.5%)"
+   ],
+   [
+    "STS \u22658%",
+    "93 (24.8%)",
+    "103 (28.5%)",
+    "12 (12.0%)",
+    "31 (16.1%)"
+   ],
+   [
+    "EuroSCORE II, %",
+    "6.6 (7.2)",
+    "6.7 (5.9)",
+    "4.8 (3.1)",
+    "4.6 (3.5)"
+   ],
+   [
+    "Extreme risk",
+    "69 (18.4%)",
+    "61 (16.9%)",
+    "20 (20.0%)",
+    "41(21.2%)"
+   ],
+   [
+    "High risk",
+    "306 (81.6%)",
+    "301 (83.1%)",
+    "80 (80.0%)",
+    "152 (78.8%)"
+   ],
+   [
+    "Comorbidities",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Kidney disease",
+    "94 (25.1%)",
+    "93 (25.7%)",
+    "21 (21.0%)",
+    "37 (19.2%)"
+   ]
+  ]
+ },
+ {
+  "page": 46,
+  "n_rows": 22,
+  "header": [
+   [
+    "Table 34: Study Population Demographics and Baseline Parameters",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Characteristic",
+    "PORTICO RCT",
+    "",
+    "FlexNav PMA Analysis Cohort (N=100)",
+    "Global FlexNav Cohort (N=193)"
+   ],
+   [
+    "",
+    "(As-Treated)",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 34: Study Population Demographics and Baseline Parameters",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Characteristic",
+    "PORTICO RCT",
+    "",
+    "FlexNav PMA Analysis Cohort (N=100)",
+    "Global FlexNav Cohort (N=193)"
+   ],
+   [
+    "",
+    "(As-Treated)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Portico valve (N=375)",
+    "CAV",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "(N=362)",
+    "",
+    ""
+   ],
+   [
+    "Atrial fibrillation",
+    "122 (32.5%)",
+    "140 (38.7%)",
+    "29 (29.0%)",
+    "57 (29.5%)"
+   ],
+   [
+    "Permanent pacemaker",
+    "55 (14.7%)",
+    "60 (16.6%)",
+    "11 (11.0%)",
+    "18 (9.3%)"
+   ],
+   [
+    "Prior stroke",
+    "28 (7.5%)",
+    "49 (13.5%)",
+    "11 (11.0%)",
+    "15 (7.8%)"
+   ],
+   [
+    "Coronary artery disease",
+    "261 (69.6%)",
+    "250 (69.1%)",
+    "60 (60.0%)",
+    "114 (59.1%)"
+   ],
+   [
+    "Prior coronary stenting",
+    "106 (28.3%)",
+    "103 (28.5%)",
+    "25 (25.0%)",
+    "44 (22.8%)"
+   ],
+   [
+    "Prior bypass graft surgery",
+    "86 (22.9%)",
+    "75 (20.7%)",
+    "14 (14.0%)",
+    "27 (14.0%)"
+   ],
+   [
+    "Prior myocardial infarction",
+    "54 (14.4%)",
+    "40 (11.0%)",
+    "10 (10.0%)",
+    "20 (10.4%)"
+   ],
+   [
+    "Peripheral vascular disease",
+    "18.7% (70/375)",
+    "18.0% (65/362)",
+    "14 (14.0%)",
+    "24 (12.4%)"
+   ],
+   [
+    "Chronic lung disease",
+    "156 (41.6%)",
+    "144 (39.8%)",
+    "27 (27.0%)",
+    "52 (26.9%)"
+   ],
+   [
+    "Porcelain aorta",
+    "11 (2.9%)",
+    "10 (2.8%)",
+    "0 (0%)",
+    "1 (0.5%)"
+   ],
+   [
+    "Severe liver disease",
+    "4 (1.1%)",
+    "3 (0.8%)",
+    "0 (0%)",
+    "0 (0%)"
+   ],
+   [
+    "Pulmonary hypertension",
+    "128 (34.1%)",
+    "124 (34.3%)",
+    "40 (40.0%)",
+    "60 (31.1%)"
+   ],
+   [
+    "Total frailty score (out of 4), mean (SD)",
+    "1.8 (0.9)",
+    "1.9 (0.8)",
+    "1.7 (0.7)",
+    "1.7 (0.7)"
+   ],
+   [
+    "Echocardiographic parameters2",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Aortic valve area, mean (SD), cm2",
+    "0.69 (0.18)",
+    "0.67 (0.16)",
+    "0.68 (0.18)",
+    "0.69 (0.17)"
+   ],
+   [
+    "Mean gradient, mean (SD), mmHg",
+    "46.2 (11.2)",
+    "46.1 (11.8)",
+    "45.1 (13.3)",
+    "44.1 (12.0)"
+   ],
+   [
+    "Data are presented as n (%), mean (SD), n/N (%) or mean (SD) (n). 1 Patients screened after November 15, 2018 were evaluated using risk models developed using STS data from 2011 to 2014 and validated using 2014 to 2016 data. 2 Site-reported echo data",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 51,
+  "n_rows": 12,
+  "header": [
+   [
+    "Table 42: New Permanent Pacemaker Rates (30 Days)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "PORTICO RCT",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 42: New Permanent Pacemaker Rates (30 Days)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "PORTICO RCT",
+    "",
+    "",
+    ""
+   ],
+   [
+    "New Permanent",
+    "(Modified As-Treated)",
+    "",
+    "FlexNav",
+    "Global FlexNav"
+   ],
+   [
+    "Pacemaker",
+    "",
+    "",
+    "Analysis Cohort",
+    "Cohort"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Implantation",
+    "Portico valve",
+    "CAV",
+    "(N=100)",
+    "(N=175)"
+   ],
+   [
+    "",
+    "(N=366)",
+    "(N=361)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Na\u00efve Subjects a",
+    "87 (28.1%)",
+    "35 (11.6%)",
+    "13 (14.6%)",
+    "27 (15.4%)"
+   ],
+   [
+    "Subjects without pre- existing RBBBb",
+    "58 (21.9%)",
+    "25 (9.4%)",
+    "10 (12.5%)",
+    "15 (9.7%)"
+   ],
+   [
+    "Data presented as: Number of Subjects (KM Event Rate, %) a Subjects with a pre-existing pacemaker at baseline are excluded from the numerator and denominator b Subjects with a pre-existing right bundle branch block (RBBB) and a pre-existing pacemaker at baseline are excluded from the numerator and dominator",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ }
+]

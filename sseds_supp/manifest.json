@@ -1,0 +1,486 @@
+[
+ {
+  "pma": "P140031",
+  "supplement": "S052",
+  "date": "2017-09-28",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S052B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S064",
+  "date": "2018-07-26",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S064B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S090",
+  "date": "2019-08-15",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S090B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S125",
+  "date": "2021-05-13",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S125B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 21,
+  "chars": 38033,
+  "rand_mentions": 0,
+  "baseline_mentions": 19
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S182",
+  "date": "2025-04-30",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S182B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 36,
+  "chars": 54722,
+  "rand_mentions": 4,
+  "baseline_mentions": 11
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S088",
+  "date": "2019-06-04",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S088B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S087",
+  "date": "2019-07-29",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S087B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S162",
+  "date": "2024-05-23",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S162B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 34,
+  "chars": 60898,
+  "rand_mentions": 0,
+  "baseline_mentions": 31
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S126",
+  "date": "2021-02-17",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S126B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S010",
+  "date": "2016-08-18",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S010B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 29,
+  "chars": 49943,
+  "rand_mentions": 1,
+  "baseline_mentions": 17
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S198",
+  "date": "2026-04-09",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S198B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S085",
+  "date": "2019-08-16",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S085B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 35,
+  "chars": 62833,
+  "rand_mentions": 4,
+  "baseline_mentions": 32
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S084",
+  "date": "2019-03-13",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S084B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S091",
+  "date": "2019-08-21",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S091B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S112",
+  "date": "2020-09-09",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S112B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 18,
+  "chars": 30130,
+  "rand_mentions": 0,
+  "baseline_mentions": 14
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S028",
+  "date": "2017-06-05",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S028B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 33,
+  "chars": 59847,
+  "rand_mentions": 0,
+  "baseline_mentions": 42
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S107",
+  "date": "2020-07-22",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S107B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P140031",
+  "supplement": "S131",
+  "date": "2021-08-12",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S131B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S076",
+  "date": "2020-08-17",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S076B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S185",
+  "date": "2026-07-14",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S185B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S097",
+  "date": "2021-08-10",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S097B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S174",
+  "date": "2025-08-27",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S174B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 18,
+  "chars": 30931,
+  "rand_mentions": 0,
+  "baseline_mentions": 15
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S010",
+  "date": "2015-03-30",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S010B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 25,
+  "chars": 49128,
+  "rand_mentions": 1,
+  "baseline_mentions": 17
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S104",
+  "date": "2021-10-21",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S104B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S003",
+  "date": "2014-04-03",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S003B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S051",
+  "date": "2018-08-24",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S051B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S109",
+  "date": "2022-04-29",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S109B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S033",
+  "date": "2017-07-10",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S033B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 38,
+  "chars": 59360,
+  "rand_mentions": 4,
+  "baseline_mentions": 29
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S058",
+  "date": "2019-08-16",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S058B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 39,
+  "chars": 67473,
+  "rand_mentions": 7,
+  "baseline_mentions": 30
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S002",
+  "date": "2014-06-12",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S002B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 48,
+  "chars": 99096,
+  "rand_mentions": 4,
+  "baseline_mentions": 42
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S024",
+  "date": "2016-08-22",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S024B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S016",
+  "date": "2015-11-10",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S016B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130021",
+  "supplement": "S083",
+  "date": "2020-12-08",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S083B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P190023",
+  "supplement": "S033",
+  "date": "2026-10-29",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190023S033B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P190023",
+  "supplement": "S024",
+  "date": "2025-01-06",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf19/P190023S024B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130009",
+  "supplement": "S047",
+  "date": "2016-02-16",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S047B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P130009",
+  "supplement": "S034",
+  "date": "2015-10-09",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S034B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 30,
+  "chars": 60312,
+  "rand_mentions": 0,
+  "baseline_mentions": 44
+ },
+ {
+  "pma": "P130009",
+  "supplement": "S057",
+  "date": "2016-08-18",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S057B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 32,
+  "chars": 56888,
+  "rand_mentions": 4,
+  "baseline_mentions": 30
+ },
+ {
+  "pma": "P130009",
+  "supplement": "S037",
+  "date": "2016-02-29",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S037B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 35,
+  "chars": 78445,
+  "rand_mentions": 2,
+  "baseline_mentions": 52
+ },
+ {
+  "pma": "P100009",
+  "supplement": "S028",
+  "date": "2019-03-14",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 37,
+  "chars": 64941,
+  "rand_mentions": 12,
+  "baseline_mentions": 33
+ },
+ {
+  "pma": "P100009",
+  "supplement": "S004",
+  "date": "2014-07-09",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S004B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P100009",
+  "supplement": "S065",
+  "date": "2024-06-20",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S065B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P100009",
+  "supplement": "S030",
+  "date": "2019-06-03",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S030B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P100009",
+  "supplement": "S005",
+  "date": "2014-05-22",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S005B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P100009",
+  "supplement": "S017",
+  "date": "2016-03-30",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S017B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P100009",
+  "supplement": "S055",
+  "date": "2023-11-20",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S055B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P100009",
+  "supplement": "S078",
+  "date": "2025-08-20",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S078B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P220003",
+  "supplement": "S021",
+  "date": "2024-11-07",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220003S021B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P220003",
+  "supplement": "S029",
+  "date": "2026-10-20",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220003S029B.pdf",
+  "status": 200,
+  "have": true,
+  "pages": 38,
+  "chars": 69078,
+  "rand_mentions": 10,
+  "baseline_mentions": 32
+ },
+ {
+  "pma": "P220003",
+  "supplement": "S032",
+  "date": "2026-10-22",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220003S032B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P230007",
+  "supplement": "S002",
+  "date": "2024-06-20",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230007S002B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ },
+ {
+  "pma": "P230007",
+  "supplement": "S015",
+  "date": "2025-08-20",
+  "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf23/P230007S015B.pdf",
+  "status": "HTTP Error 404: Not Found",
+  "have": false
+ }
+]

@@ -1,0 +1,417 @@
+[
+ {
+  "id": "P140031S052",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S064",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S090",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S125",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S125A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S125B.pdf"
+  ]
+ },
+ {
+  "id": "P140031S182",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S182A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S182B.pdf"
+  ]
+ },
+ {
+  "id": "P140031S088",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S087",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S162",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S162A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S162B.pdf"
+  ]
+ },
+ {
+  "id": "P140031S126",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S010",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S010A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S010B.pdf"
+  ]
+ },
+ {
+  "id": "P140031S198",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S085",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S085A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S085B.pdf"
+  ]
+ },
+ {
+  "id": "P140031S084",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S091",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S112",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S112A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S112B.pdf"
+  ]
+ },
+ {
+  "id": "P140031S028",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S028A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf14/P140031S028B.pdf"
+  ]
+ },
+ {
+  "id": "P140031S107",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P140031S131",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S076",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S185",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S097",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S174",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S174A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S174B.pdf"
+  ]
+ },
+ {
+  "id": "P130021S010",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S010A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S010B.pdf"
+  ]
+ },
+ {
+  "id": "P130021S104",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S003",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S051",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S109",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S033",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S033A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S033B.pdf"
+  ]
+ },
+ {
+  "id": "P130021S058",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S058A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S058B.pdf"
+  ]
+ },
+ {
+  "id": "P130021S002",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S002A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130021S002B.pdf"
+  ]
+ },
+ {
+  "id": "P130021S024",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S016",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130021S083",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P190023S033",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P190023S024",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130009S047",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P130009S034",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S034A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S034B.pdf"
+  ]
+ },
+ {
+  "id": "P130009S057",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S057A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S057B.pdf"
+  ]
+ },
+ {
+  "id": "P130009S037",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S037A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf13/P130009S037B.pdf"
+  ]
+ },
+ {
+  "id": "P100009S028",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf"
+  ]
+ },
+ {
+  "id": "P100009S004",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P100009S065",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P100009S030",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P100009S005",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P100009S017",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P100009S055",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P100009S078",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P220003S021",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P220003S029",
+  "retrieved": true,
+  "status": "200",
+  "ssed_link_on_page": true,
+  "links": [
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220003S029A.pdf",
+   "https://www.accessdata.fda.gov/cdrh_docs/pdf22/P220003S029B.pdf"
+  ]
+ },
+ {
+  "id": "P220003S032",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P230007S002",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ },
+ {
+  "id": "P230007S015",
+  "retrieved": false,
+  "status": "HTTP Error 404: Not Found",
+  "ssed_link_on_page": false,
+  "links": []
+ }
+]

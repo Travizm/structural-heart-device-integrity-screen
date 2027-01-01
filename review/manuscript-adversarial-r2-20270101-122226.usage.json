@@ -1,0 +1,21 @@
+{
+  "estimated_cost_usd": 0.0,
+  "cost_status": "unknown",
+  "cost_source": "none",
+  "input_tokens": 12714,
+  "output_tokens": 7518,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "reasoning_tokens": 5482,
+  "total_tokens": 20232,
+  "api_calls": 1,
+  "model": "muse-ember-1.1",
+  "provider": "meta-ai",
+  "session_id": "local-7392b6accdfd1d0a22c79c5503875d7bfa2d829fb0b8f8b4dd8cbbb6e13c9c39",
+  "completed": true,
+  "partial": false,
+  "interrupted": false,
+  "turn_exit_reason": "text_response(finish_reason=stop)",
+  "failed": false,
+  "service_tier": null
+}

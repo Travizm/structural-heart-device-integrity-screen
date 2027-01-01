@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="440" viewBox="0 0 660 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="70.0" y1="380.0" x2="635.0" y2="380.0" stroke="#333" stroke-width="1.2"/>
+<line x1="70.0" y1="380.0" x2="70.0" y2="30.0" stroke="#333" stroke-width="1.2"/>
+<line x1="70.0" y1="380.0" x2="70.0" y2="385.0" stroke="#333"/>
+<text x="70.0" y="400.0" font-size="12" text-anchor="middle">0</text>
+<line x1="70.0" y1="380.0" x2="65.0" y2="380.0" stroke="#333"/>
+<text x="62.0" y="384.0" font-size="12" text-anchor="end">0</text>
+<line x1="211.2" y1="380.0" x2="211.2" y2="385.0" stroke="#333"/>
+<text x="211.2" y="400.0" font-size="12" text-anchor="middle">0.25</text>
+<line x1="70.0" y1="292.5" x2="65.0" y2="292.5" stroke="#333"/>
+<text x="62.0" y="296.5" font-size="12" text-anchor="end">0.25</text>
+<line x1="352.5" y1="380.0" x2="352.5" y2="385.0" stroke="#333"/>
+<text x="352.5" y="400.0" font-size="12" text-anchor="middle">0.5</text>
+<line x1="70.0" y1="205.0" x2="65.0" y2="205.0" stroke="#333"/>
+<text x="62.0" y="209.0" font-size="12" text-anchor="end">0.5</text>
+<line x1="493.8" y1="380.0" x2="493.8" y2="385.0" stroke="#333"/>
+<text x="493.8" y="400.0" font-size="12" text-anchor="middle">0.75</text>
+<line x1="70.0" y1="117.5" x2="65.0" y2="117.5" stroke="#333"/>
+<text x="62.0" y="121.5" font-size="12" text-anchor="end">0.75</text>
+<line x1="635.0" y1="380.0" x2="635.0" y2="385.0" stroke="#333"/>
+<text x="635.0" y="400.0" font-size="12" text-anchor="middle">1</text>
+<line x1="70.0" y1="30.0" x2="65.0" y2="30.0" stroke="#333"/>
+<text x="62.0" y="34.0" font-size="12" text-anchor="end">1</text>
+<line x1="70.0" y1="380.0" x2="635.0" y2="30.0" stroke="#999" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M70.0,380.0 L70.0,376.4 L109.6,372.7 L110.1,369.1 L126.4,365.4 L132.2,358.1 L132.2,358.1 L143.4,350.8 L143.4,350.8 L146.3,347.2 L146.8,343.5 L149.0,339.9 L154.8,336.2 L158.5,332.6 L171.7,329.0 L171.8,325.3 L177.3,321.7 L188.1,318.0 L188.6,314.4 L195.4,310.7 L195.7,307.1 L211.2,303.4 L222.6,299.8 L228.2,296.1 L239.5,288.9 L239.5,288.9 L245.2,285.2 L250.8,274.3 L250.8,274.3 L250.8,274.3 L253.6,270.6 L265.5,267.0 L275.7,263.3 L277.9,259.7 L290.4,252.4 L290.4,252.4 L291.1,248.8 L301.6,241.5 L301.6,241.5 L302.3,237.8 L306.3,234.2 L307.3,230.5 L312.9,223.2 L312.9,223.2 L318.6,219.6 L329.9,215.9 L341.2,208.6 L341.2,208.6 L352.5,205.0 L358.1,201.4 L367.5,197.7 L368.7,194.1 L369.4,190.4 L375.1,186.8 L384.1,183.1 L390.2,179.5 L412.8,175.8 L414.6,172.2 L418.0,168.5 L436.7,164.9 L445.6,161.2 L448.0,157.6 L459.8,154.0 L465.5,150.3 L472.8,146.7 L476.8,143.0 L484.7,139.4 L517.6,135.7 L522.0,132.1 L524.9,128.4 L527.7,124.8 L541.2,121.1 L544.6,117.5 L550.2,113.9 L561.5,110.2 L567.2,106.6 L578.5,102.9 L584.1,99.3 L592.1,95.6 L596.9,92.0 L625.8,88.3 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0 L635.0,30.0" fill="none" stroke="#1f3550" stroke-width="1.8"/>
+<text x="352.5" y="428.0" font-size="14" text-anchor="middle">Calculated baseline p-value (continuous variables)</text>
+<text x="18" y="205.0" font-size="14" text-anchor="middle" transform="rotate(-90 18 205.0)">Cumulative proportion</text>
+<text x="98.2" y="54.5" font-size="12.5" text-anchor="start">n = 96 variables, 17 trials</text>
+<text x="98.2" y="71.5" font-size="12.5" text-anchor="start">ECDF AUC = 0.459 (0.5 expected)</text>
+<text x="98.2" y="88.5" font-size="12.5" text-anchor="start" fill="#777">dashed: Uniform(0,1)</text>
+</svg>

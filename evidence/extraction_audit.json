@@ -1,0 +1,498 @@
+{
+ "sample_size": 98,
+ "seed": 42,
+ "results": {
+  "pass": [
+   [
+    "P100009S028",
+    35,
+    "Ventricular Flutter"
+   ],
+   [
+    "P190023",
+    12,
+    "Hypertension"
+   ],
+   [
+    "P120021",
+    14,
+    "Other risk factor"
+   ],
+   [
+    "P140031S085",
+    2,
+    "Society of Thoracic Surgeons (STS) score, %"
+   ],
+   [
+    "P220003S029",
+    46,
+    "STS mortality score (mitral valve repair) (%)"
+   ],
+   [
+    "P100009S028",
+    9,
+    "Creatinine Clearance \u2264 60 mL/min"
+   ],
+   [
+    "P180029",
+    2,
+    "Extreme risk"
+   ],
+   [
+    "P100009",
+    8,
+    "Moderate to Severe Renal Disease"
+   ],
+   [
+    "P100009S028",
+    12,
+    "Elevated BNP or NT-proBNP prior to Enrollment"
+   ],
+   [
+    "P110021",
+    8,
+    "0.82 PCI (percutaneous coronary intervention)"
+   ],
+   [
+    "P190023",
+    14,
+    "Oral controlled"
+   ],
+   [
+    "P130021S033",
+    10,
+    "Chronic lung disease/COPD Home oxygen"
+   ],
+   [
+    "P140031S182",
+    20,
+    "Permanent pacemaker or defibrillator"
+   ],
+   [
+    "P100009S028",
+    82,
+    "Chronic oral anticoagulant"
+   ],
+   [
+    "P190023",
+    34,
+    "Grip strength, <BMI and height-based cut-off"
+   ],
+   [
+    "P100009",
+    0,
+    "Age (years), Mean \u00b1 SD (N)"
+   ],
+   [
+    "P110021",
+    1,
+    "0.07 Male sex, n (%)"
+   ],
+   [
+    "P130021S002",
+    1,
+    "Gender (Male) Gender (Male)"
+   ],
+   [
+    "P220003",
+    10,
+    "Class III"
+   ],
+   [
+    "P120021",
+    3,
+    "Stroke prior to qualifying cryptogenic stroke"
+   ],
+   [
+    "P190023",
+    28,
+    "Hostile chest/Prohibitive chest deformity"
+   ],
+   [
+    "P180029",
+    5,
+    "STS Score (%)"
+   ],
+   [
+    "P110021",
+    11,
+    "0.49 Peripheral vascular disease, n/total n (%)"
+   ],
+   [
+    "P220003S029",
+    35,
+    "Degenerative"
+   ],
+   [
+    "P130021S002",
+    7,
+    "Previous MI Previous MI"
+   ],
+   [
+    "P230007",
+    24,
+    "Mild"
+   ],
+   [
+    "P100041",
+    17,
+    "P ulmonary hypertension, n/total n (%)"
+   ],
+   [
+    "P220003S029",
+    44,
+    "Class III"
+   ],
+   [
+    "P120021",
+    2,
+    "Previous transient ischemic attack"
+   ],
+   [
+    "P130021S058",
+    2,
+    "NYHA class I"
+   ],
+   [
+    "P230007",
+    6,
+    "American Indian/Alaska Native"
+   ],
+   [
+    "P130009",
+    17,
+    "Permanent pacemaker \u2014 no. (%)"
+   ],
+   [
+    "P180029",
+    27,
+    "History of myocardial infarction"
+   ],
+   [
+    "P230007",
+    21,
+    "Prior aortic valve intervention"
+   ],
+   [
+    "P100009S028",
+    58,
+    "Defibrillator (ICD or CRT-D)"
+   ],
+   [
+    "P100009S028",
+    46,
+    "Renal Disease"
+   ],
+   [
+    "P130021S058",
+    9,
+    "Previous reintervention Coronary artery bypass Surgery Percu"
+   ],
+   [
+    "P100009S028",
+    20,
+    "SF-36 Quality of Life Physical Component Score"
+   ],
+   [
+    "P220003",
+    21,
+    "Myocardial infarction"
+   ],
+   [
+    "P220003S029",
+    40,
+    "Health status Demographics and Baseline Characteristics KCCQ"
+   ],
+   [
+    "P140031S085",
+    6,
+    "Previous intervention Coronary artery bypass grafting (CABG)"
+   ],
+   [
+    "P130021S033",
+    3,
+    "III"
+   ],
+   [
+    "P130009",
+    2,
+    "STS score\u2020"
+   ],
+   [
+    "P130009S057",
+    1,
+    "Male Sex"
+   ],
+   [
+    "P220003S029",
+    17,
+    "Hypertension (including treated)"
+   ],
+   [
+    "P140031S182",
+    9,
+    "Unknown"
+   ],
+   [
+    "P190023",
+    35,
+    "15-foot (5m) walk test \u2265Height and sex-based cut-off"
+   ],
+   [
+    "P230007",
+    11,
+    "Declined/unknown"
+   ],
+   [
+    "P100009S028",
+    26,
+    "Prior Stroke or TIA"
+   ],
+   [
+    "P100041",
+    3,
+    "1 1"
+   ],
+   [
+    "P220003",
+    9,
+    "Class II"
+   ],
+   [
+    "P130021S002",
+    10,
+    "Intervention Balloon Valvuloplasty"
+   ],
+   [
+    "P130009",
+    3,
+    "Logistic EuroSCORE\u2021"
+   ],
+   [
+    "P100009S028",
+    34,
+    "Ventricular Fibrillation"
+   ],
+   [
+    "P110021",
+    19,
+    "0.69 Deleterious effects of chest-wall irradiation, n (%)"
+   ],
+   [
+    "P100009",
+    3,
+    "Coronary Artery Disease"
+   ],
+   [
+    "P140031S085",
+    11,
+    "Atrial flutter"
+   ],
+   [
+    "P230007",
+    13,
+    "Atrial fibrillation"
+   ],
+   [
+    "P180029",
+    13,
+    "Hostile chest"
+   ],
+   [
+    "P220003S029",
+    34,
+    "TR etiology Functional"
+   ],
+   [
+    "P220003",
+    0,
+    "Age (years)"
+   ],
+   [
+    "P230007",
+    5,
+    "Asian"
+   ],
+   [
+    "P190023",
+    26,
+    "Peripheral vascular disease"
+   ],
+   [
+    "P100041",
+    12,
+    "Any"
+   ],
+   [
+    "P130021S002",
+    8,
+    "Previous Interventions Coronary Artery Bypass Surgery"
+   ],
+   [
+    "P100009S028",
+    77,
+    "ACEI, ARB or ARNI"
+   ],
+   [
+    "P190023",
+    1,
+    "Female"
+   ],
+   [
+    "P190023",
+    38,
+    "EQ-5D Index score, mean (SD)"
+   ],
+   [
+    "P180029",
+    1,
+    "Female"
+   ],
+   [
+    "P130009",
+    23,
+    "Aortic-valve area \u2014 cm2"
+   ],
+   [
+    "P180029",
+    37,
+    "Class IV"
+   ],
+   [
+    "P130009S057",
+    7,
+    ""
+   ],
+   [
+    "P100009S028",
+    48,
+    "History of Major Bleeds or Bleeding Disorder"
+   ],
+   [
+    "P220003S029",
+    29,
+    "Cancer/malignancy (active or remission)"
+   ],
+   [
+    "P220003",
+    17,
+    "> 3"
+   ],
+   [
+    "P100041",
+    14,
+    "n (%)"
+   ],
+   [
+    "P140031S182",
+    17,
+    "Peripheral vascular disease (PVD)"
+   ],
+   [
+    "P100009S028",
+    21,
+    "Demographics and Baseline Characteristics SF-36 Quality of L"
+   ],
+   [
+    "P140031S182",
+    19,
+    "Atrial flutter"
+   ],
+   [
+    "P100009S028",
+    85,
+    "Statin"
+   ],
+   [
+    "P220003S029",
+    24,
+    "Cardiomyopathy"
+   ],
+   [
+    "P100009S028",
+    81,
+    "Diuretic"
+   ],
+   [
+    "P100009S028",
+    47,
+    "Demographics and Baseline Characteristics History of Anemia"
+   ],
+   [
+    "P220003",
+    27,
+    "1"
+   ],
+   [
+    "P180029",
+    14,
+    "Severe lung disease"
+   ],
+   [
+    "P220003",
+    44,
+    "3"
+   ],
+   [
+    "P180029",
+    32,
+    "History of atrial flutter"
+   ],
+   [
+    "P130021S033",
+    0,
+    "Demographics and Baseline Characteristics Age (years)"
+   ],
+   [
+    "P220003S029",
+    15,
+    "Leadless pacemaker or ICD"
+   ],
+   [
+    "P140031S182",
+    2,
+    "Hispanic or Latino Ethnicity"
+   ],
+   [
+    "P130021S058",
+    7,
+    "Peripheral arterial disease"
+   ],
+   [
+    "P220003S029",
+    10,
+    "Body mass index (kg/m2)"
+   ],
+   [
+    "P130021S002",
+    12,
+    "Prior Stroke Prior Stroke"
+   ],
+   [
+    "P230007",
+    34,
+    "(174)"
+   ],
+   [
+    "P130009S057",
+    10,
+    ""
+   ],
+   [
+    "P100009S028",
+    45,
+    "Peripheral Vascular Disease"
+   ],
+   [
+    "P220003",
+    37,
+    "Stage V (eGFR <15)"
+   ],
+   [
+    "P130009",
+    21,
+    "Chest-wall deformity \u2014 no. (%)"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+study	trial	randomised_n	table_n	population	randomised_equals_table
+P100009	EVEREST II	279	279	no label printed (all randomised)	yes
+P120021	RESPECT	980	980	ITT	yes
+P130009	PARTNER II Cohort B	560	560	ITT	yes
+P180029	REPRISE III	912	912	ITT analysis set	yes
+P190023	PORTICO RCT	750	750	ITT	yes
+P220003	CLASP IID	300	180	mITT (safety); interim analysis of 180 of 300 randomised	no
+P230007	TRILUMINATE	350	350	ITT (randomised cohort)	yes
+P110021	PARTNER I Cohort A	699	699	no label printed (all randomised)	yes
+P100041	PARTNER I Cohort B	358	358	no label printed (all randomised)	yes
+P140031S182	EARLY TAVR	901	901	ITT	yes
+P140031S085	PARTNER 3	1000	950	AT	no
+P130021S033	SURTAVI	1746	1660	mITT	no
+P130021S058	Evolut Low Risk	1468	1403	AT	no
+P130021S002	CoreValve High Risk	795	795	ITT	yes
+P130009S057	PARTNER II Cohort A	2032	2032	ITT	yes
+P100009S028	COAPT	614	614	ITT	yes
+P220003S029	CLASP II TR	450	442	mITT	no

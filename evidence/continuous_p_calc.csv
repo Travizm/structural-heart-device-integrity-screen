@@ -1,0 +1,97 @@
+"study","variable","p_calc","p_reported"
+"P100009","Age (years); Mean ± SD (N)",0.325,0.321
+"P100009","LV Ejection Fraction (%); Mean ± SD (N)",0.649,0.649
+"P100009","LV Internal Diameter systole (cm); Mean ± SD (N)",0.071,0.161
+"P120021","Age; years",0.43,0.491
+"P120021","Time from stroke to randomization; days",1,0.891
+"P130009","Age – yr",0.4111,0.4439
+"P130009","STS score†",0.1359,0.1461
+"P130009","Logistic EuroSCORE‡",0.0999,0.2994
+"P130009","Aortic-valve area — cm2",1,0.7702
+"P130009","Mean aortic-valve gradient — mmHg",0.9325,0.9655
+"P130009","Mean LVEF — %",0.6648,0.7558
+"P180029","Age at time of consent (years)",0.84,NA
+"P180029","EuroSCORE 2011 (%)",1,NA
+"P180029","STS Score (%)",0.48,NA
+"P180029","Mini-cognitive assessment for dementia score",0.31,NA
+"P180029","Katz Index Activities of Daily Living score",1,NA
+"P180029","Gait speed average to walk 5 meters (seconds)",1,NA
+"P180029","Falls in the past 6 months",0.3,NA
+"P180029","Maximal grip strength average (kg)",0.32,NA
+"P190023","Age; mean (SD); y",0.19,NA
+"P190023","Mean (SD)",0.42,NA
+"P190023","EuroSCORE II; %",0.69,NA
+"P190023","Total frailty score (out of 4); mean (SD)",0.11,NA
+"P190023","KCCQ-OS score; mean (SD)",0.53,NA
+"P190023","EQ-5D Index score; mean (SD)",0.48,NA
+"P190023","Six-minute walk distance; mean (SD); m",0.88,NA
+"P190023","Aortic valve area; mean (SD); cm2",0.41,NA
+"P190023","Mean gradient; mean (SD); mm Hg",0.72,NA
+"P190023","Ejection fraction; mean (SD); %",0.9,NA
+"P220003","Age (years)",0.924,0.926
+"P220003","Body mass index (kg/m²)",0.713,0.499
+"P220003","Left ventricular ejection fraction (LVEF; %)",0.346,0.346
+"P220003","Society of Thoracic Surgeons (STS) score for mitral valve replacement ",0.209,0.437
+"P220003","STS score for mitral valve repair (%)",0.222,0.476
+"P220003","European System for Cardiac Operative Risk Evaluation (EuroSCORE) II (",0.669,0.736
+"P220003","Total number of days hospitalized for heart failure in the last 12 mon",0.734,0.678
+"P230007","Age",0.8,NA
+"P230007","Body mass index (BMI; kg/m2)",0.87,NA
+"P230007","Coaptation gap (mm)",0.15,NA
+"P230007","(174)",0.46,NA
+"P230007","(169)",0.32,NA
+"P110021","Table 9 - Patient Baseline Demogra phics TAVI (SAPIEN) AVR (Control) C",0.07,0.07
+"P110021","0.82 STS score b; mean-iSD",0.7,0.61
+"P110021","0.64 Echocardiographic findings Aortic valve area - cm2 0.7±0.2. 0.11I",0.41,0.42
+"P100041","Age (yr); mean±SD",0.91,0.95
+"P100041","S TS scoreb; mean±SD",0.21,0.21
+"P140031S182","Table 3. Patient Demographics and Baseline Characteristics (ITT Popula",0.32,NA
+"P140031S182","Society of Thoracic Surgeons (STS) score",0.13,NA
+"P140031S182","Echocardiographic findings Aortic valve area (cm2)",3e-10,NA
+"P140031S182","Aortic valve mean gradient (mmHg)",0.25,NA
+"P140031S182","Left ventricular ejection fraction (LVEF) (%)",1,NA
+"P140031S085","Demographics and Baseline Characteristics Age - years",0.44,NA
+"P140031S085","Society of Thoracic Surgeons (STS) score; %",1,NA
+"P140031S085","Echocardiographic findings (Valve Implant Population) Valve area (cm2)",1,NA
+"P140031S085","Demographics and Baseline Characteristics Mean gradient (mmHg)",0.18,NA
+"P140031S085","Mean left ventricular ejection fraction (LVEF); %",0.39,NA
+"P130021S033","Demographics and Baseline Characteristics Age (years)",0.51,NA
+"P130021S033","STS Score (risk of mortality; %) Logistic EuroScore (%)",0.43,NA
+"P130021S033","Echocardiographic findings—Implanted Population Effective orifice area",0.39,NA
+"P130021S058","Demographics and Baseline Characteristics Age (years)",0.11,NA
+"P130021S058","STS score; %",1,NA
+"P130021S058","Echocardiographic findings - Implanted Population Aortic valve area (c",1,NA
+"P130021S058","Mean gradient (mmHg)",0.54,NA
+"P100009S028","Demographics and Baseline Characteristics Age at Registration (year)",0.2225,0.2186
+"P100009S028","Height (cm)",0.3,0.25
+"P100009S028","Weight (kg)",0.7923,0.8002
+"P100009S028","Body Mass Index (kg/m2)",0.834,0.988
+"P100009S028","Serum Creatinine (mg/dL)",1,0.8362
+"P100009S028","Creatinine Clearance (mL/min)",0.1567,0.1552
+"P100009S028","BNP (pg/mL)",0.9837,0.9833
+"P100009S028","NT-proBNP (pg/mL)",0.5265,0.5194
+"P100009S028","KCCQ Overall Summary Score",0.3914,0.3907
+"P100009S028","Six Minute Walk Test Distance (meters)",0.135,0.1359
+"P100009S028","SF-36 Quality of Life Physical Component Score",0.6068,0.6336
+"P100009S028","Demographics and Baseline Characteristics SF-36 Quality of Life Mental",0.1802,0.1883
+"P100009S028","STS Replacement Score (%)",0.1399,0.1565
+"P100009S028","STS Repair Score (%)",0.3679,0.3939
+"P100009S028","Effective Regurgitant Orifice Area (EROA; cm2)",0.4182,0.4203
+"P100009S028","Left Ventricular Ejection Fraction (LVEF; %)",1,0.9717
+"P100009S028","Left Ventricular End Systolic Dimension (LVESD; cm)",1,0.8172
+"P100009S028","Demographics and Baseline Characteristics Left Ventricular End Diastol",1,0.7958
+"P100009S028","Left Ventricular End Systolic Volume (LVESV; mL)",0.8052,0.8085
+"P100009S028","Left Ventricular End Diastolic Volume (LVEDV; mL)",0.5668,0.5667
+"P100009S028","LVEDV Index (mL/m2)",0.556,0.557
+"P100009S028","Right Ventricular Systolic Pressure (RVSP; mmHg)",0.616,0.609
+"P220003S029","ient Demographics and Baseline Characteristics - mITT Population. Demo",0.13,NA
+"P220003S029","Body mass index (kg/m2)",0.85,NA
+"P220003S029","Tricuspid valve coaptation gap (septo-lateral) (mm)",0.81,NA
+"P220003S029","Health status Demographics and Baseline Characteristics KCCQ-OSS",0.27,NA
+"P220003S029","6MWD (meters)",0.28,NA
+"P220003S029","STS mortality score (mitral valve repair) (%)",0.61,NA
+"P220003S029","EuroSCORE II (%)",1,NA
+"P220003S029","Katz activities of daily living score",1,NA
+"P130009S057","Demographics & Characteristic*",0.5,NA
+"P130021S002","Demographic Demographic Age (yrs)",0.5286,0.5102
+"P130021S002","STS Score (Risk of",0.364,0.268

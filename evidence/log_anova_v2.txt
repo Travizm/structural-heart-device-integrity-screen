@@ -1,0 +1,2 @@
+anova_data rows: 96 studies: 17 
+names: anova_ecdf, anova_pvalues, anova_all_results 

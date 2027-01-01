@@ -1,0 +1,3103 @@
+[
+ {
+  "page": 13,
+  "n_rows": 8,
+  "header": [
+   [
+    "",
+    "30 Days",
+    "",
+    "6 Months",
+    "",
+    "1 Year",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)",
+    "Device Group (N=294)",
+    "Control Group (N=148)",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "Follow-up visit",
+    "97.6%",
+    "90.3%",
+    "95.3%",
+    "93.1%",
+    "98.0%",
+    "95.8%"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "30 Days",
+    "",
+    "6 Months",
+    "",
+    "1 Year",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)",
+    "Device Group (N=294)",
+    "Control Group (N=148)",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "Follow-up visit",
+    "97.6%",
+    "90.3%",
+    "95.3%",
+    "93.1%",
+    "98.0%",
+    "95.8%"
+   ],
+   [
+    "compliance\u2020",
+    "(285/292)",
+    "(130/144)",
+    "(261/274)",
+    "(121/130)",
+    "(248/253)",
+    "(115/120)"
+   ],
+   [
+    "*Patients were eligible if they were alive, did not exit the study, and completed the",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "visit or remained in their visit window. Follow-up windows: 30-day (23\u201337 days), 6-",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "month (150\u2013210), 1-year (320\u2013410).",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "\u2020Categorical variables: % (no./total no.).",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 13,
+  "n_rows": 19,
+  "header": [
+   [
+    "Table 3. Patient Demographics and Baseline Characteristics - mITT Population.",
+    "",
+    ""
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ]
+  ],
+  "rows": [
+   [
+    "Table 3. Patient Demographics and Baseline Characteristics - mITT Population.",
+    "",
+    ""
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "Demographics",
+    "",
+    ""
+   ],
+   [
+    "Age (years)",
+    "79.1 \u00b1 7.28 (294)",
+    "80.2 \u00b1 6.73 (148)"
+   ],
+   [
+    "Sex at birth",
+    "",
+    ""
+   ],
+   [
+    "Female",
+    "48.0% (141/294)",
+    "49.3% (73/148)"
+   ],
+   [
+    "Male",
+    "52.0% (153/294)",
+    "50.7% (75/148)"
+   ],
+   [
+    "Race",
+    "",
+    ""
+   ],
+   [
+    "American Indian or Alaskan Native",
+    "0.0% (0/286)",
+    "0.0% (0/145)"
+   ],
+   [
+    "Asian",
+    "4.2% (12/286)",
+    "4.8% (7/145)"
+   ],
+   [
+    "Black or African American",
+    "1.7% (5/286)",
+    "6.2% (9/145)"
+   ],
+   [
+    "Native Hawaiian or Other Pacific Islander",
+    "0.7% (2/286)",
+    "2.1% (3/145)"
+   ],
+   [
+    "White",
+    "93.4% (267/286)",
+    "86.9% (126/145)"
+   ],
+   [
+    "Other",
+    "0.0% (0/286)",
+    "0.0% (0/145)"
+   ],
+   [
+    "Multiple",
+    "0.0% (0/286)",
+    "0.0% (0/145)"
+   ],
+   [
+    "Body mass index (kg/m2)",
+    "26.6 \u00b1 5.30 (293)",
+    "26.7 \u00b1 5.25 (148)"
+   ],
+   [
+    "Medical history",
+    "",
+    ""
+   ],
+   [
+    "Atrial fibrillation",
+    "91.8% (270/294)",
+    "91.2% (135/148)"
+   ]
+  ]
+ },
+ {
+  "page": 14,
+  "n_rows": 36,
+  "header": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "Chronic obstructive pulmonary disease",
+    "16.7% (49/294)",
+    "14.2% (21/148)"
+   ]
+  ],
+  "rows": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "Chronic obstructive pulmonary disease",
+    "16.7% (49/294)",
+    "14.2% (21/148)"
+   ],
+   [
+    "Conventional pacemaker or ICD",
+    "13.3% (39/294)",
+    "14.9% (22/148)"
+   ],
+   [
+    "Cardiac resynchronization therapy",
+    "2.4% (7/294)",
+    "0.7% (1/148)"
+   ],
+   [
+    "Leadless pacemaker or ICD",
+    "5.4% (12/222)",
+    "6.1% (7/114)"
+   ],
+   [
+    "Dyslipidemia or hyperlipidemia",
+    "75.9% (223/294)",
+    "77.7% (115/148)"
+   ],
+   [
+    "Hypertension (including treated)",
+    "83.3% (245/294)",
+    "91.2% (135/148)"
+   ],
+   [
+    "Cirrhosis",
+    "8.2% (24/294)",
+    "9.5% (14/148)"
+   ],
+   [
+    "Other liver disease",
+    "9.2% (27/294)",
+    "7.4% (11/148)"
+   ],
+   [
+    "Renal insufficiency or failure",
+    "68.0% (200/294)",
+    "68.2% (101/148)"
+   ],
+   [
+    "Peripheral arterial disease",
+    "9.9% (29/294)",
+    "5.4% (8/148)"
+   ],
+   [
+    "Aortic valve surgery/intervention",
+    "16.3% (48/294)",
+    "16.2% (24/148)"
+   ],
+   [
+    "Mitral valve surgery/intervention",
+    "21.8% (64/294)",
+    "23.6% (35/148)"
+   ],
+   [
+    "Cardiomyopathy",
+    "19.0% (56/294)",
+    "25.7% (38/148)"
+   ],
+   [
+    "Myocardial infarction (including STEMI,",
+    "9.5% (28/294)",
+    "10.1% (15/148)"
+   ],
+   [
+    "NSTEMI, or UNK)",
+    "",
+    ""
+   ],
+   [
+    "Stroke",
+    "14.6% (43/294)",
+    "15.5% (23/148)"
+   ],
+   [
+    "Percutaneous coronary intervention/stent",
+    "16.7% (49/294)",
+    "13.5% (20/148)"
+   ],
+   [
+    "Pneumonia",
+    "13.9% (41/294)",
+    "10.1% (15/148)"
+   ],
+   [
+    "Cancer/malignancy (active or remission)",
+    "18.4% (54/294)",
+    "19.6% (29/148)"
+   ],
+   [
+    "HF hospitalization history within the last 12",
+    "29.6% (87/294)",
+    "23.0% (34/148)"
+   ],
+   [
+    "months",
+    "",
+    ""
+   ],
+   [
+    "Echocardiography measurements",
+    "",
+    ""
+   ],
+   [
+    "TR severity\u2020",
+    "",
+    ""
+   ],
+   [
+    "Severe",
+    "58.2% (171/294)",
+    "57.4% (85/148)"
+   ],
+   [
+    "Massive",
+    "26.9% (79/294)",
+    "29.7% (44/148)"
+   ],
+   [
+    "Torrential",
+    "15.0% (44/294)",
+    "12.8% (19/148)"
+   ],
+   [
+    "TR etiology",
+    "",
+    ""
+   ],
+   [
+    "Functional",
+    "77.1% (225/292)",
+    "75.0% (111/148)"
+   ],
+   [
+    "Degenerative",
+    "7.2% (21/292)",
+    "6.1% (9/148)"
+   ],
+   [
+    "Mixed",
+    "15.4% (45/292)",
+    "16.9% (25/148)"
+   ],
+   [
+    "Lead-related",
+    "0.3% (1/292)",
+    "1.4% (2/148)"
+   ],
+   [
+    "Indeterminate",
+    "0.0% (0/292)",
+    "0.7% (1/148)"
+   ],
+   [
+    "Tricuspid valve coaptation gap (septo-lateral) (mm)",
+    "5.1 \u00b1 2.13 (71)",
+    "5.0 \u00b1 1.81 (34)"
+   ],
+   [
+    "Health status",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 15,
+  "n_rows": 30,
+  "header": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "KCCQ-OSS",
+    "57.0 \u00b1 22.91 (292)",
+    "59.5 \u00b1 22.14 (148)"
+   ]
+  ],
+  "rows": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "KCCQ-OSS",
+    "57.0 \u00b1 22.91 (292)",
+    "59.5 \u00b1 22.14 (148)"
+   ],
+   [
+    "6MWD (meters)",
+    "257.6 \u00b1 111.64 (293)",
+    "269.6 \u00b1 109.91 (148)"
+   ],
+   [
+    "New York Heart Association class",
+    "",
+    ""
+   ],
+   [
+    "Class I",
+    "0.0% (0/294)",
+    "0.0% (0/148)"
+   ],
+   [
+    "Class II",
+    "40.8% (120/294)",
+    "42.6% (63/148)"
+   ],
+   [
+    "Class III",
+    "58.8% (173/294)",
+    "56.8% (84/148)"
+   ],
+   [
+    "Class IV",
+    "0.3% (1/294)",
+    "0.7% (1/148)"
+   ],
+   [
+    "STS mortality score (mitral valve repair) (%)",
+    "7.6 \u00b1 5.99 (294)",
+    "7.3 \u00b1 5.38 (148)"
+   ],
+   [
+    "EuroSCORE II (%)",
+    "5.0 \u00b1 3.62 (294)",
+    "5.0 \u00b1 3.54 (148)"
+   ],
+   [
+    "CSHA clinical frailty scale",
+    "",
+    ""
+   ],
+   [
+    "Non-frail to mildly frail (1-5)",
+    "94.9% (277/292)",
+    "94.6% (140/148)"
+   ],
+   [
+    "Moderately to severely frail (6-9)",
+    "5.1% (15/292)",
+    "5.4% (8/148)"
+   ],
+   [
+    "Katz activities of daily living score",
+    "5.9 \u00b1 0.46 (292)",
+    "5.9 \u00b1 0.40 (148)"
+   ],
+   [
+    "Medication use",
+    "",
+    ""
+   ],
+   [
+    "Beta blockers",
+    "72.1% (212/294)",
+    "76.4% (113/148)"
+   ],
+   [
+    "ACE-I or ARBs or ARNI",
+    "39.1% (115/294)",
+    "42.6% (63/148)"
+   ],
+   [
+    "Vasodilators",
+    "9.9% (29/294)",
+    "8.8% (13/148)"
+   ],
+   [
+    "Diuretics",
+    "98.0% (288/294)",
+    "98.6% (146/148)"
+   ],
+   [
+    "SGLT2 inhibitor",
+    "19.7% (58/294)",
+    "17.6% (26/148)"
+   ],
+   [
+    "ICD: implantable cardioverter defibrillator; STEMI: ST-segment elevation myocardial infarction;",
+    "",
+    ""
+   ],
+   [
+    "NSTEMI: Non-ST-segment elevation myocardial infarction; UNK: Unknown; KCCQ-OSS: Kansas",
+    "",
+    ""
+   ],
+   [
+    "City Cardiomyopathy Questionnaire overall summary score; 6MWD: 6-minute walk distance; STS:",
+    "",
+    ""
+   ],
+   [
+    "Society of Thoracic Surgeons; TR: tricuspid regurgitation; EuroSCORE: European System for",
+    "",
+    ""
+   ],
+   [
+    "Cardiac Operative Risk Evaluation; CSHA: Canadian Study of Health and Aging; ACE-Is:",
+    "",
+    ""
+   ],
+   [
+    "angiotensin-converting enzyme inhibitors; ARBs: angiotensin II receptor blockers; ARNIs:",
+    "",
+    ""
+   ],
+   [
+    "angiotensin receptor-neprilysin inhibitors; SGLT2: sodium-glucose cotransporter-2.",
+    "",
+    ""
+   ],
+   [
+    "*Categorical variables: % (no./total no.); continuous variables: mean \u00b1 standard deviation (total no.).",
+    "",
+    ""
+   ],
+   [
+    "\u2020TR severity was evaluated on the 5-grade scale by Hahn et al. (2017).",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 17,
+  "n_rows": 20,
+  "header": [
+   [
+    "Table 6. Results of the Primary Endpoint Components at 6 Months - mITT Population",
+    "",
+    ""
+   ],
+   [
+    "Component",
+    "Results*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ]
+  ],
+  "rows": [
+   [
+    "Table 6. Results of the Primary Endpoint Components at 6 Months - mITT Population",
+    "",
+    ""
+   ],
+   [
+    "Component",
+    "Results*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "All-cause mortality",
+    "5.6% [3.5%, 9.0%]",
+    "2.3% [0.7%, 6.9%]"
+   ],
+   [
+    "Cardiovascular mortality",
+    "3.9% [2.2%, 6.9%]",
+    "1.5% [0.4%, 6.0%]"
+   ],
+   [
+    "Durable RVAD implantation or heart transplant\u2020",
+    "",
+    ""
+   ],
+   [
+    "",
+    "0.0% [0.0%, 1.1%]",
+    "0.0% [0.0%, 2.4%]"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "Tricuspid valve surgery or tricuspid intervention (elective or non-elective)",
+    "2.8% [1.4%, 5.5%]",
+    "3.7% [1.6%, 8.7%]"
+   ],
+   [
+    "Heart failure hospitalizations",
+    "8.8% [6.0%, 12.7%]",
+    "5.8% [2.9%, 11.2%]"
+   ],
+   [
+    "Annualized rate",
+    "0.30 [0.22, 0.41]",
+    "0.22 [0.14, 0.37]"
+   ],
+   [
+    "Change in KCCQ-OSS from baseline",
+    "16.4 \u00b1 22.60 (255)",
+    "4.8 \u00b1 16.15 (119)"
+   ],
+   [
+    "RVAD: right ventricular assist device; KCCQ-OSS: Kansas City Cardiomyopathy Questionnaire",
+    "",
+    ""
+   ],
+   [
+    "overall summary score.",
+    "",
+    ""
+   ],
+   [
+    "*Categorical variables: Kaplan-Meier estimated rate [95% CI] or annualized rate [95% CI];",
+    "",
+    ""
+   ],
+   [
+    "continuous variables: mean \u00b1 standard deviation (total no.). Confidence intervals (CIs) are",
+    "",
+    ""
+   ],
+   [
+    "provided for information purposes only without multiplicity adjustment.",
+    "",
+    ""
+   ],
+   [
+    "\u2020No observed events of durable RVAD implantation or heart transplant: to represent uncertainty,",
+    "",
+    ""
+   ],
+   [
+    "CIs were calculated using the Rule of Three Method based on the number of patients at risk at 6",
+    "",
+    ""
+   ],
+   [
+    "months.",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 18,
+  "n_rows": 17,
+  "header": [
+   [
+    "Table 7. Results of Hierarchically Tested Secondary Effectiveness Endpoints \u2013 mITT",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Population.",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Secondary Endpoint",
+    "Device Group",
+    "Control Group",
+    "Difference /Ratio",
+    "P- Value",
+    "Result"
+   ]
+  ],
+  "rows": [
+   [
+    "Table 7. Results of Hierarchically Tested Secondary Effectiveness Endpoints \u2013 mITT",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Population.",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Secondary Endpoint",
+    "Device Group",
+    "Control Group",
+    "Difference /Ratio",
+    "P- Value",
+    "Result"
+   ],
+   [
+    "Change in KCCQ-OSS from screening/ baseline to 3 months*",
+    "20.7 \u00b1 22.50 (267)",
+    "5.7 \u00b1 17.07 (130)",
+    "15.0 [11.0]",
+    "<.001",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Endpoint"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "met"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Reduction in TR grade by at least one grade at 6 months\u2020",
+    "86.0% (221/257)",
+    "40.0% (46/115)",
+    "46.0% [35.5%]",
+    "<.001",
+    "Endpoint met"
+   ],
+   [
+    "Change in KCCQ-OSS from screening/ baseline to 6 months*",
+    "16.4 \u00b1 22.60 (255)",
+    "4.8 \u00b1 16.15 (119)",
+    "11.6 [7.5]",
+    "<.001",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Endpoint"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "met"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Reduction in TR grade by at least one grade at 1 year\u2021,\u00a7",
+    "82.6% [77.2%, 86.9%]",
+    "40.9% [32.3%, 50.1%]",
+    "6.9 [4.2]",
+    "<.001",
+    "Endpoint met"
+   ],
+   [
+    "Change in KCCQ-OSS from screening/ baseline to 1 year\u2021,\u2016",
+    "16.9 [14.3, 19.4]",
+    "4.6 [0.9, 8.3]",
+    "12.3 [7.8]",
+    "<.001",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Endpoint"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "met"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 20,
+  "n_rows": 15,
+  "header": [
+   [
+    "15.0",
+    "12.8",
+    "",
+    "2.1 3.9",
+    "",
+    "11.6",
+    "",
+    "1.6 3.5",
+    "",
+    "10.4",
+    "",
+    "1.2 3.3",
+    "",
+    "11.6"
+   ],
+   [
+    "",
+    "",
+    "",
+    "13.1",
+    "",
+    "",
+    "",
+    "16.3",
+    "",
+    "",
+    "",
+    "15.6",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "15.0",
+    "12.8",
+    "",
+    "2.1 3.9",
+    "",
+    "11.6",
+    "",
+    "1.6 3.5",
+    "",
+    "10.4",
+    "",
+    "1.2 3.3",
+    "",
+    "11.6"
+   ],
+   [
+    "",
+    "",
+    "",
+    "13.1",
+    "",
+    "",
+    "",
+    "16.3",
+    "",
+    "",
+    "",
+    "15.6",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "26.9",
+    "29.7",
+    "",
+    "",
+    "",
+    "28.1",
+    "",
+    "",
+    "",
+    "21.7",
+    "",
+    "",
+    "",
+    "23.2"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "48.1",
+    "",
+    "",
+    "",
+    "48.2",
+    "",
+    "47.0",
+    "",
+    "54.5",
+    "",
+    "34.8"
+   ],
+   [
+    "57.1",
+    "55.4",
+    "",
+    "",
+    "",
+    "46.3",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "30.0",
+    "",
+    "",
+    "",
+    "27.6",
+    "",
+    "19.1",
+    "",
+    "19.3",
+    "",
+    "25.9"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "13.2",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "6.1",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "3.6"
+   ]
+  ]
+ },
+ {
+  "page": 20,
+  "n_rows": 16,
+  "header": [
+   [
+    "Table 9. Tricuspid Regurgitation Grade Changes Pre- and",
+    ""
+   ],
+   [
+    "Post-implant Procedure Per Transesophageal Echocardiogram",
+    ""
+   ],
+   [
+    "in the Procedure Room - mITT Population.",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 9. Tricuspid Regurgitation Grade Changes Pre- and",
+    ""
+   ],
+   [
+    "Post-implant Procedure Per Transesophageal Echocardiogram",
+    ""
+   ],
+   [
+    "in the Procedure Room - mITT Population.",
+    ""
+   ],
+   [
+    "Tricuspid Regurgitation Grade Change",
+    "Result*"
+   ],
+   [
+    "5 grade reduction",
+    "0.0% (0/274)"
+   ],
+   [
+    "4 grade reduction",
+    "1.1% (3/274)"
+   ],
+   [
+    "3 grade reduction",
+    "13.1% (36/274)"
+   ],
+   [
+    "2 grade reduction",
+    "41.6% (114/274)"
+   ],
+   [
+    "1 grade reduction",
+    "33.2% (91/274)"
+   ],
+   [
+    "No change",
+    "9.5% (26/274)"
+   ],
+   [
+    "1 grade increase",
+    "1.5% (4/274)"
+   ],
+   [
+    "2 grade increase",
+    "0.0% (0/274)"
+   ],
+   [
+    "3 grade increase",
+    "0.0% (0/274)"
+   ],
+   [
+    "4 grade increase",
+    "0.0% (0/274)"
+   ],
+   [
+    "*% (no./total no.). Only patients with evaluable echocardiogram",
+    ""
+   ],
+   [
+    "were included.",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 22,
+  "n_rows": 6,
+  "header": [
+   [
+    "A. Physical Component Summary Score"
+   ],
+   [
+    ""
+   ],
+   [
+    "B. Mental Component Summary Score"
+   ]
+  ],
+  "rows": [
+   [
+    "A. Physical Component Summary Score"
+   ],
+   [
+    ""
+   ],
+   [
+    "B. Mental Component Summary Score"
+   ],
+   [
+    ""
+   ],
+   [
+    "Figure 9. SF-36 Summary Score by Visit \u2013 mITT Population. The error bars"
+   ],
+   [
+    "represent standard deviations."
+   ]
+  ]
+ },
+ {
+  "page": 23,
+  "n_rows": 14,
+  "header": [
+   [
+    "",
+    "",
+    "0.7",
+    "",
+    "15.7",
+    "",
+    "1.6",
+    "",
+    "11.7",
+    "",
+    "2.5 32.8",
+    "",
+    "13.6",
+    "",
+    "1.8 30.1"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "0.7",
+    "",
+    "15.7",
+    "",
+    "1.6",
+    "",
+    "11.7",
+    "",
+    "2.5 32.8",
+    "",
+    "13.6",
+    "",
+    "1.8 30.1"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "58.8",
+    "",
+    "56.8",
+    "",
+    "46.3",
+    "",
+    "41.3",
+    "",
+    "49.2",
+    "",
+    "",
+    "",
+    "43.8",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "53.1"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "42.6",
+    "",
+    "",
+    "",
+    "51.6",
+    "",
+    "",
+    "",
+    "55.5",
+    "",
+    "42.6",
+    "",
+    ""
+   ],
+   [
+    "40.8",
+    "",
+    "",
+    "",
+    "38.1",
+    "",
+    "",
+    "",
+    "38.7",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "15.0"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "9.2",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "5.6",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 23,
+  "n_rows": 14,
+  "header": [
+   [
+    "Table 10. Key Echocardiographic Parameters \u2013 mITT Population.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Variable",
+    "Summary Statistics\u2020",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "",
+    "Control Group (N=148)",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 10. Key Echocardiographic Parameters \u2013 mITT Population.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Variable",
+    "Summary Statistics\u2020",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "",
+    "Control Group (N=148)",
+    ""
+   ],
+   [
+    "",
+    "Baseline",
+    "1 Year",
+    "Baseline",
+    "1 Year"
+   ],
+   [
+    "TR PISA regurgitant volume (2D) (mL)",
+    "38.2 \u00b1 12.88",
+    "23.0 \u00b1 12.53",
+    "38.6 \u00b1 12.82",
+    "35.2 \u00b1 16.76"
+   ],
+   [
+    "",
+    "(290)",
+    "(179)",
+    "(146)",
+    "(97)"
+   ],
+   [
+    "TR PISA EROA (2D) (cm\u00b2)",
+    "0.49 \u00b1 0.172 (290)",
+    "0.28 \u00b1 0.176 (180)",
+    "0.49 \u00b1 0.185 (146)",
+    "0.48 \u00b1 0.240 (97)"
+   ],
+   [
+    "Tricuspid annulus diameter (end- diastole, apical 4Ch) (cm)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "4.5 \u00b1 0.66",
+    "4.2 \u00b1 0.68",
+    "4.5 \u00b1 0.71",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "4.5 \u00b1 0.75 (108)"
+   ],
+   [
+    "",
+    "(292)",
+    "(241)",
+    "(145)",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "TV diastolic mean gradient (CW) (mmHg)",
+    "1.1 \u00b1 0.58 (278)",
+    "1.9 \u00b1 1.06 (237)",
+    "1.1 \u00b1 0.55 (141)",
+    "1.2 \u00b1 0.82 (110)"
+   ]
+  ]
+ },
+ {
+  "page": 24,
+  "n_rows": 23,
+  "header": [
+   [
+    "Variable",
+    "Summary Statistics\u2020",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "",
+    "Control Group (N=148)",
+    ""
+   ],
+   [
+    "",
+    "Baseline",
+    "1 Year",
+    "Baseline",
+    "1 Year"
+   ]
+  ],
+  "rows": [
+   [
+    "Variable",
+    "Summary Statistics\u2020",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "",
+    "Control Group (N=148)",
+    ""
+   ],
+   [
+    "",
+    "Baseline",
+    "1 Year",
+    "Baseline",
+    "1 Year"
+   ],
+   [
+    "TR vena contracta width* (cm)",
+    "1.3 \u00b1 0.38",
+    "0.68 \u00b1 0.338",
+    "1.2 \u00b1 0.36",
+    "1.1 \u00b1 0.46"
+   ],
+   [
+    "",
+    "(290)",
+    "(234)",
+    "(147)",
+    "(112)"
+   ],
+   [
+    "Cardiac output (L/min)",
+    "4.3 \u00b1 1.22 (284)",
+    "4.3 \u00b1 1.17 (240)",
+    "4.3 \u00b1 1.39 (145)",
+    "4.2 \u00b1 1.30 (111)"
+   ],
+   [
+    "RA volume (mL)",
+    "151.7 \u00b1 90.40",
+    "142.6 \u00b1 97.42",
+    "149.5 \u00b1 82.11",
+    "155.6 \u00b1 84.50"
+   ],
+   [
+    "",
+    "(287)",
+    "(235)",
+    "(144)",
+    "(111)"
+   ],
+   [
+    "RV fractional area change (%)",
+    "33.6 \u00b1 5.92 (284)",
+    "32.7 \u00b1 5.14 (219)",
+    "34.2 \u00b1 5.46 (143)",
+    "33.6 \u00b1 5.42 (100)"
+   ],
+   [
+    "RV end diastolic diameter mid (4Ch) (cm)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "4.0 \u00b1 0.74",
+    "3.7 \u00b1 0.73",
+    "4.0 \u00b1 0.81",
+    "4.0 \u00b1 0.77"
+   ],
+   [
+    "",
+    "(285)",
+    "(229)",
+    "(144)",
+    "(106)"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "RV end diastolic diameter base (4Ch) (cm)",
+    "5.3 \u00b1 0.86 (290)",
+    "5.0 \u00b1 0.80 (241)",
+    "5.3 \u00b1 0.86 (146)",
+    "5.3 \u00b1 0.88 (108)"
+   ],
+   [
+    "Left ventricular ejection fraction (%)",
+    "52.5 \u00b1 7.15",
+    "54.4 \u00b1 5.66",
+    "52.3 \u00b1 7.20",
+    "53.1 \u00b1 6.58"
+   ],
+   [
+    "",
+    "(294)",
+    "(234)",
+    "(148)",
+    "(109)"
+   ],
+   [
+    "IVC diameter (cm)",
+    "2.5 \u00b1 0.61 (283)",
+    "2.2 \u00b1 0.62 (234)",
+    "2.4 \u00b1 0.63 (141)",
+    "2.4 \u00b1 0.76 (106)"
+   ],
+   [
+    "LVOT Doppler stroke volume (mL)",
+    "63.0 \u00b1 19.63",
+    "65.6 \u00b1 18.88",
+    "64.6 \u00b1 20.06",
+    "63.5 \u00b1 18.26"
+   ],
+   [
+    "",
+    "(280)",
+    "(240)",
+    "(144)",
+    "(110)"
+   ],
+   [
+    "RV TAPSE (mm)",
+    "13.3 \u00b1 3.82 (291)",
+    "13.7 \u00b1 3.92 (242)",
+    "13.4 \u00b1 3.63 (145)",
+    "13.6 \u00b1 3.88 (111)"
+   ],
+   [
+    "Mean PAP (mmHg)",
+    "25.7 \u00b1 5.19",
+    "27.1 \u00b1 6.19",
+    "25.5 \u00b1 4.62",
+    "24.4 \u00b1 5.43"
+   ],
+   [
+    "",
+    "(293)",
+    "(242)",
+    "(148)",
+    "(112)"
+   ],
+   [
+    "RV TAPSE/mean PAP (mm/mmHg)",
+    "0.54 \u00b1 0.191 (290)",
+    "0.53 \u00b1 0.200 (239)",
+    "0.54 \u00b1 0.176 (145)",
+    "0.58 \u00b1 0.217 (111)"
+   ]
+  ]
+ },
+ {
+  "page": 25,
+  "n_rows": 30,
+  "header": [
+   [
+    "Table 11. Site-Reported Device- or Procedure-Related Serious Adverse Events - mITT",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Population.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Event",
+    "Device Group (N=294)",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Table 11. Site-Reported Device- or Procedure-Related Serious Adverse Events - mITT",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Population.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Event",
+    "Device Group (N=294)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "30 Days",
+    "",
+    "6 Months",
+    ""
+   ],
+   [
+    "",
+    "No. Events",
+    "Event Rate*",
+    "No. Events",
+    "Event Rate*"
+   ],
+   [
+    "Access-site hematoma",
+    "7",
+    "2.0% (6/294)",
+    "7",
+    "2.0% (6/294)"
+   ],
+   [
+    "Access-site injury",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Anemia",
+    "2",
+    "0.3% (1/294)",
+    "2",
+    "0.3% (1/294)"
+   ],
+   [
+    "Atrial fibrillation/flutter",
+    "0",
+    "0.0% (0/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Cardiogenic shock",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Cellulitis",
+    "0",
+    "0.0% (0/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Chordal rupture",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Constipation",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Device embolization",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Gastrointestinal bleed",
+    "4",
+    "1.4% (4/294)",
+    "4",
+    "1.4% (4/294)"
+   ],
+   [
+    "Heart failure",
+    "2",
+    "0.7% (2/294)",
+    "8",
+    "2.0% (6/294)"
+   ],
+   [
+    "Hematuria",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Hypotension",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Pneumonia",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Pulmonary embolism",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Sepsis",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Single leaflet device attachment",
+    "3",
+    "1.0% (3/294)",
+    "5",
+    "1.7% (5/294)"
+   ],
+   [
+    "Stroke",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Supraventricular tachycardia",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Tricuspid leaflet tear",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Urinary retention",
+    "1",
+    "0.3% (1/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Varicose vein bleeding",
+    "0",
+    "0.0% (0/294)",
+    "1",
+    "0.3% (1/294)"
+   ],
+   [
+    "Worsening tricuspid regurgitation",
+    "2",
+    "0.7% (2/294)",
+    "5",
+    "1.7% (5/294)"
+   ],
+   [
+    "*Categorical variables: % (no./total no.). Event rate was calculated as percentage of patients with",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "an event (no. of patients/total no. of patients). Patients may experience more than 1 event.",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "n_rows": 5,
+  "header": [
+   [
+    "A. Activity Importance 100% 7 11 15 16 20 11 29 80% 19 13 22 19 21 7 60% 5 3 15 17 13 19 7 22 16 40% 19 16 17 19 48 16 21 18 20% 16 18 16 14 14 12 0% Care for Do work chores Climb stairs Walk 1 block Visit family or Recreational yourself or hobbies friends activities 1 2 3 4 5 6",
+    "",
+    ""
+   ],
+   [
+    "B. Symptom Importance 100% 5 3 5 10 6 21 18 11 80% 11 16 43 13 18 12 30 60% 12 27 21 30 18 22 40% 21 20 15 11 20% 43 31 16 14 11 20 9 7 10 7 4 0% Shortness of Fatigue Swelling Poor sleep Pain Depression breath or anxiety 1 2 3 4 5 6",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Figure 11. Patient Preference Survey Baseline Data - mITT Population.",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "A. Activity Importance 100% 7 11 15 16 20 11 29 80% 19 13 22 19 21 7 60% 5 3 15 17 13 19 7 22 16 40% 19 16 17 19 48 16 21 18 20% 16 18 16 14 14 12 0% Care for Do work chores Climb stairs Walk 1 block Visit family or Recreational yourself or hobbies friends activities 1 2 3 4 5 6",
+    "",
+    ""
+   ],
+   [
+    "B. Symptom Importance 100% 5 3 5 10 6 21 18 11 80% 11 16 43 13 18 12 30 60% 12 27 21 30 18 22 40% 21 20 15 11 20% 43 31 16 14 11 20 9 7 10 7 4 0% Shortness of Fatigue Swelling Poor sleep Pain Depression breath or anxiety 1 2 3 4 5 6",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Figure 11. Patient Preference Survey Baseline Data - mITT Population.",
+    ""
+   ],
+   [
+    "",
+    "A total of 440 of the 442 patients were included in the analysis. Two (2)",
+    ""
+   ],
+   [
+    "",
+    "patients did not complete the survey.",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "n_rows": 21,
+  "header": [
+   [
+    "29",
+    "",
+    "7",
+    "",
+    "20",
+    "",
+    "11",
+    "",
+    "15",
+    "",
+    "16"
+   ],
+   [
+    "",
+    "",
+    "11",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "29",
+    "",
+    "7",
+    "",
+    "20",
+    "",
+    "11",
+    "",
+    "15",
+    "",
+    "16"
+   ],
+   [
+    "",
+    "",
+    "11",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "21",
+    "",
+    "13",
+    "",
+    "19",
+    "",
+    "22",
+    "",
+    "19"
+   ],
+   [
+    "7",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "3",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "5",
+    "",
+    "22",
+    "",
+    "15",
+    "",
+    "17",
+    "",
+    "13",
+    "",
+    "19"
+   ],
+   [
+    "7",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "19",
+    "",
+    "16",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "48",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "16",
+    "",
+    "17"
+   ],
+   [
+    "",
+    "",
+    "19",
+    "",
+    "",
+    "",
+    "21",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "16",
+    "",
+    "",
+    "",
+    "18",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "16"
+   ],
+   [
+    "",
+    "",
+    "18",
+    "",
+    "16",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "14",
+    "",
+    "14",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "12"
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "n_rows": 25,
+  "header": [
+   [
+    "5",
+    "",
+    "3",
+    "",
+    "21",
+    "",
+    "10",
+    "",
+    "18",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "5",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "6",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "5",
+    "",
+    "3",
+    "",
+    "21",
+    "",
+    "10",
+    "",
+    "18",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "5",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "6",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "11",
+    "",
+    "11",
+    "",
+    "",
+    "",
+    "16",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "18",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "30",
+    "",
+    "43"
+   ],
+   [
+    "13",
+    "",
+    "",
+    "",
+    "12",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "21",
+    "",
+    "30",
+    "",
+    "12",
+    "",
+    "27",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "22"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "18",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "43",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "20",
+    "",
+    "21",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "15",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "11"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "14",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "31",
+    "",
+    "20",
+    "",
+    "16",
+    "",
+    "",
+    "",
+    "11"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "9",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "10",
+    "",
+    "",
+    "",
+    "7"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "7",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "4"
+   ]
+  ]
+ },
+ {
+  "page": 32,
+  "n_rows": 15,
+  "header": [
+   [
+    "Component",
+    "Results*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "Annualized rate",
+    "0.22 [0.17, 0.29]",
+    "0.21 [0.14, 0.31]"
+   ]
+  ],
+  "rows": [
+   [
+    "Component",
+    "Results*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "Annualized rate",
+    "0.22 [0.17, 0.29]",
+    "0.21 [0.14, 0.31]"
+   ],
+   [
+    "Change in KCCQ-OSS from baseline",
+    "16.36 [13.80, 18.93]",
+    "5.06 [1.35, 8.77]"
+   ],
+   [
+    "Bayesian multiple imputations and inverse probability weighting (IPW) were applied as pre-",
+    "",
+    ""
+   ],
+   [
+    "specified. Results were aggregated across 1,000 imputations.",
+    "",
+    ""
+   ],
+   [
+    "RVAD: right ventricular assist device; KCCQ-OSS: Kansas City Cardiomyopathy Questionnaire",
+    "",
+    ""
+   ],
+   [
+    "overall summary score.",
+    "",
+    ""
+   ],
+   [
+    "*Categorical variables: Weighted Kaplan-Meier estimated rate [95% CI] or weighted annualized",
+    "",
+    ""
+   ],
+   [
+    "rate [95% CI]; continuous variables: LS-means [95% CI] from linear regression model, weighted",
+    "",
+    ""
+   ],
+   [
+    "by IPW, with treatment as the covariate. Confidence intervals (CIs) are provided for information",
+    "",
+    ""
+   ],
+   [
+    "purposes only without multiplicity adjustment.",
+    "",
+    ""
+   ],
+   [
+    "\u2020No observed events of durable RVAD implantation or heart transplant: to represent uncertainty,",
+    "",
+    ""
+   ],
+   [
+    "CIs were calculated using the Rule of Three Method based on the number of patients at risk at 6",
+    "",
+    ""
+   ],
+   [
+    "months.",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 32,
+  "n_rows": 16,
+  "header": [
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "Table 15. Results of the Primary Endpoint Components at 2 Years - mITT Population",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "Table 15. Results of the Primary Endpoint Components at 2 Years - mITT Population",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "Component",
+    "Results*",
+    ""
+   ],
+   [
+    "",
+    "Device Group (N=294)",
+    "Control Group (N=148)"
+   ],
+   [
+    "All-cause mortality",
+    "19.0% [14.8%, 24.3%]",
+    "16.9% [10.9%, 25.8%]"
+   ],
+   [
+    "Cardiovascular mortality",
+    "15.0% [11.2%, 20.0%]",
+    "11.6% [6.6%, 20.0%]"
+   ],
+   [
+    "Durable RVAD implantation or heart transplant\u2020",
+    "",
+    ""
+   ],
+   [
+    "",
+    "0.0% [0.0%, 1.4%]",
+    "0.0% [0.0%, 3.0%]"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "Tricuspid valve surgery or tricuspid intervention (elective or non-elective)",
+    "9.3% [6.3%, 13.8%]",
+    "28.1% [21.0%, 36.9%]"
+   ],
+   [
+    "Heart failure hospitalizations",
+    "20.7% [16.2%, 26.2%]",
+    "25.6% [18.3%, 35.2%]"
+   ],
+   [
+    "Annualized rate",
+    "0.20 [0.16, 0.25]",
+    "0.22 [0.16, 0.29]"
+   ],
+   [
+    "Change in KCCQ-OSS from baseline at 1 year\u2021",
+    "",
+    ""
+   ],
+   [
+    "",
+    "16.36 [13.80, 18.93]",
+    "5.06 [1.35, 8.77]"
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ]
+ }
+]

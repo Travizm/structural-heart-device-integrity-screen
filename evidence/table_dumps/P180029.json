@@ -1,0 +1,772 @@
+[
+ {
+  "page": 24,
+  "n_rows": 21,
+  "header": [
+   [
+    "Measure",
+    "Lotus",
+    "Core Valvea"
+   ],
+   [
+    "Intent-to-treat analysis set",
+    "607",
+    "305"
+   ],
+   [
+    "Not treated with a study valve system (Lotus or CoreValve)",
+    "20",
+    "8"
+   ]
+  ],
+  "rows": [
+   [
+    "Measure",
+    "Lotus",
+    "Core Valvea"
+   ],
+   [
+    "Intent-to-treat analysis set",
+    "607",
+    "305"
+   ],
+   [
+    "Not treated with a study valve system (Lotus or CoreValve)",
+    "20",
+    "8"
+   ],
+   [
+    "Treated with a study valve system but not the assigned randomized study valve system (crossover)",
+    "10",
+    "0"
+   ],
+   [
+    "Implanted analysis set",
+    "577",
+    "297b"
+   ],
+   [
+    "As-treated analysis set (includes crossovers)",
+    "577",
+    "307"
+   ],
+   [
+    "Death before 365 days, no 12-month clinical follow-up performed",
+    "70",
+    "39"
+   ],
+   [
+    "Eligible for 12-month clinical follow-upc",
+    "537",
+    "266"
+   ],
+   [
+    "12-month clinical follow-up completedd",
+    "92.7% (498/537)",
+    "88.7% (236/266)"
+   ],
+   [
+    "12-month follow-up completed <335 dayse",
+    "2",
+    "0"
+   ],
+   [
+    "No 12-month clinical follow-up performed",
+    "39",
+    "30"
+   ],
+   [
+    "Premature discontinuation",
+    "18",
+    "18"
+   ],
+   [
+    "Withdrew consent",
+    "13",
+    "14"
+   ],
+   [
+    "Lost to follow-up",
+    "1",
+    "1"
+   ],
+   [
+    "Investigator discretion",
+    "2",
+    "3"
+   ],
+   [
+    "Completed study",
+    "1",
+    "0"
+   ],
+   [
+    "Other",
+    "1",
+    "0"
+   ],
+   [
+    "Missed 12-month follow-up visit",
+    "21",
+    "12"
+   ],
+   [
+    "With later follow-up visit performed",
+    "0",
+    "0"
+   ],
+   [
+    "No later follow-up visit performed",
+    "21",
+    "12"
+   ],
+   [
+    "12-Month clinical follow-up or deathf",
+    "93.6% (568/607)",
+    "90.2% (275/305)"
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "n_rows": 19,
+  "header": [
+   [
+    "Variable",
+    "Lotus (N=607)",
+    "CoreValve (N=305)"
+   ],
+   [
+    "Age at time of consent (years)",
+    "82.8\u00b17.1 (607)",
+    "82.9\u00b17.6 (305)"
+   ],
+   [
+    "Female",
+    "50.1% (304/607)",
+    "52.1% (159/305)"
+   ]
+  ],
+  "rows": [
+   [
+    "Variable",
+    "Lotus (N=607)",
+    "CoreValve (N=305)"
+   ],
+   [
+    "Age at time of consent (years)",
+    "82.8\u00b17.1 (607)",
+    "82.9\u00b17.6 (305)"
+   ],
+   [
+    "Female",
+    "50.1% (304/607)",
+    "52.1% (159/305)"
+   ],
+   [
+    "Overall Risk Assessments",
+    "",
+    ""
+   ],
+   [
+    "Extreme risk",
+    "23.1% (140/607)",
+    "21.6% (66/305)"
+   ],
+   [
+    "High risk",
+    "76.9% (467/607)",
+    "78.4% (239/305)"
+   ],
+   [
+    "EuroSCORE 2011 (%)",
+    "6.4\u00b15.5 (605)",
+    "6.4\u00b15.5 (304)"
+   ],
+   [
+    "STS Score (%)",
+    "6.7\u00b14.0 (607)",
+    "6.9\u00b14.1 (305)"
+   ],
+   [
+    "STS Score \u2265 8",
+    "31.0% (188/607)",
+    "29.5% (90/305)"
+   ],
+   [
+    "STS Score < 8",
+    "69.0% (419/607)",
+    "70.5% (215/305)"
+   ],
+   [
+    "Porcelain aorta",
+    "4.5% (19/419)",
+    "3.3% (7/215)"
+   ],
+   [
+    "Severe pulmonary hypertension",
+    "8.1% (34/419)",
+    "8.4% (18/215)"
+   ],
+   [
+    "Orthopedic disease",
+    "18.6% (78/419)",
+    "12.6% (27/215)"
+   ],
+   [
+    "Neuromuscular disease",
+    "1.4% (6/419)",
+    "2.3% (5/215)"
+   ],
+   [
+    "Prior chest radiation therapy",
+    "4.1% (17/419)",
+    "3.7% (8/215)"
+   ],
+   [
+    "Hostile chest",
+    "4.1% (17/419)",
+    "4.7% (10/215)"
+   ],
+   [
+    "Severe lung disease",
+    "15.3% (64/419)",
+    "14.0% (30/215)"
+   ],
+   [
+    "CABG at risk with re-operation",
+    "16.0% (67/419)",
+    "20.0% (43/215)"
+   ],
+   [
+    "Childs Class A or B liver disease",
+    "1.7% (7/419)",
+    "1.9% (4/215)"
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "n_rows": 36,
+  "header": [
+   [
+    "Variable",
+    "Lotus (N=607)",
+    "CoreValve (N=305)"
+   ],
+   [
+    "Frailty",
+    "72.6% (304/419)",
+    "70.7% (152/215)"
+   ],
+   [
+    "Age \u2265 90 years",
+    "10.0% (42/419)",
+    "12.6% (27/215)"
+   ]
+  ],
+  "rows": [
+   [
+    "Variable",
+    "Lotus (N=607)",
+    "CoreValve (N=305)"
+   ],
+   [
+    "Frailty",
+    "72.6% (304/419)",
+    "70.7% (152/215)"
+   ],
+   [
+    "Age \u2265 90 years",
+    "10.0% (42/419)",
+    "12.6% (27/215)"
+   ],
+   [
+    "Other",
+    "4.1% (17/419)",
+    "7.0% (15/215)"
+   ],
+   [
+    "General Medical History",
+    "",
+    ""
+   ],
+   [
+    "Diabetes mellitus (medically treated)",
+    "30.9% (187/606)",
+    "32.6% (99/304)"
+   ],
+   [
+    "History of hyperlipidemia (medically treated)",
+    "74.6% (453/607)",
+    "75.7% (230/304)"
+   ],
+   [
+    "History of hypertension",
+    "91.8% (557/607)",
+    "93.8% (286/305)"
+   ],
+   [
+    "History of peripheral vascular disease",
+    "31.1% (187/602)",
+    "25.7% (78/304)"
+   ],
+   [
+    "History of dialysis dependent renal failure",
+    "0.2% (1/603)",
+    "1.3% (4/305)"
+   ],
+   [
+    "COPD - Supplemental oxygen dependent",
+    "6.5% (39/599)",
+    "6.3% (19/303)"
+   ],
+   [
+    "Cardiac History",
+    "",
+    ""
+   ],
+   [
+    "History of coronary artery disease",
+    "71.5% (433/606)",
+    "73.4% (224/305)"
+   ],
+   [
+    "History of myocardial infarction",
+    "18.3% (109/597)",
+    "19.0% (58/305)"
+   ],
+   [
+    "History of congestive heart failure",
+    "77.0% (463/601)",
+    "79.8% (241/302)"
+   ],
+   [
+    "History of percutaneous coronary intervention",
+    "33.1% (201/607)",
+    "32.5% (99/305)"
+   ],
+   [
+    "History of CABG",
+    "23.6% (143/606)",
+    "23.3% (71/305)"
+   ],
+   [
+    "History of atrial fibrillation",
+    "35.1% (213/606)",
+    "31.6% (96/304)"
+   ],
+   [
+    "History of atrial flutter",
+    "4.9% (29/594)",
+    "6.7% (20/300)"
+   ],
+   [
+    "Prior pacemaker implant",
+    "17.8% (108/607)",
+    "19.0% (58/305)"
+   ],
+   [
+    "NYHA functional class",
+    "",
+    ""
+   ],
+   [
+    "Class I",
+    "0.0% (0/607)",
+    "0.0% (0/305)"
+   ],
+   [
+    "Class II",
+    "28.7% (174/607)",
+    "32.1% (98/305)"
+   ],
+   [
+    "Class III",
+    "63.6% (386/607)",
+    "61.0% (186/305)"
+   ],
+   [
+    "Class IV",
+    "7.7% (47/607)",
+    "6.9% (21/305)"
+   ],
+   [
+    "Neurological History",
+    "",
+    ""
+   ],
+   [
+    "History of transient ischemic attack",
+    "8.3% (50/601)",
+    "7.9% (24/303)"
+   ],
+   [
+    "History of cerebrovascular accident",
+    "11.3% (68/603)",
+    "14.5% (44/304)"
+   ],
+   [
+    "Cognitive and Daily Living Assessments",
+    "",
+    ""
+   ],
+   [
+    "Mini-cognitive assessment for dementia score",
+    "3.6\u00b11.4 (599)",
+    "3.7\u00b11.4 (304)"
+   ],
+   [
+    "Katz Index Activities of Daily Living score",
+    "5.6\u00b10.9 (605)",
+    "5.6\u00b11.0 (305)"
+   ],
+   [
+    "Strength and Balance Assessments",
+    "",
+    ""
+   ],
+   [
+    "Use of wheelchair",
+    "5.8% (35/606)",
+    "4.9% (15/305)"
+   ],
+   [
+    "Gait speed average to walk 5 meters (seconds)",
+    "8.7\u00b15.2 (565)",
+    "8.7\u00b14.2 (285)"
+   ],
+   [
+    "Falls in the past 6 months",
+    "0.4\u00b11.1 (604)",
+    "0.5\u00b11.8 (304)"
+   ],
+   [
+    "Maximal grip strength average (kg)",
+    "21.1\u00b110.1 (605)",
+    "20.4\u00b19.7 (303)"
+   ]
+  ]
+ },
+ {
+  "page": 28,
+  "n_rows": 6,
+  "header": [
+   [
+    "Variable",
+    "Lotus (N=607)",
+    "CoreValve (N=305)"
+   ],
+   [
+    "Echocardiographic Findings",
+    "",
+    ""
+   ],
+   [
+    "Aortic valve area (cm2)",
+    "0.69\u00b10.19 (541)",
+    "0.70\u00b10.19 (280)"
+   ]
+  ],
+  "rows": [
+   [
+    "Variable",
+    "Lotus (N=607)",
+    "CoreValve (N=305)"
+   ],
+   [
+    "Echocardiographic Findings",
+    "",
+    ""
+   ],
+   [
+    "Aortic valve area (cm2)",
+    "0.69\u00b10.19 (541)",
+    "0.70\u00b10.19 (280)"
+   ],
+   [
+    "Mean aortic valve gradient (mmHg)",
+    "44.64\u00b113.35 (575)",
+    "43.85\u00b112.31 (294)"
+   ],
+   [
+    "Doppler velocity index",
+    "0.22\u00b10.05 (553)",
+    "0.23\u00b10.05 (292)"
+   ],
+   [
+    "Values are presented as mean\u00b1standard deviation (n) or % (count/sample size) Abbreviations: CABG=coronary artery bypass graft; COPD=chronic obstructive pulmonary disease; NYHA=New York Heart Association; STS=Society of Thoracic Surgeons",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 28,
+  "n_rows": 6,
+  "header": [
+   [
+    "Analysis Set",
+    "Lotus",
+    "CoreValve",
+    "Difference [95%CI]",
+    "One-sided 97.5% UCB a",
+    "Non- Inferiority Margin",
+    "One-sided P value b"
+   ],
+   [
+    "Implanted (N=874)",
+    "(N=577)",
+    "(N=297)",
+    "3.1% [-2.3%, 8.5%]",
+    "8.32%",
+    "10.5%",
+    "0.0027"
+   ],
+   [
+    "",
+    "20.3% (117/576)",
+    "17.2% (51/297)",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Analysis Set",
+    "Lotus",
+    "CoreValve",
+    "Difference [95%CI]",
+    "One-sided 97.5% UCB a",
+    "Non- Inferiority Margin",
+    "One-sided P value b"
+   ],
+   [
+    "Implanted (N=874)",
+    "(N=577)",
+    "(N=297)",
+    "3.1% [-2.3%, 8.5%]",
+    "8.32%",
+    "10.5%",
+    "0.0027"
+   ],
+   [
+    "",
+    "20.3% (117/576)",
+    "17.2% (51/297)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Intent-to- Treat (N=912)",
+    "(N=607)",
+    "(N=305)",
+    "2.8% [-2.4%, 8.0%]",
+    "7.75%",
+    "10.5%",
+    "0.0011"
+   ],
+   [
+    "",
+    "19.0% (114/601)",
+    "16.2% (49/303)",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Rates are presented as % (count/sample size) a: Farrington-Manning upper confidence bound b: P value is from the Farrington-Manning test and based on the standard normal distribution Abbreviations: CI=confidence interval; UCB=upper confidence bound",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 33,
+  "n_rows": 7,
+  "header": [
+   [
+    "Analysis Set",
+    "Lotus",
+    "CoreValve",
+    "Difference [95%CI]",
+    "One- sided 97.5% UCBa",
+    "Non- Inferiority Margin",
+    "P valueb",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Non- Inferiority",
+    "Superiority"
+   ],
+   [
+    "ITT (N=912)",
+    "(N=607)",
+    "(N=305)",
+    "-10.2% [-16.3%, - 4.0%]",
+    "-4.54%",
+    "9.5%",
+    "<0.0001",
+    "0.0006"
+   ]
+  ],
+  "rows": [
+   [
+    "Analysis Set",
+    "Lotus",
+    "CoreValve",
+    "Difference [95%CI]",
+    "One- sided 97.5% UCBa",
+    "Non- Inferiority Margin",
+    "P valueb",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Non- Inferiority",
+    "Superiority"
+   ],
+   [
+    "ITT (N=912)",
+    "(N=607)",
+    "(N=305)",
+    "-10.2% [-16.3%, - 4.0%]",
+    "-4.54%",
+    "9.5%",
+    "<0.0001",
+    "0.0006"
+   ],
+   [
+    "",
+    "15.8% (82/520)",
+    "26.0% (68/262)",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Implanted (N=874)",
+    "(N=577)",
+    "(N=297)",
+    "-10.1% [-16.2%, - 3.9%]",
+    "-4.41%",
+    "9.5%",
+    "<0.0001",
+    "0.0007"
+   ],
+   [
+    "",
+    "15.4% (78/506)",
+    "25.5% (66/259)",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Rates are presented as % (count/sample size). a: Farrington-Manning upper confidence bound b: P value is from the Farrington-Manning test and is based on the standard normal distribution for the non- inferiority testing and from the Chi-square test for the superiority testing. Abbreviations: CI=confidence interval; ITT=intent-to-treat; UCB=upper confidence bound",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 36,
+  "n_rows": 6,
+  "header": [
+   [
+    "Analysis Set",
+    "Lotus",
+    "CoreValve",
+    "Difference [95%CI]",
+    "P value a"
+   ],
+   [
+    "Intent-to-Treat (N=912)",
+    "(N=607)",
+    "(N=305)",
+    "-6.1% [-9.6%, -2.6%]",
+    "<0.0001"
+   ],
+   [
+    "",
+    "0.9% (4/452)",
+    "6.9% (15/216)",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Analysis Set",
+    "Lotus",
+    "CoreValve",
+    "Difference [95%CI]",
+    "P value a"
+   ],
+   [
+    "Intent-to-Treat (N=912)",
+    "(N=607)",
+    "(N=305)",
+    "-6.1% [-9.6%, -2.6%]",
+    "<0.0001"
+   ],
+   [
+    "",
+    "0.9% (4/452)",
+    "6.9% (15/216)",
+    "",
+    ""
+   ],
+   [
+    "Implanted (N=874)",
+    "(N=577)",
+    "(N=297)",
+    "-6.0% [-9.5%, -2.5%]",
+    "<0.0001"
+   ],
+   [
+    "",
+    "0.9% (4/443)",
+    "6.9% (15/216)",
+    "",
+    ""
+   ],
+   [
+    "Rates are presented as % (count/sample size). a: P value is from the Chi-square test for the superiority testing.",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ }
+]

@@ -1,0 +1,97 @@
+study,var,n1,n2,n3,n4,m1,m2,m3,m4,s1,s2,s3,s4,p
+P100009,Age (years); Mean ± SD (N),184,95,,,67.3,65.7,,,12.8,12.9,,,0.321
+P100009,LV Ejection Fraction (%); Mean ± SD (N),182,95,,,60.0,60.6,,,10.1,11.0,,,0.649
+P100009,LV Internal Diameter systole (cm); Mean ± SD (N),181,94,,,3.7,3.5,,,0.9,0.8,,,0.161
+P120021,Age; years,492,476,,,45.7,46.2,,,9.7,10.0,,,0.491
+P120021,Time from stroke to randomization; days,499,481,,,130,130,,,70,69,,,0.891
+P130009,Age – yr,284,276,,,84.0,84.6,,,8.65,8.61,,,0.4439
+P130009,STS score†,284,276,,,10.3,11.0,,,5.38,5.71,,,0.1461
+P130009,Logistic EuroSCORE‡,284,276,,,18.8,21.0,,,14.61,16.92,,,0.2994
+P130009,Aortic-valve area — cm2,284,276,,,0.6,0.6,,,0.18,0.17,,,0.7702
+P130009,Mean aortic-valve gradient — mmHg,284,276,,,45.1,45.2,,,13.64,14.28,,,0.9655
+P130009,Mean LVEF — %,284,276,,,52.3,52.8,,,13.49,13.8,,,0.7558
+P180029,Age at time of consent (years),607,305,,,82.8,82.9,,,7.1,7.6,,,
+P180029,EuroSCORE 2011 (%),605,304,,,6.4,6.4,,,5.5,5.5,,,
+P180029,STS Score (%),607,305,,,6.7,6.9,,,4.0,4.1,,,
+P180029,Mini-cognitive assessment for dementia score,599,304,,,3.6,3.7,,,1.4,1.4,,,
+P180029,Katz Index Activities of Daily Living score,605,305,,,5.6,5.6,,,0.9,1.0,,,
+P180029,Gait speed average to walk 5 meters (seconds),565,285,,,8.7,8.7,,,5.2,4.2,,,
+P180029,Falls in the past 6 months,604,304,,,0.4,0.5,,,1.1,1.8,,,
+P180029,Maximal grip strength average (kg),605,303,,,21.1,20.4,,,10.1,9.7,,,
+P190023,Age; mean (SD); y,381,369,,,83.0,83.7,,,7.6,7.0,,,
+P190023,Mean (SD),381,369,,,6.4,6.6,,,3.4,3.4,,,
+P190023,EuroSCORE II; %,381,369,,,6.8,6.6,,,7.6,5.8,,,
+P190023,Total frailty score (out of 4); mean (SD),381,369,,,1.8,1.9,,,0.9,0.8,,,
+P190023,KCCQ-OS score; mean (SD),375,358,,,55.0,53.9,,,23.2,23.7,,,
+P190023,EQ-5D Index score; mean (SD),373,359,,,0.73,0.74,,,0.19,0.19,,,
+P190023,Six-minute walk distance; mean (SD); m,320,306,,,207.5,208.9,,,116.5,110.2,,,
+P190023,Aortic valve area; mean (SD); cm2,381,367,,,0.68,0.67,,,0.17,0.16,,,
+P190023,Mean gradient; mean (SD); mm Hg,379,368,,,46.2,45.9,,,11.2,11.9,,,
+P190023,Ejection fraction; mean (SD); %,377,367,,,57.3,57.4,,,11.5,11.1,,,
+P220003,Age (years),117,63,,,81.1,81.2,,,6.87,6.24,,,0.926
+P220003,Body mass index (kg/m²),117,63,,,25.9,26.2,,,5.4,4.82,,,0.499
+P220003,Left ventricular ejection fraction (LVEF; %),117,63,,,59.6,58.3,,,8.68,9.04,,,0.346
+P220003,Society of Thoracic Surgeons (STS) score for mitral valve replacement ,117,63,,,5.7,5.1,,,3.27,2.58,,,0.437
+P220003,STS score for mitral valve repair (%),117,63,,,4.1,3.6,,,2.82,2.16,,,0.476
+P220003,European System for Cardiac Operative Risk Evaluation (EuroSCORE) II (,117,63,,,3.9,4.1,,,2.93,3.09,,,0.736
+P220003,Total number of days hospitalized for heart failure in the last 12 mon,38,25,,,8.6,8.0,,,6.87,6.73,,,0.678
+P230007,Age,175,175,,,78.0,77.8,,,7.4,7.2,,,
+P230007,Body mass index (BMI; kg/m2),175,175,,,27.0,26.9,,,5.8,5.2,,,
+P230007,Coaptation gap (mm),137,142,,,5.5,5.2,,,1.8,1.7,,,
+P230007,(174),175,175,,,56.0,54.1,,,23.4,24.2,,,
+P230007,(169),175,175,,,240.5,253.6,,,117.1,129.1,,,
+P110021,Table 9 - Patient Baseline Demogra phics TAVI (SAPIEN) AVR (Control) C,348,351,,,83.6,84.5,,,6.8,6.4,,,0.07
+P110021,0.82 STS score b; mean-iSD,348,351,,,11.8,11.7,,,3.3,3.5,,,0.61
+P110021,0.64 Echocardiographic findings Aortic valve area - cm2 0.7±0.2. 0.11I,348,351,,,42.6,43.5,,,14.6,14.3,,,0.42
+P100041,Age (yr); mean±SD,179,179,,,83.1,83.2,,,8.6,8.3,,,0.95
+P100041,S TS scoreb; mean±SD,179,179,,,11.2,11.9,,,5.8,4.8,,,0.21
+P140031S182,Table 3. Patient Demographics and Baseline Characteristics (ITT Popula,455,446,,,76.0,75.6,,,6.03,5.97,,,
+P140031S182,Society of Thoracic Surgeons (STS) score,455,446,,,1.8,1.7,,,1.0,0.96,,,
+P140031S182,Echocardiographic findings Aortic valve area (cm2),436,425,,,0.9,0.8,,,0.23,0.23,,,
+P140031S182,Aortic valve mean gradient (mmHg),451,442,,,46.5,47.3,,,10.08,10.61,,,
+P140031S182,Left ventricular ejection fraction (LVEF) (%),451,444,,,67.4,67.4,,,6.54,6.68,,,
+P140031S085,Demographics and Baseline Characteristics Age - years,496,454,,,73.3,73.6,,,5.8,6.1,,,
+P140031S085,Society of Thoracic Surgeons (STS) score; %,496,454,,,1.9,1.9,,,0.7,0.6,,,
+P140031S085,Echocardiographic findings (Valve Implant Population) Valve area (cm2),459,424,,,0.8,0.8,,,0.2,0.2,,,
+P140031S085,Demographics and Baseline Characteristics Mean gradient (mmHg),484,442,,,49.4,48.3,,,12.8,11.8,,,
+P140031S085,Mean left ventricular ejection fraction (LVEF); %,472,436,,,65.7,66.2,,,9.0,8.6,,,
+P130021S033,Demographics and Baseline Characteristics Age (years),796,864,,,79.7,79.9,,,6.1,6.2,,,
+P130021S033,STS Score (risk of mortality; %) Logistic EuroScore (%),795,864,,,11.6,11.9,,,8.0,7.6,,,
+P130021S033,Echocardiographic findings—Implanted Population Effective orifice area,786,856,,,47.8,47.2,,,13.8,14.3,,,
+P130021S058,Demographics and Baseline Characteristics Age (years),725,678,,,74.1,73.6,,,5.8,5.9,,,
+P130021S058,STS score; %,725,678,,,1.9,1.9,,,0.7,0.7,,,
+P130021S058,Echocardiographic findings - Implanted Population Aortic valve area (c,716,673,,,0.8,0.8,,,0.2,0.2,,,
+P130021S058,Mean gradient (mmHg),724,678,,,47.0,46.6,,,12.1,12.2,,,
+P100009S028,Demographics and Baseline Characteristics Age at Registration (year),302,312,,,71.7,72.8,,,11.8,10.5,,,0.2186
+P100009S028,Height (cm),301,306,,,170.8,169.9,,,10.4,10.8,,,0.25
+P100009S028,Weight (kg),301,307,,,78.8,78.4,,,17.2,20.1,,,0.8002
+P100009S028,Body Mass Index (kg/m2),300,305,,,27.0,27.1,,,5.8,5.9,,,0.988
+P100009S028,Serum Creatinine (mg/dL),300,306,,,1.8,1.8,,,1.2,1.4,,,0.8362
+P100009S028,Creatinine Clearance (mL/min),299,302,,,50.9,47.8,,,28.5,25.0,,,0.1552
+P100009S028,BNP (pg/mL),208,209,,,1014.8,1017.1,,,1086.0,1212.8,,,0.9833
+P100009S028,NT-proBNP (pg/mL),74,85,,,5174.3,5943.9,,,6566.6,8437.6,,,0.5194
+P100009S028,KCCQ Overall Summary Score,302,309,,,53.2,51.6,,,22.8,23.3,,,0.3907
+P100009S028,Six Minute Walk Test Distance (meters),296,305,,,249.6,234.5,,,123.8,123.5,,,0.1359
+P100009S028,SF-36 Quality of Life Physical Component Score,299,308,,,33.0,32.6,,,9.1,10.0,,,0.6336
+P100009S028,Demographics and Baseline Characteristics SF-36 Quality of Life Mental,299,308,,,46.7,45.3,,,12.7,13.0,,,0.1883
+P100009S028,STS Replacement Score (%),302,312,,,7.8,8.5,,,5.5,6.2,,,0.1565
+P100009S028,STS Repair Score (%),302,312,,,5.6,6.0,,,5.6,5.4,,,0.3939
+P100009S028,Effective Regurgitant Orifice Area (EROA; cm2),289,302,,,0.41,0.4,,,0.15,0.15,,,0.4203
+P100009S028,Left Ventricular Ejection Fraction (LVEF; %),281,294,,,31.3,31.3,,,9.1,9.6,,,0.9717
+P100009S028,Left Ventricular End Systolic Dimension (LVESD; cm),301,306,,,5.3,5.3,,,0.9,0.9,,,0.8172
+P100009S028,Demographics and Baseline Characteristics Left Ventricular End Diastol,301,307,,,6.2,6.2,,,0.7,0.8,,,0.7958
+P100009S028,Left Ventricular End Systolic Volume (LVESV; mL),281,294,,,135.5,134.3,,,56.1,60.3,,,0.8085
+P100009S028,Left Ventricular End Diastolic Volume (LVEDV; mL),281,294,,,194.4,191.0,,,69.2,72.9,,,0.5667
+P100009S028,LVEDV Index (mL/m2),279,288,,,102.3,100.6,,,33.7,35.0,,,0.557
+P100009S028,Right Ventricular Systolic Pressure (RVSP; mmHg),253,275,,,44.0,44.6,,,13.4,14.0,,,0.609
+P220003S029,ient Demographics and Baseline Characteristics - mITT Population. Demo,294,148,,,79.1,80.2,,,7.28,6.73,,,
+P220003S029,Body mass index (kg/m2),293,148,,,26.6,26.7,,,5.3,5.25,,,
+P220003S029,Tricuspid valve coaptation gap (septo-lateral) (mm),71,34,,,5.1,5.0,,,2.13,1.81,,,
+P220003S029,Health status Demographics and Baseline Characteristics KCCQ-OSS,292,148,,,57.0,59.5,,,22.91,22.14,,,
+P220003S029,6MWD (meters),293,148,,,257.6,269.6,,,111.64,109.91,,,
+P220003S029,STS mortality score (mitral valve repair) (%),294,148,,,7.6,7.3,,,5.99,5.38,,,
+P220003S029,EuroSCORE II (%),294,148,,,5.0,5.0,,,3.62,3.54,,,
+P220003S029,Katz activities of daily living score,292,148,,,5.9,5.9,,,0.46,0.4,,,
+P130009S057,Demographics & Characteristic*,1011,1021,,,81.5,81.7,,,6.7,6.7,,,
+P130021S002,Demographic Demographic Age (yrs),394,401,,,83.2,83.5,,,7.1,6.3,,,0.5102
+P130021S002,STS Score (Risk of,394,401,,,7.3,7.5,,,3.0,3.2,,,0.268

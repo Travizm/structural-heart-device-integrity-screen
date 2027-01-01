@@ -1,0 +1,117 @@
+{
+ "sseds": [
+  {
+   "pma": "P000049",
+   "device": "NMT CardioSEAL",
+   "pages": 14,
+   "chars": 31974,
+   "tokens": 7948,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P050006",
+   "device": "Gore HELEX septal occluder",
+   "pages": 30,
+   "chars": 66760,
+   "tokens": 19864,
+   "has_baseline_text": false
+  },
+  {
+   "pma": "P100009",
+   "device": "Abbott MitraClip",
+   "pages": 42,
+   "chars": 103863,
+   "tokens": 27907,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P100041",
+   "device": "Edwards SAPIEN",
+   "pages": 38,
+   "chars": 85282,
+   "tokens": 21446,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P110021",
+   "device": "Edwards SAPIEN (2012)",
+   "pages": 55,
+   "chars": 128616,
+   "tokens": 33579,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P120021",
+   "device": "Abbott Amplatzer PFO Occluder",
+   "pages": 30,
+   "chars": 58470,
+   "tokens": 14917,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P130009",
+   "device": "Edwards SAPIEN XT",
+   "pages": 60,
+   "chars": 125419,
+   "tokens": 34998,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P130021",
+   "device": "Medtronic CoreValve",
+   "pages": 42,
+   "chars": 86718,
+   "tokens": 24785,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P140031",
+   "device": "Edwards SAPIEN 3",
+   "pages": 44,
+   "chars": 96686,
+   "tokens": 25975,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P180029",
+   "device": "Boston Scientific LOTUS Edge",
+   "pages": 44,
+   "chars": 91479,
+   "tokens": 24529,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P190023",
+   "device": "Abbott Portico/Navitor",
+   "pages": 55,
+   "chars": 136160,
+   "tokens": 38200,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P220003",
+   "device": "Edwards PASCAL",
+   "pages": 40,
+   "chars": 79446,
+   "tokens": 22307,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P230007",
+   "device": "Abbott TriClip",
+   "pages": 51,
+   "chars": 101657,
+   "tokens": 29888,
+   "has_baseline_text": true
+  },
+  {
+   "pma": "P250024",
+   "device": "JenaValve Trilogy",
+   "pages": 48,
+   "chars": 80902,
+   "tokens": 21189,
+   "has_baseline_text": true
+  }
+ ],
+ "total_tokens": 347532
+}

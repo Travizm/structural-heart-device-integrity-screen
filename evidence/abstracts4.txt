@@ -1,0 +1,231 @@
+1. J Clin Epidemiol. 2025 Apr;180:111603. doi: 10.1016/j.jclinepi.2024.111603.
+Epub  2025 Jan 10.
+
+Assessing the scientific integrity of the collected work of one author or author 
+group.
+
+Nielsen J(1), Bordewijk EM(2), Gurrin LC(3), Shivantha S(4), Flanagan M(1), Liu 
+S(4), Linn MM(1), Zhou KX(1), van Eekelen R(5), Brown NJL(6), Thornton J(7), Mol 
+BW(8).
+
+Author information:
+(1)Department of Obstetrics and Gynaecology, Monash University, Clayton, 
+Australia.
+(2)Department of Obstetrics and Gynaecology, Monash University, Clayton, 
+Australia; Centre for Reproductive Medicine, Amsterdam UMC, Amsterdam, The 
+Netherlands.
+(3)Melbourne School of Population and Global Health, University of Melbourne, 
+Melbourne, Australia.
+(4)Faculty of Medicine, Nursing and Health Sciences, Monash University, Clayton, 
+Australia.
+(5)Centre for Reproductive Medicine, Amsterdam UMC, Amsterdam, The Netherlands.
+(6)Department of Psychology, Linnaeus University, Växjö, Sweden.
+(7)Faculty of Medicine and Health Sciences, University of Nottingham, 
+Nottingham, UK.
+(8)Department of Obstetrics and Gynaecology, Monash University, Clayton, 
+Australia; Aberdeen Centre for Women's Health Research, School of Medicine, 
+University of Aberdeen, Aberdeen, UK. Electronic address: Ben.Mol@monash.edu.
+
+OBJECTIVES: No published methods for research integrity review include both 
+statistical techniques applied to groups of randomized trials and individual 
+assessment of papers. We propose a method based on practical experience of 
+investigating data integrity across the collected papers of an author or author 
+group.
+STUDY DESIGN AND SETTING: We report our approach to investigating the collected 
+papers of an author or author group suspected of academic misconduct.
+RESULTS: In the investigation of the work of an author or author group, we 
+recommend a systematic search for the work of the involved authors in PubMed, 
+Google Scholar, and the Retraction Watch database, as well as a search of trial 
+registries for unpublished clinical trials. Summary information from studies 
+should be tabulated to assess consistency between study registration, execution, 
+and publication. Each paper should be investigated for unfeasible features of 
+the governance, methodology, execution, results, and reporting of the study. 
+Pairwise comparison of baseline and outcome tables between papers may reveal 
+data duplication or unfeasibly large differences between baseline 
+characteristics in similar studies. Assessment of baseline characteristics from 
+multiple randomized trials using Carlisle's method can determine whether the 
+data are consistent with a properly executed randomization process, as can 
+checking whether reported baseline characteristics follow expected patterns for 
+random variables such as Benford's law. If serious concerns are raised, a more 
+thorough investigation should be performed by journals, publishers, and 
+institutions.
+CONCLUSION: These methods provide a systematic and reproducible way to assess 
+the collected work of an author or group of authors.
+PLAIN LANGUAGE SUMMARY: It is increasingly accepted that papers reporting on 
+clinical studies may contain fraudulent or falsified data, often multiple papers 
+by a single author or author group. Based on our experience assessing the 
+research integrity of collections of papers by one author or author group, we 
+present an approach to these investigations that combines published statistical 
+methods with pragmatic assessment of study feasibility. This will help journals 
+and publishers better identify groups of potentially untrustworthy studies.
+
+Copyright © 2025 The Authors. Published by Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.jclinepi.2024.111603
+PMID: 39800012 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of competing interest Ben W Mol 
+reports a relationship with National Health and Medical Research Council that 
+includes funding grants and relationships with ObsEva SA, Merck & Co Inc, and 
+Guerbet that include consulting or advisory roles. There are no competing 
+interests for any other author.
+
+
+2. R Soc Open Sci. 2025 Jan 15;12(1):240170. doi: 10.1098/rsos.240170.
+eCollection  2025 Jan.
+
+Accuracy and distribution of baseline categorical variables and p-values in 
+spine randomized controlled trials.
+
+Bolland MJ(1)(2), Avenell A(3), Grey A(1).
+
+Author information:
+(1)Department of Medicine, University of Auckland, Private Bag 92 019, Auckland 
+1142, New Zealand.
+(2)Department of Endocrinology, ADHB, Private Bag 92 024, Auckland 1142, New 
+Zealand.
+(3)Health Services Research Unit, University of Aberdeen, Foresterhill, Aberdeen 
+AB25 2ZD, UK.
+
+Levayer and colleagues assessed integrity issues in randomized controlled trials 
+(RCTs) in four spine journals using baseline p-values from categorical 
+variables, concluding that there was no evidence of 'systemic fraudulent 
+behaviour'. We used their published dataset to assess the accuracy of reported 
+p-values and whether observed and expected distributions of frequency counts and 
+p-values were consistent. In 51 out of 929 (5.5%) baseline variables, the sum of 
+frequencies did not agree with the reported number of participants. For 
+one-third of reported p-values (172 out of 522), we could not calculate a 
+matching p-value using a range of statistical tests. Sparse data were common: 
+for 22% (74 out of 332) of variables in which the reported p-value matched the 
+p-value calculated from a chi-square test, the expected cells were smaller than 
+recommended for the use of chi-square tests. There were 20-25% more two-arm 
+trials with differences in frequency counts of 1 or 2 between-groups than 
+expected. There were small differences between observed and expected 
+distributions of baseline p-values, but these depended on analysis methods. In 
+summary, incorrectly reported p-values and incorrect statistical test usage were 
+common, and there were differences between observed and expected distributions 
+of baseline p-values and frequency counts, raising questions about the integrity 
+of some RCTs in these journals.
+
+© 2025 The Author(s).
+
+DOI: 10.1098/rsos.240170
+PMCID: PMC11739909
+PMID: 39829675
+
+Conflict of interest statement: We have no financial conflicts to declare. 
+M.J.B. is the author of the reappraised statistical package.
+
+
+3. Eur Spine J. 2023 Sep;32(9):3009-3014. doi: 10.1007/s00586-023-07813-2. Epub 
+2023 Jun 12.
+
+Characteristics of baseline frequency data in spinal RCTs do not suggest 
+widespread non-random allocation.
+
+Levayer MMS(1), Chew GRP(2), Sheldrick KA(3)(4), Diwan AD(2)(5)(6).
+
+Author information:
+(1)School of Biomedical Engineering, The University of Sydney, Darlington, 
+Australia.
+(2)Faculty of Medicine, University of New South Wales, Kensington, Australia.
+(3)Faculty of Medicine, University of New South Wales, Kensington, Australia. 
+z5194729@unsw.edu.au.
+(4)Spine Labs, University of New South Wales, Suite 16, Kogarah Private 
+Hospital, Kogarah, NSW, Australia. z5194729@unsw.edu.au.
+(5)Spine Labs, University of New South Wales, Suite 16, Kogarah Private 
+Hospital, Kogarah, NSW, Australia.
+(6)Spine Service, St George Hospital Campus, Kogarah, Australia.
+
+Comment in
+    Eur Spine J. 2024 Apr;33(4):1703-1704. doi: 10.1007/s00586-024-08167-z.
+
+BACKGROUND: Recent signs of fraudulent behaviour in spine RCTs have queried the 
+integrity of trials in the field. RCTs are particularly important due to the 
+weight they are accorded in guiding treatment decisions, and thus, ensuring 
+RCTs' reliability is crucial. This study investigates the presence of non-random 
+baseline frequency data in purported RCTs published in spine journals.
+METHODS: A PubMed search was performed to obtain all RCTs published in four 
+spine journals (Spine, The Spine Journal, the Journal of Neurosurgery Spine, and 
+European Spine Journal) between Jan-2016 and Dec-2020. Baseline frequency data 
+were extracted, and variable-wise p values were calculated using the Pearson 
+Chi-squared test. These p values were combined for each study into study-wise p 
+values using the Stouffer method. Studies with p values below 0.01 and 0.05 and 
+those above 0.95 and 0.99 were reviewed. Results were compared to Carlisle's 
+2017 survey of anaesthesia and critical care medicine RCTs.
+RESULTS: One hundred sixty-seven of the 228 studies identified were included. 
+Study-wise p values were largely consistent with expected genuine randomized 
+experiments. Slightly more study-wise p values above 0.99 were observed than 
+expected, but a number of these had good explanations to account for that 
+excess. The distribution of observed study-wise p values was more closely 
+matched to the expected distribution than those in a similar survey of the 
+anaesthesia and critical care medicine literature.
+CONCLUSION: The data surveyed do not show evidence of systemic fraudulent 
+behaviour. Spine RCTs in major spine journals were found to be consistent with 
+genuine random allocation and experimentally derived data.
+
+© 2023. The Author(s).
+
+DOI: 10.1007/s00586-023-07813-2
+PMCID: PMC10258745
+PMID: 37306800 [Indexed for MEDLINE]
+
+Conflict of interest statement: None of the authors have conflicts relevant to 
+this paper.
+
+
+4. Eur J Obstet Gynecol Reprod Biol. 2024 Jul;298:98-103. doi: 
+10.1016/j.ejogrb.2024.05.007. Epub 2024 May 10.
+
+Data integrity of 14 randomised controlled trials.
+
+Mol BW(1), Bordewijk EM(2), Rogozińska E(3), Gurrin LC(4), Thornton JG(5), van 
+Wely M(6).
+
+Author information:
+(1)Department of Obstetrics and Gynecology, Monash University, Clayton, 
+Australia. Electronic address: ben.mol@monash.edu.
+(2)Department of Obstetrics and Gynecology, Monash University, Clayton, 
+Australia; Centre for Reproductive Medicine, Amsterdam UMC, Amsterdam, the 
+Netherlands.
+(3)Meta-Analysis Group, Institute of Clinical Trials and Methodology, MRC 
+Clinical Trials Unit at UCL, London, England, United Kingdom.
+(4)Centre for Epidemiology and Biostatistics, School of Population and Global 
+Health, The University of Melbourne, Parkville, Australia.
+(5)Faculty of Medicine & Health Sciences, University of Nottingham, Nottingham, 
+United Kingdom.
+(6)Centre for Reproductive Medicine, Amsterdam UMC, Amsterdam, the Netherlands.
+
+BACKGROUND: A review of the literature on iron treatments for iron-deficient 
+anaemia in pregnancy indicated duplication of baseline and outcome tables in two 
+separate randomised controlled trials (RCTs) that share only a single author.
+AIM: To assess the integrity of randomised clinical trials from Dr A.M. Darwish, 
+Assiut University, Egypt.
+DESIGN: Assessment of Research Integrity.
+METHODS: We tabulated the characteristics of studies, compared baseline and 
+outcome tables between articles and looked for implausible findings. We used the 
+distribution of baseline p-values to assess whether the summary statistics of 
+baseline characteristics were consistent with properly conducted randomisation.
+RESULTS: We identified 14 RCTs (1,405 participants) published between October 
+2004 and September 2019. Two pairs of studies showed considerable similarities 
+in baseline characteristics, while another pair of studies was plagiarized. The 
+analysis of baseline p-values indicated a low probability that all the studies 
+featured randomised treatment allocation.
+CONCLUSION: Our analysis of the RCTs of Dr Darwish suggests possible integrity 
+problems. We recommend a critical investigation of the studies that have not 
+been retracted. Until that has been completed, these studies should not be used 
+to inform clinical practice.
+
+Copyright © 2024 The Author(s). Published by Elsevier B.V. All rights reserved.
+
+DOI: 10.1016/j.ejogrb.2024.05.007
+PMCID: PMC7616354
+PMID: 38735122 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of competing interest The authors 
+declare the following financial interests/personal relationships which may be 
+considered as potential competing interests: MvW is co-oordinating editor of the 
+Netherlands Satellite of the Cochrane Gynaecology and Fertiliy Group. BWM 
+reports grants from NHMRC, personal fees from ObsEva, personal fees from Merck 
+Merck KGaA, personal fees from Guerbet, personal fees from iGenomix, outside the 
+submitted work. All other authors have no conflicts of interest.

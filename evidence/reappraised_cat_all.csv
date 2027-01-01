@@ -1,0 +1,819 @@
+study,var,level,recode,levels_no,group,n1,n2,n3,N1,N2,N3,p,stat
+P100009,Patients over 75 years of age,2,2,2,2,55,26,,184,95,,0.679,Chisq
+P100009,Patients over 75 years of age,1,1,2,2,129,69,,184,95,,0.679,Chisq
+P100009,Female Gender,2,2,2,2,69,32,,184,95,,0.6,Chisq
+P100009,Female Gender,1,1,2,2,115,63,,184,95,,0.6,Chisq
+P100009,Coronary Artery Disease,2,2,2,2,86,44,,183,95,,0.99,Chisq
+P100009,Coronary Artery Disease,1,1,2,2,97,51,,183,95,,0.99,Chisq
+P100009,Prior Myocardial Infarction,2,2,2,2,40,20,,183,94,,0.99,Chisq
+P100009,Prior Myocardial Infarction,1,1,2,2,143,74,,183,94,,0.99,Chisq
+P100009,Atrial Fibrillation History,2,2,2,2,59,35,,175,89,,0.415,Chisq
+P100009,Atrial Fibrillation History,1,1,2,2,116,54,,175,89,,0.415,Chisq
+P100009,Prior Stroke,2,2,2,2,3,3,,184,95,,0.413,Chisq
+P100009,Prior Stroke,1,1,2,2,181,92,,184,95,,0.413,Chisq
+P100009,Diabetes,2,2,2,2,14,10,,184,95,,0.5,Chisq
+P100009,Diabetes,1,1,2,2,170,85,,184,95,,0.5,Chisq
+P100009,Moderate to Severe Renal Disease,2,2,2,2,6,2,,184,95,,0.72,Chisq
+P100009,Moderate to Severe Renal Disease,1,1,2,2,178,93,,184,95,,0.72,Chisq
+P100009,Chronic Obstructive Pulmonary Disease (w/ or w/o Home O ) 2,2,2,2,2,27,14,,183,95,,0.99,Chisq
+P100009,Chronic Obstructive Pulmonary Disease (w/ or w/o Home O ) 2,1,1,2,2,156,81,,183,95,,0.99,Chisq
+P100009,Previous Cardiovascular Surgery,2,2,2,2,41,18,,184,95,,0.541,Chisq
+P100009,Previous Cardiovascular Surgery,1,1,2,2,143,77,,184,95,,0.541,Chisq
+P100009,Previous Percutaneous Coronary Intervention,2,2,2,2,44,15,,183,95,,0.124,Chisq
+P100009,Previous Percutaneous Coronary Intervention,1,1,2,2,139,80,,183,95,,0.124,Chisq
+P100009,NYHA Class III/IV Heart Failure,2,2,2,2,94,45,,184,95,,0.614,Chisq
+P100009,NYHA Class III/IV Heart Failure,1,1,2,2,90,50,,184,95,,0.614,Chisq
+P100009,Functional MR Etiology,2,2,2,2,49,26,,184,95,,0.888,Chisq
+P100009,Functional MR Etiology,1,1,2,2,135,69,,184,95,,0.888,Chisq
+P120021,Sex; male,2,2,2,2,268,268,,499,481,,0.564,Chisq
+P120021,Sex; male,1,1,2,2,231,213,,499,481,,0.564,Chisq
+P120021,Previous myocardial infarction,2,2,2,2,5,2,,499,481,,0.452,Chisq
+P120021,Previous myocardial infarction,1,1,2,2,494,479,,499,481,,0.452,Chisq
+P120021,Previous transient ischemic attack,2,2,2,2,58,61,,499,481,,0.626,Chisq
+P120021,Previous transient ischemic attack,1,1,2,2,441,420,,499,481,,0.626,Chisq
+P120021,Stroke prior to qualifying cryptogenic stroke,2,2,2,2,53,51,,499,481,,,Chisq
+P120021,Stroke prior to qualifying cryptogenic stroke,1,1,2,2,446,430,,499,481,,,Chisq
+P120021,Substantial Shunt at Rest or Valsalvac,2,2,2,2,247,231,,499,481,,0.655,Chisq
+P120021,Substantial Shunt at Rest or Valsalvac,1,1,2,2,252,250,,499,481,,0.655,Chisq
+P120021,Atrial septal aneurysmd,2,2,2,2,180,170,,499,481,,0.842,Chisq
+P120021,Atrial septal aneurysmd,1,1,2,2,319,311,,499,481,,0.842,Chisq
+P120021,Current Smoker,2,2,2,2,75,55,,499,481,,0.109,Chisq
+P120021,Current Smoker,1,1,2,2,424,426,,499,481,,0.109,Chisq
+P120021,Former smoker,2,2,2,2,134,143,,499,481,,0.322,Chisq
+P120021,Former smoker,1,1,2,2,365,338,,499,481,,0.322,Chisq
+P120021,Diabetes mellitus,2,2,2,2,33,41,,499,481,,0.278,Chisq
+P120021,Diabetes mellitus,1,1,2,2,466,440,,499,481,,0.278,Chisq
+P120021,Hypercholesterolemia,2,2,2,2,196,195,,499,481,,0.696,Chisq
+P120021,Hypercholesterolemia,1,1,2,2,303,286,,499,481,,0.696,Chisq
+P120021,Hypertension,2,2,2,2,160,153,,499,481,,0.945,Chisq
+P120021,Hypertension,1,1,2,2,339,328,,499,481,,0.945,Chisq
+P120021,Atrial fibrillation,2,2,2,2,0,1,,453,442,,0.494,Chisq
+P120021,Atrial fibrillation,1,1,2,2,453,441,,453,442,,0.494,Chisq
+P120021,Birth control/HRT,2,2,2,2,41,51,,499,481,,0.228,Chisq
+P120021,Birth control/HRT,1,1,2,2,458,430,,499,481,,0.228,Chisq
+P120021,Migraine,2,2,2,2,195,186,,499,481,,0.948,Chisq
+P120021,Migraine,1,1,2,2,304,295,,499,481,,0.948,Chisq
+P120021,Other risk factor,2,2,2,2,37,40,,456,443,,0.636,Chisq
+P120021,Other risk factor,1,1,2,2,419,403,,456,443,,0.636,Chisq
+P130009,Male sex — no. (%),2,2,2,2,141,142,,284,276,,0.6736,Chisq
+P130009,Male sex — no. (%),1,1,2,2,143,134,,284,276,,0.6736,Chisq
+P130009,I/II,2,2,2,2,9,11,,284,276,,0.6539,Chisq
+P130009,I/II,1,1,2,2,275,265,,284,276,,0.6539,Chisq
+P130009,Coronary artery disease — no. (%),2,2,2,2,186,186,,284,276,,0.6552,Chisq
+P130009,Coronary artery disease — no. (%),1,1,2,2,98,90,,284,276,,0.6552,Chisq
+P130009,Previous myocardial infarction — no. (%),2,2,2,2,55,58,,284,276,,0.674,Chisq
+P130009,Previous myocardial infarction — no. (%),1,1,2,2,229,218,,284,276,,0.674,Chisq
+P130009,CABG,2,2,2,2,76,72,,284,276,,0.9237,Chisq
+P130009,CABG,1,1,2,2,208,204,,284,276,,0.9237,Chisq
+P130009,PCI,2,2,2,2,90,100,,284,276,,0.2843,Chisq
+P130009,PCI,1,1,2,2,194,176,,284,276,,0.2843,Chisq
+P130009,Balloon aortic valvuloplasty,2,2,2,2,51,55,,284,276,,0.5902,Chisq
+P130009,Balloon aortic valvuloplasty,1,1,2,2,233,221,,284,276,,0.5902,Chisq
+P130009,Cerebral vascular disease — no. (%),2,2,2,2,31,35,,284,276,,0.6004,Chisq
+P130009,Cerebral vascular disease — no. (%),1,1,2,2,253,241,,284,276,,0.6004,Chisq
+P130009,Peripheral vascular disease — no.. (%),2,2,2,2,88,75,,284,276,,0.3524,Chisq
+P130009,Peripheral vascular disease — no.. (%),1,1,2,2,196,201,,284,276,,0.3524,Chisq
+P130009,Any,2,2,2,2,84,72,,284,276,,0.3963,Chisq
+P130009,Any,1,1,2,2,200,204,,284,276,,0.3963,Chisq
+P130009,Oxygen-dependent,2,2,2,2,38,43,,284,276,,0.4734,Chisq
+P130009,Oxygen-dependent,1,1,2,2,246,233,,284,276,,0.4734,Chisq
+P130009,Creatinine > 2 mg/dL (177 μmol/liter) — no. (%),2,2,2,2,31,33,,284,276,,0.7907,Chisq
+P130009,Creatinine > 2 mg/dL (177 μmol/liter) — no. (%),1,1,2,2,253,243,,284,276,,0.7907,Chisq
+P130009,Atrial fibrillation — no. (%),2,2,2,2,104,112,,284,276,,0.3411,Chisq
+P130009,Atrial fibrillation — no. (%),1,1,2,2,180,164,,284,276,,0.3411,Chisq
+P130009,Permanent pacemaker — no. (%),2,2,2,2,59,47,,284,276,,0.2814,Chisq
+P130009,Permanent pacemaker — no. (%),1,1,2,2,225,229,,284,276,,0.2814,Chisq
+P130009,Pulmonary hypertension — no. (%),2,2,2,2,72,57,,284,276,,0.1934,Chisq
+P130009,Pulmonary hypertension — no. (%),1,1,2,2,212,219,,284,276,,0.1934,Chisq
+P130009,Frailty§ — no. (%),2,2,2,2,168,166,,284,276,,0.8633,Chisq
+P130009,Frailty§ — no. (%),1,1,2,2,116,110,,284,276,,0.8633,Chisq
+P130009,Extensively calcified aorta — no. (%),2,2,2,2,19,11,,284,276,,0.1896,Chisq
+P130009,Extensively calcified aorta — no. (%),1,1,2,2,265,265,,284,276,,0.1896,Chisq
+P130009,Chest-wall deformity — no. (%),2,2,2,2,10,10,,284,276,,0.9999,Chisq
+P130009,Chest-wall deformity — no. (%),1,1,2,2,274,266,,284,276,,0.9999,Chisq
+P130009,Liver disease — no. (%),2,2,2,2,12,13,,284,276,,0.8396,Chisq
+P130009,Liver disease — no. (%),1,1,2,2,272,263,,284,276,,0.8396,Chisq
+P130009,Moderate or severe mitral regurgitation** — no./total no.,2,2,2,2,71,79,,265,255,,0.333,Chisq
+P130009,Moderate or severe mitral regurgitation** — no./total no.,1,1,2,2,194,176,,265,255,,0.333,Chisq
+P180029,Female,2,2,2,2,304,159,,607,305,,,Chisq
+P180029,Female,1,1,2,2,303,146,,607,305,,,Chisq
+P180029,Extreme risk,2,2,2,2,140,66,,607,305,,,Chisq
+P180029,Extreme risk,1,1,2,2,467,239,,607,305,,,Chisq
+P180029,STS Score ≥ 8,2,2,2,2,188,90,,607,305,,,Chisq
+P180029,STS Score ≥ 8,1,1,2,2,419,215,,607,305,,,Chisq
+P180029,Porcelain aorta,2,2,2,2,19,7,,419,215,,,Chisq
+P180029,Porcelain aorta,1,1,2,2,400,208,,419,215,,,Chisq
+P180029,Severe pulmonary hypertension,2,2,2,2,34,18,,419,215,,,Chisq
+P180029,Severe pulmonary hypertension,1,1,2,2,385,197,,419,215,,,Chisq
+P180029,Orthopedic disease,2,2,2,2,78,27,,419,215,,,Chisq
+P180029,Orthopedic disease,1,1,2,2,341,188,,419,215,,,Chisq
+P180029,Neuromuscular disease,2,2,2,2,6,5,,419,215,,,Chisq
+P180029,Neuromuscular disease,1,1,2,2,413,210,,419,215,,,Chisq
+P180029,Prior chest radiation therapy,2,2,2,2,17,8,,419,215,,,Chisq
+P180029,Prior chest radiation therapy,1,1,2,2,402,207,,419,215,,,Chisq
+P180029,Hostile chest,2,2,2,2,17,10,,419,215,,,Chisq
+P180029,Hostile chest,1,1,2,2,402,205,,419,215,,,Chisq
+P180029,Severe lung disease,2,2,2,2,64,30,,419,215,,,Chisq
+P180029,Severe lung disease,1,1,2,2,355,185,,419,215,,,Chisq
+P180029,CABG at risk with re-operation,2,2,2,2,67,43,,419,215,,,Chisq
+P180029,CABG at risk with re-operation,1,1,2,2,352,172,,419,215,,,Chisq
+P180029,Childs Class A or B liver disease,2,2,2,2,7,4,,419,215,,,Chisq
+P180029,Childs Class A or B liver disease,1,1,2,2,412,211,,419,215,,,Chisq
+P180029,Frailty,2,2,2,2,304,152,,419,215,,,Chisq
+P180029,Frailty,1,1,2,2,115,63,,419,215,,,Chisq
+P180029,Age ≥ 90 years,2,2,2,2,42,27,,419,215,,,Chisq
+P180029,Age ≥ 90 years,1,1,2,2,377,188,,419,215,,,Chisq
+P180029,Other,2,2,2,2,17,15,,419,215,,,Chisq
+P180029,Other,1,1,2,2,402,200,,419,215,,,Chisq
+P180029,Diabetes mellitus (medically treated),2,2,2,2,187,99,,606,304,,,Chisq
+P180029,Diabetes mellitus (medically treated),1,1,2,2,419,205,,606,304,,,Chisq
+P180029,History of hyperlipidemia (medically treated),2,2,2,2,453,230,,607,304,,,Chisq
+P180029,History of hyperlipidemia (medically treated),1,1,2,2,154,74,,607,304,,,Chisq
+P180029,History of hypertension,2,2,2,2,557,286,,607,305,,,Chisq
+P180029,History of hypertension,1,1,2,2,50,19,,607,305,,,Chisq
+P180029,History of peripheral vascular disease,2,2,2,2,187,78,,602,304,,,Chisq
+P180029,History of peripheral vascular disease,1,1,2,2,415,226,,602,304,,,Chisq
+P180029,History of dialysis dependent renal failure,2,2,2,2,1,4,,603,305,,,Chisq
+P180029,History of dialysis dependent renal failure,1,1,2,2,602,301,,603,305,,,Chisq
+P180029,COPD - Supplemental oxygen dependent,2,2,2,2,39,19,,599,303,,,Chisq
+P180029,COPD - Supplemental oxygen dependent,1,1,2,2,560,284,,599,303,,,Chisq
+P180029,History of coronary artery disease,2,2,2,2,433,224,,606,305,,,Chisq
+P180029,History of coronary artery disease,1,1,2,2,173,81,,606,305,,,Chisq
+P180029,History of myocardial infarction,2,2,2,2,109,58,,597,305,,,Chisq
+P180029,History of myocardial infarction,1,1,2,2,488,247,,597,305,,,Chisq
+P180029,History of congestive heart failure,2,2,2,2,463,241,,601,302,,,Chisq
+P180029,History of congestive heart failure,1,1,2,2,138,61,,601,302,,,Chisq
+P180029,History of percutaneous coronary intervention,2,2,2,2,201,99,,607,305,,,Chisq
+P180029,History of percutaneous coronary intervention,1,1,2,2,406,206,,607,305,,,Chisq
+P180029,History of CABG,2,2,2,2,143,71,,606,305,,,Chisq
+P180029,History of CABG,1,1,2,2,463,234,,606,305,,,Chisq
+P180029,History of atrial fibrillation,2,2,2,2,213,96,,606,304,,,Chisq
+P180029,History of atrial fibrillation,1,1,2,2,393,208,,606,304,,,Chisq
+P180029,History of atrial flutter,2,2,2,2,29,20,,594,300,,,Chisq
+P180029,History of atrial flutter,1,1,2,2,565,280,,594,300,,,Chisq
+P180029,Prior pacemaker implant,2,2,2,2,108,58,,607,305,,,Chisq
+P180029,Prior pacemaker implant,1,1,2,2,499,247,,607,305,,,Chisq
+P180029,Class II,2,2,2,2,174,98,,607,305,,,Chisq
+P180029,Class II,1,1,2,2,433,207,,607,305,,,Chisq
+P180029,Class III,2,2,2,2,386,186,,607,305,,,Chisq
+P180029,Class III,1,1,2,2,221,119,,607,305,,,Chisq
+P180029,Class IV,2,2,2,2,47,21,,607,305,,,Chisq
+P180029,Class IV,1,1,2,2,560,284,,607,305,,,Chisq
+P180029,History of transient ischemic attack,2,2,2,2,50,24,,601,303,,,Chisq
+P180029,History of transient ischemic attack,1,1,2,2,551,279,,601,303,,,Chisq
+P180029,History of cerebrovascular accident,2,2,2,2,68,44,,603,304,,,Chisq
+P180029,History of cerebrovascular accident,1,1,2,2,535,260,,603,304,,,Chisq
+P180029,Use of wheelchair,2,2,2,2,35,15,,606,305,,,Chisq
+P180029,Use of wheelchair,1,1,2,2,571,290,,606,305,,,Chisq
+P190023,Female,2,2,2,2,198,197,,381,369,,,Chisq
+P190023,Female,1,1,2,2,183,172,,381,369,,,Chisq
+P190023,NYHA II,2,2,2,2,109,100,,381,369,,,Chisq
+P190023,NYHA II,1,1,2,2,272,269,,381,369,,,Chisq
+P190023,NYHA III,2,2,2,2,229,234,,381,369,,,Chisq
+P190023,NYHA III,1,1,2,2,152,135,,381,369,,,Chisq
+P190023,NYHA IV,2,2,2,2,43,35,,381,369,,,Chisq
+P190023,NYHA IV,1,1,2,2,338,334,,381,369,,,Chisq
+P190023,STS <4%,2,2,2,2,102,88,,381,369,,,Chisq
+P190023,STS <4%,1,1,2,2,279,281,,381,369,,,Chisq
+P190023,STS 4-7.9%,2,2,2,2,182,173,,381,369,,,Chisq
+P190023,STS 4-7.9%,1,1,2,2,199,196,,381,369,,,Chisq
+P190023,STS ≥8%,2,2,2,2,97,108,,381,369,,,Chisq
+P190023,STS ≥8%,1,1,2,2,284,261,,381,369,,,Chisq
+P190023,Extreme risk,2,2,2,2,70,63,,381,369,,,Chisq
+P190023,Extreme risk,1,1,2,2,311,306,,381,369,,,Chisq
+P190023,Hypertension,2,2,2,2,358,331,,381,369,,,Chisq
+P190023,Hypertension,1,1,2,2,23,38,,381,369,,,Chisq
+P190023,Diabetes mellitus,2,2,2,2,143,142,,381,369,,,Chisq
+P190023,Diabetes mellitus,1,1,2,2,238,227,,381,369,,,Chisq
+P190023,Oral controlled,2,2,2,2,73,71,,143,142,,,Chisq
+P190023,Oral controlled,1,1,2,2,70,71,,143,142,,,Chisq
+P190023,Kidney disease,2,2,2,2,96,94,,381,369,,,Chisq
+P190023,Kidney disease,1,1,2,2,285,275,,381,369,,,Chisq
+P190023,Atrial fibrillation,2,2,2,2,125,145,,381,369,,,Chisq
+P190023,Atrial fibrillation,1,1,2,2,256,224,,381,369,,,Chisq
+P190023,Permanent pacemaker,2,2,2,2,57,63,,381,369,,,Chisq
+P190023,Permanent pacemaker,1,1,2,2,324,306,,381,369,,,Chisq
+P190023,Pre-existing RBBB,2,2,2,2,56,43,,381,369,,,Chisq
+P190023,Pre-existing RBBB,1,1,2,2,325,326,,381,369,,,Chisq
+P190023,Prior stroke,2,2,2,2,29,49,,381,369,,,Chisq
+P190023,Prior stroke,1,1,2,2,352,320,,381,369,,,Chisq
+P190023,Prior transient ischemic attack,2,2,2,2,33,25,,381,369,,,Chisq
+P190023,Prior transient ischemic attack,1,1,2,2,348,344,,381,369,,,Chisq
+P190023,Carotid artery disease,2,2,2,2,93,82,,380,369,,,Chisq
+P190023,Carotid artery disease,1,1,2,2,287,287,,380,369,,,Chisq
+P190023,Coronary artery disease,2,2,2,2,266,256,,381,369,,,Chisq
+P190023,Coronary artery disease,1,1,2,2,115,113,,381,369,,,Chisq
+P190023,Prior coronary stenting,2,2,2,2,108,107,,381,369,,,Chisq
+P190023,Prior coronary stenting,1,1,2,2,273,262,,381,369,,,Chisq
+P190023,Prior bypass graft surgery,2,2,2,2,88,76,,381,369,,,Chisq
+P190023,Prior bypass graft surgery,1,1,2,2,293,293,,381,369,,,Chisq
+P190023,Prior myocardial infarction,2,2,2,2,55,43,,381,369,,,Chisq
+P190023,Prior myocardial infarction,1,1,2,2,326,326,,381,369,,,Chisq
+P190023,Peripheral vascular disease,2,2,2,2,72,65,,381,369,,,Chisq
+P190023,Peripheral vascular disease,1,1,2,2,309,304,,381,369,,,Chisq
+P190023,Chronic lung disease,2,2,2,2,158,148,,381,369,,,Chisq
+P190023,Chronic lung disease,1,1,2,2,223,221,,381,369,,,Chisq
+P190023,Hostile chest/Prohibitive chest deformity,2,2,2,2,11,19,,381,369,,,Chisq
+P190023,Hostile chest/Prohibitive chest deformity,1,1,2,2,370,350,,381,369,,,Chisq
+P190023,Porcelain aorta,2,2,2,2,11,10,,381,369,,,Chisq
+P190023,Porcelain aorta,1,1,2,2,370,359,,381,369,,,Chisq
+P190023,Severe liver disease,2,2,2,2,4,3,,381,369,,,Chisq
+P190023,Severe liver disease,1,1,2,2,377,366,,381,369,,,Chisq
+P190023,Pulmonary hypertension,2,2,2,2,131,126,,381,369,,,Chisq
+P190023,Pulmonary hypertension,1,1,2,2,250,243,,381,369,,,Chisq
+P190023,Katz index of activities of daily living; ≤4,2,2,2,2,40,41,,381,369,,,Chisq
+P190023,Katz index of activities of daily living; ≤4,1,1,2,2,341,328,,381,369,,,Chisq
+P190023,Grip strength; <BMI and height-based cut-off,2,2,2,2,298,302,,379,369,,,Chisq
+P190023,Grip strength; <BMI and height-based cut-off,1,1,2,2,81,67,,379,369,,,Chisq
+P190023,15-foot (5m) walk test ≥Height and sex-based cut-off,2,2,2,2,268,256,,359,342,,,Chisq
+P190023,15-foot (5m) walk test ≥Height and sex-based cut-off,1,1,2,2,91,86,,359,342,,,Chisq
+P190023,Albumin < 3.5g/dl,2,2,2,2,87,93,,380,366,,,Chisq
+P190023,Albumin < 3.5g/dl,1,1,2,2,293,273,,380,366,,,Chisq
+P190023,Mitral insufficiency (moderate/severe),2,2,2,2,78,83,,380,367,,,Chisq
+P190023,Mitral insufficiency (moderate/severe),1,1,2,2,302,284,,380,367,,,Chisq
+P190023,Tricuspid insufficiency (moderate/severe),2,2,2,2,70,67,,380,367,,,Chisq
+P190023,Tricuspid insufficiency (moderate/severe),1,1,2,2,310,300,,380,367,,,Chisq
+P220003,Male,2,2,2,2,78,43,,117,63,,0.869,Chisq
+P220003,Male,1,1,2,2,39,20,,117,63,,0.869,Chisq
+P220003,Asian,2,2,2,2,5,1,,117,63,,0.598,Chisq
+P220003,Asian,1,1,2,2,112,62,,117,63,,0.598,Chisq
+P220003,Black or African American,2,2,2,2,3,2,,117,63,,,Chisq
+P220003,Black or African American,1,1,2,2,114,61,,117,63,,,Chisq
+P220003,White,2,2,2,2,84,48,,117,63,,,Chisq
+P220003,White,1,1,2,2,33,15,,117,63,,,Chisq
+P220003,Other,2,2,2,2,3,0,,117,63,,,Chisq
+P220003,Other,1,1,2,2,114,63,,117,63,,,Chisq
+P220003,Not available‡,2,2,2,2,22,12,,117,63,,,Chisq
+P220003,Not available‡,1,1,2,2,95,51,,117,63,,,Chisq
+P220003,Class I,2,2,2,2,1,0,,117,63,,0.573,Chisq
+P220003,Class I,1,1,2,2,116,63,,117,63,,0.573,Chisq
+P220003,Class II,2,2,2,2,45,24,,117,63,,,Chisq
+P220003,Class II,1,1,2,2,72,39,,117,63,,,Chisq
+P220003,Class III,2,2,2,2,67,34,,117,63,,,Chisq
+P220003,Class III,1,1,2,2,50,29,,117,63,,,Chisq
+P220003,Class IV,2,2,2,2,4,5,,117,63,,,Chisq
+P220003,Class IV,1,1,2,2,113,58,,117,63,,,Chisq
+P220003,,2,2,2,2,21,10,,117,63,,0.837,Chisq
+P220003,,1,1,2,2,96,53,,117,63,,0.837,Chisq
+P220003,Cardiomyopathy,2,2,2,2,16,11,,117,63,,0.517,Chisq
+P220003,Cardiomyopathy,1,1,2,2,101,52,,117,63,,0.517,Chisq
+P220003,Coronary artery disease VWHQRVLV,2,2,2,2,46,25,,117,63,,,Chisq
+P220003,Coronary artery disease VWHQRVLV,1,1,2,2,71,38,,117,63,,,Chisq
+P220003,Hypertension,2,2,2,2,98,57,,117,63,,0.263,Chisq
+P220003,Hypertension,1,1,2,2,19,6,,117,63,,0.263,Chisq
+P220003,Myocardial infarction,2,2,2,2,19,7,,117,63,,0.385,Chisq
+P220003,Myocardial infarction,1,1,2,2,98,56,,117,63,,0.385,Chisq
+P220003,Stroke,2,2,2,2,9,1,,117,63,,0.169,Chisq
+P220003,Stroke,1,1,2,2,108,62,,117,63,,0.169,Chisq
+P220003,Atrial fibrillation,2,2,2,2,67,38,,117,63,,0.752,Chisq
+P220003,Atrial fibrillation,1,1,2,2,50,25,,117,63,,0.752,Chisq
+P220003,Pacemaker/implantable cardioverter defibrillator,2,2,2,2,7,9,,117,63,,0.096,Chisq
+P220003,Pacemaker/implantable cardioverter defibrillator,1,1,2,2,110,54,,117,63,,0.096,Chisq
+P220003,Percutaneous coronary intervention (PCI)/stent,2,2,2,2,27,14,,117,63,,,Chisq
+P220003,Percutaneous coronary intervention (PCI)/stent,1,1,2,2,90,49,,117,63,,,Chisq
+P220003,0,2,2,2,2,102,57,,117,63,,0.873,Chisq
+P220003,0,1,1,2,2,15,6,,117,63,,0.873,Chisq
+P220003,1,2,2,2,2,14,6,,117,63,,1.0,Chisq
+P220003,1,1,1,2,2,103,57,,117,63,,1.0,Chisq
+P220003,Chronic obstructive pulmonary disease (COPD),2,2,2,2,20,12,,117,63,,0.838,Chisq
+P220003,Chronic obstructive pulmonary disease (COPD),1,1,2,2,97,51,,117,63,,0.838,Chisq
+P220003,Home oxygen use,2,2,2,2,6,3,,117,63,,,Chisq
+P220003,Home oxygen use,1,1,2,2,111,60,,117,63,,,Chisq
+P220003,Diabetes,2,2,2,2,19,15,,117,63,,0.235,Chisq
+P220003,Diabetes,1,1,2,2,98,48,,117,63,,0.235,Chisq
+P220003,Renal insufficiency or failure,2,2,2,2,41,27,,117,63,,0.335,Chisq
+P220003,Renal insufficiency or failure,1,1,2,2,76,36,,117,63,,0.335,Chisq
+P220003,Stage III (eGFR 30-59),2,2,2,2,33,23,,117,63,,0.311,Chisq
+P220003,Stage III (eGFR 30-59),1,1,2,2,84,40,,117,63,,0.311,Chisq
+P220003,Stage IV (eGFR 15-29),2,2,2,2,2,1,,117,63,,,Chisq
+P220003,Stage IV (eGFR 15-29),1,1,2,2,115,62,,117,63,,,Chisq
+P220003,COVID-19,2,2,2,2,1,1,,111,59,,,Chisq
+P220003,COVID-19,1,1,2,2,110,58,,111,59,,,Chisq
+P220003,0 #2,2,2,2,2,77,38,,117,63,,0.736,Chisq
+P220003,0 #2,1,1,2,2,40,25,,117,63,,0.736,Chisq
+P220003,1 #2,2,2,2,2,27,19,,117,63,,1.0,Chisq
+P220003,1 #2,1,1,2,2,90,44,,117,63,,1.0,Chisq
+P220003,2,2,2,2,2,9,5,,117,63,,,Chisq
+P220003,2,1,1,2,2,108,58,,117,63,,,Chisq
+P220003,3,2,2,2,2,4,1,,117,63,,,Chisq
+P220003,3,1,1,2,2,113,62,,117,63,,,Chisq
+P230007,Male,2,2,2,2,77,81,,175,175,,,Chisq
+P230007,Male,1,1,2,2,98,94,,175,175,,,Chisq
+P230007,Caucasian,2,2,2,2,149,143,,175,175,,,Chisq
+P230007,Caucasian,1,1,2,2,26,32,,175,175,,,Chisq
+P230007,Black/African American,2,2,2,2,7,10,,175,175,,,Chisq
+P230007,Black/African American,1,1,2,2,168,165,,175,175,,,Chisq
+P230007,Asian,2,2,2,2,7,7,,175,175,,,Chisq
+P230007,Asian,1,1,2,2,168,168,,175,175,,,Chisq
+P230007,American Indian/Alaska Native,2,2,2,2,1,0,,175,175,,,Chisq
+P230007,American Indian/Alaska Native,1,1,2,2,174,175,,175,175,,,Chisq
+P230007,Declined or unable to disclose,2,2,2,2,11,15,,175,175,,,Chisq
+P230007,Declined or unable to disclose,1,1,2,2,164,160,,175,175,,,Chisq
+P230007,Hispanic or Latino,2,2,2,2,5,9,,175,175,,,Chisq
+P230007,Hispanic or Latino,1,1,2,2,170,166,,175,175,,,Chisq
+P230007,Not Hispanic or Latino,2,2,2,2,163,153,,175,175,,,Chisq
+P230007,Not Hispanic or Latino,1,1,2,2,12,22,,175,175,,,Chisq
+P230007,Declined/unknown,2,2,2,2,7,13,,175,175,,,Chisq
+P230007,Declined/unknown,1,1,2,2,168,162,,175,175,,,Chisq
+P230007,disease,2,2,2,2,19,24,,175,175,,,Chisq
+P230007,disease,1,1,2,2,156,151,,175,175,,,Chisq
+P230007,pacemaker,2,2,2,2,28,24,,175,175,,,Chisq
+P230007,pacemaker,1,1,2,2,147,151,,175,175,,,Chisq
+P230007,Dyslipidemia,2,2,2,2,117,92,,175,175,,,Chisq
+P230007,Dyslipidemia,1,1,2,2,58,83,,175,175,,,Chisq
+P230007,Hypertension,2,2,2,2,142,141,,175,175,,,Chisq
+P230007,Hypertension,1,1,2,2,33,34,,175,175,,,Chisq
+P230007,Liver disease,2,2,2,2,11,16,,175,175,,,Chisq
+P230007,Liver disease,1,1,2,2,164,159,,175,175,,,Chisq
+P230007,Renal disease,2,2,2,2,62,62,,175,175,,,Chisq
+P230007,Renal disease,1,1,2,2,113,113,,175,175,,,Chisq
+P230007,Peripheral vascular disease,2,2,2,2,16,18,,175,175,,,Chisq
+P230007,Peripheral vascular disease,1,1,2,2,159,157,,175,175,,,Chisq
+P230007,Prior aortic valve intervention,2,2,2,2,27,27,,175,175,,,Chisq
+P230007,Prior aortic valve intervention,1,1,2,2,148,148,,175,175,,,Chisq
+P230007,Prior mitral valve intervention,2,2,2,2,45,42,,175,175,,,Chisq
+P230007,Prior mitral valve intervention,1,1,2,2,130,133,,175,175,,,Chisq
+P230007,Moderate,2,2,2,2,4,2,,173,165,,,Chisq
+P230007,Moderate,1,1,2,2,169,163,,173,165,,,Chisq
+P230007,Severe grade 3 (severe),2,2,2,2,44,49,,173,165,,,Chisq
+P230007,Severe grade 3 (severe),1,1,2,2,129,116,,173,165,,,Chisq
+P230007,Severe grade 4 (massive),2,2,2,2,37,30,,173,165,,,Chisq
+P230007,Severe grade 4 (massive),1,1,2,2,136,135,,173,165,,,Chisq
+P230007,Severe grade 5 (torrential),2,2,2,2,88,84,,173,165,,,Chisq
+P230007,Severe grade 5 (torrential),1,1,2,2,85,81,,173,165,,,Chisq
+P230007,Functional,2,2,2,2,165,158,,174,170,,,Chisq
+P230007,Functional,1,1,2,2,9,12,,174,170,,,Chisq
+P230007,Degenerative,2,2,2,2,4,2,,174,170,,,Chisq
+P230007,Degenerative,1,1,2,2,170,168,,174,170,,,Chisq
+P230007,Mixed,2,2,2,2,5,10,,174,170,,,Chisq
+P230007,Mixed,1,1,2,2,169,160,,174,170,,,Chisq
+P110021,0.07 Male sex; n (%),2,2,2,2,201,198,,348,351,,0.82,Chisq
+P110021,0.07 Male sex; n (%),1,1,2,2,147,153,,348,351,,0.82,Chisq
+P110021,0.61 NYHA (New York Heart Association) class; n/total n (%): 0.79 If .,2,2,2,2,20,21,,348,349,,,Chisq
+P110021,0.61 NYHA (New York Heart Association) class; n/total n (%): 0.79 If .,1,1,2,2,328,328,,348,349,,,Chisq
+P110021,Coronary artery disease; n/total n (%),2,2,2,2,260,266,,347,346,,0.66,Chisq
+P110021,Coronary artery disease; n/total n (%),1,1,2,2,87,80,,347,346,,0.66,Chisq
+P110021,0.66 Previous myocardial infarction; n/total n (%),2,2,2,2,92,103,,347,346,,0.35,Chisq
+P110021,0.66 Previous myocardial infarction; n/total n (%),1,1,2,2,255,243,,347,346,,0.35,Chisq
+P110021,0.35 Previous intervention; n/total n/total n (%) CABG (coronaryartery,2,2,2,2,148,152,,348,349,,0.82,Chisq
+P110021,0.35 Previous intervention; n/total n/total n (%) CABG (coronaryartery,1,1,2,2,200,197,,348,349,,0.82,Chisq
+P110021,0.82 PCI (percutaneous coronary intervention),2,2,2,2,116,110,,346,348,,0.63,Chisq
+P110021,0.82 PCI (percutaneous coronary intervention),1,1,2,2,230,238,,346,348,,0.63,Chisq
+P110021,0.63 Balloon aortic valvuloplasty,2,2,2,2,46,35,,348,349,,0.2,Chisq
+P110021,0.63 Balloon aortic valvuloplasty,1,1,2,2,302,314,,348,349,,0.2,Chisq
+P110021,0.20 Cerebral vascular disease; n/total n (%),2,2,2,2,96,87,,327,325,,0.49,Chisq
+P110021,0.20 Cerebral vascular disease; n/total n (%),1,1,2,2,231,238,,327,325,,0.49,Chisq
+P110021,0.49 Peripheral vascular disease; n/total n (%),2,2,2,2,149,142,,345,341,,0.7,Chisq
+P110021,0.49 Peripheral vascular disease; n/total n (%),1,1,2,2,196,199,,345,341,,0.7,Chisq
+P110021,0.70 COPD (chronic obstructive pulmonary disease); n Any,2,2,2,2,152,151,,348,351,,0.88,Chisq
+P110021,0.70 COPD (chronic obstructive pulmonary disease); n Any,1,1,2,2,196,200,,348,351,,0.88,Chisq
+P110021,0.88 Oxygen-dependent,2,2,2,2,38,38,,220,229,,0.9,Chisq
+P110021,0.88 Oxygen-dependent,1,1,2,2,182,191,,220,229,,0.9,Chisq
+P110021,0.90 Creatinine >2 mg/dl (177 lumol/liter); n/total n (%) &,2,2,2,2,37,22,,343,344,,0.04,Chisq
+P110021,0.90 Creatinine >2 mg/dl (177 lumol/liter); n/total n (%) &,1,1,2,2,306,322,,343,344,,0.04,Chisq
+P110021,0.04 Atrial fibrillation; n/total n (%),2,2,2,2,81,75,,199,172,,0.6,Chisq
+P110021,0.04 Atrial fibrillation; n/total n (%),1,1,2,2,118,97,,199,172,,0.6,Chisq
+P110021,0.60 Permanent pacemaker; n/total n (%),2,2,2,2,69,76,,348,349,,0.58,Chisq
+P110021,0.60 Permanent pacemaker; n/total n (%),1,1,2,2,279,273,,348,349,,0.58,Chisq
+P110021,0.58 Pulmonary hypertension; n/total n (%),2,2,2,2,125,111,,295,302,,0.15,Chisq
+P110021,0.58 Pulmonary hypertension; n/total n (%),1,1,2,2,170,191,,295,302,,0.15,Chisq
+P110021,0.15 Extensively calcified aorta; n (%),2,2,2,2,2,4,,348,351,,0.69,Chisq
+P110021,0.15 Extensively calcified aorta; n (%),1,1,2,2,346,347,,348,351,,0.69,Chisq
+P110021,0.69 Deleterious effects of chest-wall irradiation; n (%),2,2,2,2,3,3,,348,351,,1.0,Chisq
+P110021,0.69 Deleterious effects of chest-wall irradiation; n (%),1,1,2,2,345,348,,348,351,,1.0,Chisq
+P110021,1.00 Chest-wall deformity; n (%),2,2,2,2,0,1,,348,351,,1.0,Chisq
+P110021,1.00 Chest-wall deformity; n (%),1,1,2,2,348,350,,348,351,,1.0,Chisq
+P110021,1.00 Frailty**,2,2,2,2,46,53,,295,301,,0.58,Chisq
+P110021,1.00 Frailty**,1,1,2,2,249,248,,295,301,,0.58,Chisq
+P110021,0.58 Liver Disease; n/total n (%),2,2,2,2,8,11,,348,349,,0.64,Chisq
+P110021,0.58 Liver Disease; n/total n (%),1,1,2,2,340,338,,348,349,,0.64,Chisq
+P100041,Male sex; n (%),2,2,2,2,82,84,,179,179,,0.92,Chisq
+P100041,Male sex; n (%),1,1,2,2,97,95,,179,179,,0.92,Chisq
+P100041,1 1,2,2,2,2,14,11,,179,179,,,Chisq
+P100041,1 1,1,1,2,2,165,168,,179,179,,,Chisq
+P100041,C oronary artery disease; n (%),2,2,2,2,121,133,,179,179,,0.2,Chisq
+P100041,C oronary artery disease; n (%),1,1,2,2,58,46,,179,179,,0.2,Chisq
+P100041,P revious myocardial infa rction; n/total n (%),2,2,2,2,33,47,,177,179,,0.1,Chisq
+P100041,P revious myocardial infa rction; n/total n (%),1,1,2,2,144,132,,177,179,,0.1,Chisq
+P100041,C ABG,2,2,2,2,58,73,,179,179,,0.12,Chisq
+P100041,C ABG,1,1,2,2,121,106,,179,179,,0.12,Chisq
+P100041,P CI (percutaneous coron ary intervention),2,2,2,2,47,39,,179,179,,0.39,Chisq
+P100041,P CI (percutaneous coron ary intervention),1,1,2,2,132,140,,179,179,,0.39,Chisq
+P100041,B alloon aortic valvulopla sty,2,2,2,2,25,39,,154,160,,0.09,Chisq
+P100041,B alloon aortic valvulopla sty,1,1,2,2,129,121,,154,160,,0.09,Chisq
+P100041,C erebral vascular disease ; n/total n (%),2,2,2,2,48,46,,175,171,,1.0,Chisq
+P100041,C erebral vascular disease ; n/total n (%),1,1,2,2,127,125,,175,171,,1.0,Chisq
+P100041,P eripheral vascular disea se; n/total n (%),2,2,2,2,55,45,,178,179,,0.24,Chisq
+P100041,P eripheral vascular disea se; n/total n (%),1,1,2,2,123,134,,178,179,,0.24,Chisq
+P100041,Any,2,2,2,2,74,94,,179,179,,0.04,Chisq
+P100041,Any,1,1,2,2,105,85,,179,179,,0.04,Chisq
+P100041,Oxygen-dependent,2,2,2,2,38,46,,179,179,,0.38,Chisq
+P100041,Oxygen-dependent,1,1,2,2,141,133,,179,179,,0.38,Chisq
+P100041,n (%),2,2,2,2,8,16,,179,178,,0.1,Chisq
+P100041,n (%),1,1,2,2,171,162,,179,178,,0.1,Chisq
+P100041,A trial fibrillation; n/total n (%),2,2,2,2,28,39,,85,80,,0.04,Chisq
+P100041,A trial fibrillation; n/total n (%),1,1,2,2,57,41,,85,80,,0.04,Chisq
+P100041,P ermanent pacemaker; n/ total n (%),2,2,2,2,35,31,,179,179,,0.68,Chisq
+P100041,P ermanent pacemaker; n/ total n (%),1,1,2,2,144,148,,179,179,,0.68,Chisq
+P100041,P ulmonary hypertension; n/total n (%),2,2,2,2,50,53,,118,121,,0.9,Chisq
+P100041,P ulmonary hypertension; n/total n (%),1,1,2,2,68,68,,118,121,,0.9,Chisq
+P100041,E xtensively calcified aort a; n (%),2,2,2,2,34,20,,179,179,,0.05,Chisq
+P100041,E xtensively calcified aort a; n (%),1,1,2,2,145,159,,179,179,,0.05,Chisq
+P100041,n (%) #2,2,2,2,2,16,15,,179,179,,1.0,Chisq
+P100041,n (%) #2,1,1,2,2,163,164,,179,179,,1.0,Chisq
+P100041,C hest-wall deformity; n ( %),2,2,2,2,15,9,,179,179,,0.29,Chisq
+P100041,C hest-wall deformity; n ( %),1,1,2,2,164,170,,179,179,,0.29,Chisq
+P140031S182,Male sex,2,2,2,2,324,299,,455,446,,,Chisq
+P140031S182,Male sex,1,1,2,2,131,147,,455,446,,,Chisq
+P140031S182,Hispanic or Latino Ethnicity,2,2,2,2,11,9,,455,446,,,Chisq
+P140031S182,Hispanic or Latino Ethnicity,1,1,2,2,444,437,,455,446,,,Chisq
+P140031S182,Asian,2,2,2,2,7,9,,455,446,,,Chisq
+P140031S182,Asian,1,1,2,2,448,437,,455,446,,,Chisq
+P140031S182,Demographics and Baseline Characteristics Black or African American,2,2,2,2,9,11,,455,446,,,Chisq
+P140031S182,Demographics and Baseline Characteristics Black or African American,1,1,2,2,446,435,,455,446,,,Chisq
+P140031S182,White,2,2,2,2,436,422,,455,446,,,Chisq
+P140031S182,White,1,1,2,2,19,24,,455,446,,,Chisq
+P140031S182,Multiple races,2,2,2,2,2,2,,455,446,,,Chisq
+P140031S182,Multiple races,1,1,2,2,453,444,,455,446,,,Chisq
+P140031S182,Unknown,2,2,2,2,1,2,,455,446,,,Chisq
+P140031S182,Unknown,1,1,2,2,454,444,,455,446,,,Chisq
+P140031S182,Able to perform treadmill stress test,2,2,2,2,411,405,,455,446,,,Chisq
+P140031S182,Able to perform treadmill stress test,1,1,2,2,44,41,,455,446,,,Chisq
+P140031S182,Previous myocardial infarction,2,2,2,2,23,18,,455,446,,,Chisq
+P140031S182,Previous myocardial infarction,1,1,2,2,432,428,,455,446,,,Chisq
+P140031S182,Previous intervention Coronary artery bypass grafting (CABG),2,2,2,2,27,29,,455,446,,,Chisq
+P140031S182,Previous intervention Coronary artery bypass grafting (CABG),1,1,2,2,428,417,,455,446,,,Chisq
+P140031S182,Percutaneous coronary intervention (PCI),2,2,2,2,82,62,,455,446,,,Chisq
+P140031S182,Percutaneous coronary intervention (PCI),1,1,2,2,373,384,,455,446,,,Chisq
+P140031S182,Stroke,2,2,2,2,19,20,,455,446,,,Chisq
+P140031S182,Stroke,1,1,2,2,436,426,,455,446,,,Chisq
+P140031S182,Peripheral vascular disease (PVD),2,2,2,2,33,21,,455,446,,,Chisq
+P140031S182,Peripheral vascular disease (PVD),1,1,2,2,422,425,,455,446,,,Chisq
+P140031S182,Atrial fibrillation,2,2,2,2,71,59,,455,446,,,Chisq
+P140031S182,Atrial fibrillation,1,1,2,2,384,387,,455,446,,,Chisq
+P140031S182,Atrial flutter,2,2,2,2,13,15,,455,446,,,Chisq
+P140031S182,Atrial flutter,1,1,2,2,442,431,,455,446,,,Chisq
+P140031S182,Permanent pacemaker or defibrillator,2,2,2,2,21,9,,455,446,,,Chisq
+P140031S182,Permanent pacemaker or defibrillator,1,1,2,2,434,437,,455,446,,,Chisq
+P140031S182,Moderate or severe aortic regurgitation,2,2,2,2,10,14,,449,441,,,Chisq
+P140031S182,Moderate or severe aortic regurgitation,1,1,2,2,439,427,,449,441,,,Chisq
+P140031S182,Moderate or severe mitral regurgitation,2,2,2,2,6,8,,448,435,,,Chisq
+P140031S182,Moderate or severe mitral regurgitation,1,1,2,2,442,427,,448,435,,,Chisq
+P140031S085,Male sex,2,2,2,2,335,323,,496,454,,,Chisq
+P140031S085,Male sex,1,1,2,2,161,131,,496,454,,,Chisq
+P140031S085,New York Heart Association (NYHA) class I/II,2,2,2,2,341,346,,496,454,,,Chisq
+P140031S085,New York Heart Association (NYHA) class I/II,1,1,2,2,155,108,,496,454,,,Chisq
+P140031S085,Previous myocardial infarction,2,2,2,2,28,26,,495,452,,,Chisq
+P140031S085,Previous myocardial infarction,1,1,2,2,467,426,,495,452,,,Chisq
+P140031S085,Previous intervention Coronary artery bypass grafting (CABG),2,2,2,2,15,8,,494,451,,,Chisq
+P140031S085,Previous intervention Coronary artery bypass grafting (CABG),1,1,2,2,479,443,,494,451,,,Chisq
+P140031S085,Percutaneous coronary intervention (PCI),2,2,2,2,93,73,,494,452,,,Chisq
+P140031S085,Percutaneous coronary intervention (PCI),1,1,2,2,401,379,,494,452,,,Chisq
+P140031S085,Stroke or cerebrovascular accident (CVA),2,2,2,2,17,23,,496,453,,,Chisq
+P140031S085,Stroke or cerebrovascular accident (CVA),1,1,2,2,479,430,,496,453,,,Chisq
+P140031S085,Peripheral vascular disease (PVD),2,2,2,2,34,33,,494,453,,,Chisq
+P140031S085,Peripheral vascular disease (PVD),1,1,2,2,460,420,,494,453,,,Chisq
+P140031S085,Atrial fibrillation,2,2,2,2,78,85,,496,453,,,Chisq
+P140031S085,Atrial fibrillation,1,1,2,2,418,368,,496,453,,,Chisq
+P140031S085,Atrial flutter,2,2,2,2,15,11,,496,452,,,Chisq
+P140031S085,Atrial flutter,1,1,2,2,481,441,,496,452,,,Chisq
+P140031S085,Permanent pacemaker or defibrillator,2,2,2,2,12,13,,496,454,,,Chisq
+P140031S085,Permanent pacemaker or defibrillator,1,1,2,2,484,441,,496,454,,,Chisq
+P140031S085,Moderate or severe aortic regurgitation,2,2,2,2,19,11,,484,446,,,Chisq
+P140031S085,Moderate or severe aortic regurgitation,1,1,2,2,465,435,,484,446,,,Chisq
+P140031S085,Moderate or severe mitral regurgitation,2,2,2,2,6,14,,477,437,,,Chisq
+P140031S085,Moderate or severe mitral regurgitation,1,1,2,2,471,423,,477,437,,,Chisq
+P130021S033,Male,2,2,2,2,438,498,,796,864,,,Chisq
+P130021S033,Male,1,1,2,2,358,366,,796,864,,,Chisq
+P130021S033,NYHA Class II,2,2,2,2,333,344,,796,864,,,Chisq
+P130021S033,NYHA Class II,1,1,2,2,463,520,,796,864,,,Chisq
+P130021S033,III,2,2,2,2,411,472,,796,864,,,Chisq
+P130021S033,III,1,1,2,2,385,392,,796,864,,,Chisq
+P130021S033,IV,2,2,2,2,52,48,,796,864,,,Chisq
+P130021S033,IV,1,1,2,2,744,816,,796,864,,,Chisq
+P130021S033,Coronary artery disease,2,2,2,2,511,541,,796,864,,,Chisq
+P130021S033,Coronary artery disease,1,1,2,2,285,323,,796,864,,,Chisq
+P130021S033,Previous MI,2,2,2,2,111,125,,796,864,,,Chisq
+P130021S033,Previous MI,1,1,2,2,685,739,,796,864,,,Chisq
+P130021S033,Previous reintervention Coronary artery bypass surgery Percutaneous co,2,2,2,2,130,151,,796,864,,,Chisq
+P130021S033,Previous reintervention Coronary artery bypass surgery Percutaneous co,1,1,2,2,666,713,,796,864,,,Chisq
+P130021S033,Peripheral vascular disease Prior stroke,2,2,2,2,57,57,,796,864,,,Chisq
+P130021S033,Peripheral vascular disease Prior stroke,1,1,2,2,739,807,,796,864,,,Chisq
+P130021S033,Chronic lung disease/COPD Home oxygen,2,2,2,2,21,18,,795,864,,,Chisq
+P130021S033,Chronic lung disease/COPD Home oxygen,1,1,2,2,774,846,,795,864,,,Chisq
+P130021S033,Creatinine level > 2 mg/dl,2,2,2,2,17,14,,796,864,,,Chisq
+P130021S033,Creatinine level > 2 mg/dl,1,1,2,2,779,850,,796,864,,,Chisq
+P130021S033,Atrial fibrillation/atrial flutter Permanent pacemaker implantation Hi,2,2,2,2,719,801,,796,864,,,Chisq
+P130021S033,Atrial fibrillation/atrial flutter Permanent pacemaker implantation Hi,1,1,2,2,77,63,,796,864,,,Chisq
+P130021S033,Cirrhosis of the liver,2,2,2,2,5,4,,795,863,,,Chisq
+P130021S033,Cirrhosis of the liver,1,1,2,2,790,859,,795,863,,,Chisq
+P130021S058,Gender female (%),2,2,2,2,261,229,,725,678,,,Chisq
+P130021S058,Gender female (%),1,1,2,2,464,449,,725,678,,,Chisq
+P130021S058,NYHA class I,2,2,2,2,76,63,,725,678,,,Chisq
+P130021S058,NYHA class I,1,1,2,2,649,615,,725,678,,,Chisq
+P130021S058,II,2,2,2,2,467,422,,725,678,,,Chisq
+P130021S058,II,1,1,2,2,258,256,,725,678,,,Chisq
+P130021S058,III,2,2,2,2,181,190,,725,678,,,Chisq
+P130021S058,III,1,1,2,2,544,488,,725,678,,,Chisq
+P130021S058,IV,2,2,2,2,1,3,,725,678,,,Chisq
+P130021S058,IV,1,1,2,2,724,675,,725,678,,,Chisq
+P130021S058,Peripheral arterial disease,2,2,2,2,54,56,,718,677,,,Chisq
+P130021S058,Peripheral arterial disease,1,1,2,2,664,621,,718,677,,,Chisq
+P130021S058,Previous myocardial infarction,2,2,2,2,48,33,,725,678,,,Chisq
+P130021S058,Previous myocardial infarction,1,1,2,2,677,645,,725,678,,,Chisq
+P130021S058,Previous reintervention Coronary artery bypass Surgery Percutaneous co,2,2,2,2,74,80,,725,678,,,Chisq
+P130021S058,Previous reintervention Coronary artery bypass Surgery Percutaneous co,1,1,2,2,651,598,,725,678,,,Chisq
+P130021S058,Immunosuppressive therapy,2,2,2,2,15,6,,725,678,,,Chisq
+P130021S058,Immunosuppressive therapy,1,1,2,2,710,672,,725,678,,,Chisq
+P130021S058,Chronic lung disease/COPD,2,2,2,2,104,117,,695,649,,,Chisq
+P130021S058,Chronic lung disease/COPD,1,1,2,2,591,532,,695,649,,,Chisq
+P130021S058,Diabetes,2,2,2,2,228,207,,725,678,,,Chisq
+P130021S058,Diabetes,1,1,2,2,497,471,,725,678,,,Chisq
+P130021S058,Creatinine level > 2 mg/dl,2,2,2,2,3,1,,725,678,,,Chisq
+P130021S058,Creatinine level > 2 mg/dl,1,1,2,2,722,677,,725,678,,,Chisq
+P130021S058,Atrial fibrillation/atrial flutter,2,2,2,2,111,98,,722,676,,,Chisq
+P130021S058,Atrial fibrillation/atrial flutter,1,1,2,2,611,578,,722,676,,,Chisq
+P130021S058,Pre-existing permanent pacemaker or defibrillator Hypertension,2,2,2,2,614,559,,724,677,,,Chisq
+P130021S058,Pre-existing permanent pacemaker or defibrillator Hypertension,1,1,2,2,110,118,,724,677,,,Chisq
+P130021S058,Dialysis,2,2,2,2,0,1,,725,678,,,Chisq
+P130021S058,Dialysis,1,1,2,2,725,677,,725,678,,,Chisq
+P100009S028,Male,2,2,2,2,201,192,,302,312,,0.1953,Chisq
+P100009S028,Male,1,1,2,2,101,120,,302,312,,0.1953,Chisq
+P100009S028,Race/Ethnicity White or Caucasian,2,2,2,2,225,232,,302,312,,0.9673,Chisq
+P100009S028,Race/Ethnicity White or Caucasian,1,1,2,2,77,80,,302,312,,0.9673,Chisq
+P100009S028,Creatinine Clearance ≤ 60 mL/min,2,2,2,2,214,227,,299,302,,0.3189,Chisq
+P100009S028,Creatinine Clearance ≤ 60 mL/min,1,1,2,2,85,75,,299,302,,0.3189,Chisq
+P100009S028,Elevated BNP or NT-proBNP prior to Enrollment,2,2,2,2,267,282,,286,303,,0.8898,Chisq
+P100009S028,Elevated BNP or NT-proBNP prior to Enrollment,1,1,2,2,19,21,,286,303,,0.8898,Chisq
+P100009S028,Extremely High Risk for MV Surgery,2,2,2,2,205,218,,299,312,,0.7258,Chisq
+P100009S028,Extremely High Risk for MV Surgery,1,1,2,2,94,94,,299,312,,0.7258,Chisq
+P100009S028,NYHA Functional Class Class I,2,2,2,2,1,0,,302,311,,0.4927,Chisq
+P100009S028,NYHA Functional Class Class I,1,1,2,2,301,311,,302,311,,0.4927,Chisq
+P100009S028,Class II,2,2,2,2,129,110,,302,311,,0.0623,Chisq
+P100009S028,Class II,1,1,2,2,173,201,,302,311,,0.0623,Chisq
+P100009S028,Class III,2,2,2,2,154,168,,302,311,,0.4532,Chisq
+P100009S028,Class III,1,1,2,2,148,143,,302,311,,0.4532,Chisq
+P100009S028,Class IV,2,2,2,2,18,33,,302,311,,0.0371,Chisq
+P100009S028,Class IV,1,1,2,2,284,278,,302,311,,0.0371,Chisq
+P100009S028,Cardiovascular Event History Ischemic Cardiomyopathy,2,2,2,2,184,189,,302,312,,0.9292,Chisq
+P100009S028,Cardiovascular Event History Ischemic Cardiomyopathy,1,1,2,2,118,123,,302,312,,0.9292,Chisq
+P100009S028,Prior TIA,2,2,2,2,26,17,,302,312,,0.125,Chisq
+P100009S028,Prior TIA,1,1,2,2,276,295,,302,312,,0.125,Chisq
+P100009S028,Prior Stroke,2,2,2,2,37,35,,302,312,,0.6906,Chisq
+P100009S028,Prior Stroke,1,1,2,2,265,277,,302,312,,0.6906,Chisq
+P100009S028,Prior Stroke or TIA,2,2,2,2,56,49,,302,312,,0.3505,Chisq
+P100009S028,Prior Stroke or TIA,1,1,2,2,246,263,,302,312,,0.3505,Chisq
+P100009S028,Prior Myocardial Infarction,2,2,2,2,156,160,,302,312,,0.9262,Chisq
+P100009S028,Prior Myocardial Infarction,1,1,2,2,146,152,,302,312,,0.9262,Chisq
+P100009S028,Coronary Artery Disease (CAD),2,2,2,2,218,228,,302,312,,0.8044,Chisq
+P100009S028,Coronary Artery Disease (CAD),1,1,2,2,84,84,,302,312,,0.8044,Chisq
+P100009S028,Hypertension,2,2,2,2,243,251,,302,312,,0.9963,Chisq
+P100009S028,Hypertension,1,1,2,2,59,61,,302,312,,0.9963,Chisq
+P100009S028,Hypercholesterolemia,2,2,2,2,166,163,,302,312,,0.4988,Chisq
+P100009S028,Hypercholesterolemia,1,1,2,2,136,149,,302,312,,0.4988,Chisq
+P100009S028,Angina,2,2,2,2,51,73,,302,312,,0.0446,Chisq
+P100009S028,Angina,1,1,2,2,251,239,,302,312,,0.0446,Chisq
+P100009S028,Chronic Obstructive Pulmonary Disease,2,2,2,2,71,72,,302,312,,0.899,Chisq
+P100009S028,Chronic Obstructive Pulmonary Disease,1,1,2,2,231,240,,302,312,,0.899,Chisq
+P100009S028,Arrhythmia Event History,2,2,2,2,201,201,,302,312,,0.5783,Chisq
+P100009S028,Arrhythmia Event History,1,1,2,2,101,111,,302,312,,0.5783,Chisq
+P100009S028,Ventricular Fibrillation,2,2,2,2,17,25,,302,312,,0.2421,Chisq
+P100009S028,Ventricular Fibrillation,1,1,2,2,285,287,,302,312,,0.2421,Chisq
+P100009S028,Ventricular Tachycardia,2,2,2,2,75,70,,302,312,,0.4842,Chisq
+P100009S028,Ventricular Tachycardia,1,1,2,2,227,242,,302,312,,0.4842,Chisq
+P100009S028,Atrial Flutter,2,2,2,2,31,34,,302,312,,0.799,Chisq
+P100009S028,Atrial Flutter,1,1,2,2,271,278,,302,312,,0.799,Chisq
+P100009S028,Atrial Fibrillation,2,2,2,2,168,159,,302,312,,0.2465,Chisq
+P100009S028,Atrial Fibrillation,1,1,2,2,134,153,,302,312,,0.2465,Chisq
+P100009S028,Atrial Fibrillation or Flutter,2,2,2,2,173,166,,302,312,,0.3095,Chisq
+P100009S028,Atrial Fibrillation or Flutter,1,1,2,2,129,146,,302,312,,0.3095,Chisq
+P100009S028,Any Hospitalization 12 months prior to enrollment,2,2,2,2,204,203,,302,312,,0.5148,Chisq
+P100009S028,Any Hospitalization 12 months prior to enrollment,1,1,2,2,98,109,,302,312,,0.5148,Chisq
+P100009S028,Heart Failure,2,2,2,2,176,175,,302,312,,0.5838,Chisq
+P100009S028,Heart Failure,1,1,2,2,126,137,,302,312,,0.5838,Chisq
+P100009S028,Other-Cardiovascular,2,2,2,2,35,29,,302,312,,0.3523,Chisq
+P100009S028,Other-Cardiovascular,1,1,2,2,267,283,,302,312,,0.3523,Chisq
+P100009S028,Non-Cardiovascular,2,2,2,2,24,22,,302,312,,0.6734,Chisq
+P100009S028,Non-Cardiovascular,1,1,2,2,278,290,,302,312,,0.6734,Chisq
+P100009S028,Co-morbidity Diabetes,2,2,2,2,106,123,,302,312,,0.268,Chisq
+P100009S028,Co-morbidity Diabetes,1,1,2,2,196,189,,302,312,,0.268,Chisq
+P100009S028,Peripheral Vascular Disease,2,2,2,2,52,57,,302,312,,0.7334,Chisq
+P100009S028,Peripheral Vascular Disease,1,1,2,2,250,255,,302,312,,0.7334,Chisq
+P100009S028,Renal Disease,2,2,2,2,172,177,,302,312,,0.9555,Chisq
+P100009S028,Renal Disease,1,1,2,2,130,135,,302,312,,0.9555,Chisq
+P100009S028,Demographics and Baseline Characteristics History of Anemia,2,2,2,2,68,76,,302,312,,0.5901,Chisq
+P100009S028,Demographics and Baseline Characteristics History of Anemia,1,1,2,2,234,236,,302,312,,0.5901,Chisq
+P100009S028,History of Major Bleeds or Bleeding Disorder,2,2,2,2,23,22,,302,312,,0.7884,Chisq
+P100009S028,History of Major Bleeds or Bleeding Disorder,1,1,2,2,279,290,,302,312,,0.7884,Chisq
+P100009S028,Prior Cardiac Interventions Coronary Artery Bypass Craft (CABG),2,2,2,2,121,126,,302,312,,0.9359,Chisq
+P100009S028,Prior Cardiac Interventions Coronary Artery Bypass Craft (CABG),1,1,2,2,181,186,,302,312,,0.9359,Chisq
+P100009S028,PTCA/Stents/Atherectomy,2,2,2,2,130,153,,302,312,,0.1364,Chisq
+P100009S028,PTCA/Stents/Atherectomy,1,1,2,2,172,159,,302,312,,0.1364,Chisq
+P100009S028,Device Implantation None,2,2,2,2,100,103,,302,312,,0.979,Chisq
+P100009S028,Device Implantation None,1,1,2,2,202,209,,302,312,,0.979,Chisq
+P100009S028,ICD,2,2,2,2,91,101,,302,312,,0.5496,Chisq
+P100009S028,ICD,1,1,2,2,211,211,,302,312,,0.5496,Chisq
+P100009S028,CRT-P,2,2,2,2,5,6,,302,312,,0.8028,Chisq
+P100009S028,CRT-P,1,1,2,2,297,306,,302,312,,0.8028,Chisq
+P100009S028,CRT-D,2,2,2,2,110,103,,302,312,,0.3747,Chisq
+P100009S028,CRT-D,1,1,2,2,192,209,,302,312,,0.3747,Chisq
+P100009S028,Pacemaker,2,2,2,2,18,25,,302,312,,0.3191,Chisq
+P100009S028,Pacemaker,1,1,2,2,284,287,,302,312,,0.3191,Chisq
+P100009S028,Defibrillator (ICD or CRT-D),2,2,2,2,189,192,,302,312,,0.7898,Chisq
+P100009S028,Defibrillator (ICD or CRT-D),1,1,2,2,113,120,,302,312,,0.7898,Chisq
+P100009S028,Resynchronization (CRT-D or CRT-P),2,2,2,2,115,109,,302,312,,0.4185,Chisq
+P100009S028,Resynchronization (CRT-D or CRT-P),1,1,2,2,187,203,,302,312,,0.4185,Chisq
+P100009S028,Pacing (CRT-P or Pacemaker),2,2,2,2,22,31,,302,312,,0.2422,Chisq
+P100009S028,Pacing (CRT-P or Pacemaker),1,1,2,2,280,281,,302,312,,0.2422,Chisq
+P100009S028,Prior Cardiac Valve Interventions Aortic Valve Intervention,2,2,2,2,10,14,,302,312,,0.4523,Chisq
+P100009S028,Prior Cardiac Valve Interventions Aortic Valve Intervention,1,1,2,2,292,298,,302,312,,0.4523,Chisq
+P100009S028,Mitral Valve Intervention,2,2,2,2,1,0,,302,312,,0.4919,Chisq
+P100009S028,Mitral Valve Intervention,1,1,2,2,301,312,,302,312,,0.4919,Chisq
+P100009S028,Echocardiographic Core Laboratory Measures Mitral regurgitation severi,2,2,2,2,148,172,,302,311,,0.1186,Chisq
+P100009S028,Echocardiographic Core Laboratory Measures Mitral regurgitation severi,1,1,2,2,154,139,,302,311,,0.1186,Chisq
+P100009S028,≤ 40 %,2,2,2,2,231,241,,281,294,,0.9418,Chisq
+P100009S028,≤ 40 %,1,1,2,2,50,53,,281,294,,0.9418,Chisq
+P100009S028,Medication Use at Baseline Beta-blocker,2,2,2,2,275,280,,302,312,,0.5802,Chisq
+P100009S028,Medication Use at Baseline Beta-blocker,1,1,2,2,27,32,,302,312,,0.5802,Chisq
+P100009S028,ACEI; ARB or ARNI,2,2,2,2,216,196,,302,312,,0.0218,Chisq
+P100009S028,ACEI; ARB or ARNI,1,1,2,2,86,116,,302,312,,0.0218,Chisq
+P100009S028,Mineralocorticoid receptor antagonist,2,2,2,2,153,155,,302,312,,0.8076,Chisq
+P100009S028,Mineralocorticoid receptor antagonist,1,1,2,2,149,157,,302,312,,0.8076,Chisq
+P100009S028,Nitrate,2,2,2,2,19,25,,302,312,,0.4084,Chisq
+P100009S028,Nitrate,1,1,2,2,283,287,,302,312,,0.4084,Chisq
+P100009S028,Hydralazine,2,2,2,2,50,55,,302,312,,0.7243,Chisq
+P100009S028,Hydralazine,1,1,2,2,252,257,,302,312,,0.7243,Chisq
+P100009S028,Diuretic,2,2,2,2,270,277,,302,312,,0.8048,Chisq
+P100009S028,Diuretic,1,1,2,2,32,35,,302,312,,0.8048,Chisq
+P100009S028,Chronic oral anticoagulant,2,2,2,2,140,125,,302,312,,0.1155,Chisq
+P100009S028,Chronic oral anticoagulant,1,1,2,2,162,187,,302,312,,0.1155,Chisq
+P100009S028,Aspirin,2,2,2,2,174,202,,302,312,,0.0699,Chisq
+P100009S028,Aspirin,1,1,2,2,128,110,,302,312,,0.0699,Chisq
+P100009S028,P2Y12 receptor inhibitor,2,2,2,2,76,71,,302,312,,0.4843,Chisq
+P100009S028,P2Y12 receptor inhibitor,1,1,2,2,226,241,,302,312,,0.4843,Chisq
+P100009S028,Statin,2,2,2,2,189,189,,302,312,,0.6095,Chisq
+P100009S028,Statin,1,1,2,2,113,123,,302,312,,0.6095,Chisq
+P220003S029,Sex at birth Female,2,2,2,2,141,73,,294,148,,,Chisq
+P220003S029,Sex at birth Female,1,1,2,2,153,75,,294,148,,,Chisq
+P220003S029,Asian,2,2,2,2,12,7,,286,145,,,Chisq
+P220003S029,Asian,1,1,2,2,274,138,,286,145,,,Chisq
+P220003S029,Black or African American,2,2,2,2,5,9,,286,145,,,Chisq
+P220003S029,Black or African American,1,1,2,2,281,136,,286,145,,,Chisq
+P220003S029,Native Hawaiian or Other Pacific Islander,2,2,2,2,2,3,,286,145,,,Chisq
+P220003S029,Native Hawaiian or Other Pacific Islander,1,1,2,2,284,142,,286,145,,,Chisq
+P220003S029,White,2,2,2,2,267,126,,286,145,,,Chisq
+P220003S029,White,1,1,2,2,19,19,,286,145,,,Chisq
+P220003S029,Medical history Atrial fibrillation,2,2,2,2,270,135,,294,148,,,Chisq
+P220003S029,Medical history Atrial fibrillation,1,1,2,2,24,13,,294,148,,,Chisq
+P220003S029,Demographics and Baseline Characteristics Chronic obstructive pulmonar,2,2,2,2,49,21,,294,148,,,Chisq
+P220003S029,Demographics and Baseline Characteristics Chronic obstructive pulmonar,1,1,2,2,245,127,,294,148,,,Chisq
+P220003S029,Conventional pacemaker or ICD,2,2,2,2,39,22,,294,148,,,Chisq
+P220003S029,Conventional pacemaker or ICD,1,1,2,2,255,126,,294,148,,,Chisq
+P220003S029,Cardiac resynchronization therapy,2,2,2,2,7,1,,294,148,,,Chisq
+P220003S029,Cardiac resynchronization therapy,1,1,2,2,287,147,,294,148,,,Chisq
+P220003S029,Leadless pacemaker or ICD,2,2,2,2,12,7,,222,114,,,Chisq
+P220003S029,Leadless pacemaker or ICD,1,1,2,2,210,107,,222,114,,,Chisq
+P220003S029,Dyslipidemia or hyperlipidemia,2,2,2,2,223,115,,294,148,,,Chisq
+P220003S029,Dyslipidemia or hyperlipidemia,1,1,2,2,71,33,,294,148,,,Chisq
+P220003S029,Hypertension (including treated),2,2,2,2,245,135,,294,148,,,Chisq
+P220003S029,Hypertension (including treated),1,1,2,2,49,13,,294,148,,,Chisq
+P220003S029,Cirrhosis,2,2,2,2,24,14,,294,148,,,Chisq
+P220003S029,Cirrhosis,1,1,2,2,270,134,,294,148,,,Chisq
+P220003S029,Other liver disease,2,2,2,2,27,11,,294,148,,,Chisq
+P220003S029,Other liver disease,1,1,2,2,267,137,,294,148,,,Chisq
+P220003S029,Renal insufficiency or failure,2,2,2,2,200,101,,294,148,,,Chisq
+P220003S029,Renal insufficiency or failure,1,1,2,2,94,47,,294,148,,,Chisq
+P220003S029,Peripheral arterial disease,2,2,2,2,29,8,,294,148,,,Chisq
+P220003S029,Peripheral arterial disease,1,1,2,2,265,140,,294,148,,,Chisq
+P220003S029,Aortic valve surgery/intervention,2,2,2,2,48,24,,294,148,,,Chisq
+P220003S029,Aortic valve surgery/intervention,1,1,2,2,246,124,,294,148,,,Chisq
+P220003S029,Mitral valve surgery/intervention,2,2,2,2,64,35,,294,148,,,Chisq
+P220003S029,Mitral valve surgery/intervention,1,1,2,2,230,113,,294,148,,,Chisq
+P220003S029,Cardiomyopathy,2,2,2,2,56,38,,294,148,,,Chisq
+P220003S029,Cardiomyopathy,1,1,2,2,238,110,,294,148,,,Chisq
+P220003S029,Myocardial infarction (including STEMI;,2,2,2,2,28,15,,294,148,,,Chisq
+P220003S029,Myocardial infarction (including STEMI;,1,1,2,2,266,133,,294,148,,,Chisq
+P220003S029,NSTEMI; or UNK) Stroke,2,2,2,2,43,23,,294,148,,,Chisq
+P220003S029,NSTEMI; or UNK) Stroke,1,1,2,2,251,125,,294,148,,,Chisq
+P220003S029,Percutaneous coronary intervention/stent,2,2,2,2,49,20,,294,148,,,Chisq
+P220003S029,Percutaneous coronary intervention/stent,1,1,2,2,245,128,,294,148,,,Chisq
+P220003S029,Pneumonia,2,2,2,2,41,15,,294,148,,,Chisq
+P220003S029,Pneumonia,1,1,2,2,253,133,,294,148,,,Chisq
+P220003S029,Cancer/malignancy (active or remission),2,2,2,2,54,29,,294,148,,,Chisq
+P220003S029,Cancer/malignancy (active or remission),1,1,2,2,240,119,,294,148,,,Chisq
+P220003S029,HF hospitalization history within the last 12,2,2,2,2,87,34,,294,148,,,Chisq
+P220003S029,HF hospitalization history within the last 12,1,1,2,2,207,114,,294,148,,,Chisq
+P220003S029,months Echocardiography measurements TR severity† Severe,2,2,2,2,171,85,,294,148,,,Chisq
+P220003S029,months Echocardiography measurements TR severity† Severe,1,1,2,2,123,63,,294,148,,,Chisq
+P220003S029,Massive,2,2,2,2,79,44,,294,148,,,Chisq
+P220003S029,Massive,1,1,2,2,215,104,,294,148,,,Chisq
+P220003S029,Torrential,2,2,2,2,44,19,,294,148,,,Chisq
+P220003S029,Torrential,1,1,2,2,250,129,,294,148,,,Chisq
+P220003S029,TR etiology Functional,2,2,2,2,225,111,,292,148,,,Chisq
+P220003S029,TR etiology Functional,1,1,2,2,67,37,,292,148,,,Chisq
+P220003S029,Degenerative,2,2,2,2,21,9,,292,148,,,Chisq
+P220003S029,Degenerative,1,1,2,2,271,139,,292,148,,,Chisq
+P220003S029,Mixed,2,2,2,2,45,25,,292,148,,,Chisq
+P220003S029,Mixed,1,1,2,2,247,123,,292,148,,,Chisq
+P220003S029,Lead-related,2,2,2,2,1,2,,292,148,,,Chisq
+P220003S029,Lead-related,1,1,2,2,291,146,,292,148,,,Chisq
+P220003S029,Indeterminate,2,2,2,2,0,1,,292,148,,,Chisq
+P220003S029,Indeterminate,1,1,2,2,292,147,,292,148,,,Chisq
+P220003S029,Class II,2,2,2,2,120,63,,294,148,,,Chisq
+P220003S029,Class II,1,1,2,2,174,85,,294,148,,,Chisq
+P220003S029,Class III,2,2,2,2,173,84,,294,148,,,Chisq
+P220003S029,Class III,1,1,2,2,121,64,,294,148,,,Chisq
+P220003S029,Class IV,2,2,2,2,1,1,,294,148,,,Chisq
+P220003S029,Class IV,1,1,2,2,293,147,,294,148,,,Chisq
+P220003S029,CSHA clinical frailty scale Non-frail to mildly frail (1-5),2,2,2,2,277,140,,292,148,,,Chisq
+P220003S029,CSHA clinical frailty scale Non-frail to mildly frail (1-5),1,1,2,2,15,8,,292,148,,,Chisq
+P220003S029,Medication use Beta blockers,2,2,2,2,212,113,,294,148,,,Chisq
+P220003S029,Medication use Beta blockers,1,1,2,2,82,35,,294,148,,,Chisq
+P220003S029,ACE-I or ARBs or ARNI,2,2,2,2,115,63,,294,148,,,Chisq
+P220003S029,ACE-I or ARBs or ARNI,1,1,2,2,179,85,,294,148,,,Chisq
+P220003S029,Vasodilators,2,2,2,2,29,13,,294,148,,,Chisq
+P220003S029,Vasodilators,1,1,2,2,265,135,,294,148,,,Chisq
+P220003S029,Diuretics,2,2,2,2,288,146,,294,148,,,Chisq
+P220003S029,Diuretics,1,1,2,2,6,2,,294,148,,,Chisq
+P220003S029,SGLT2 inhibitor,2,2,2,2,58,26,,294,148,,,Chisq
+P220003S029,SGLT2 inhibitor,1,1,2,2,236,122,,294,148,,,Chisq
+P130009S057,Male Sex,2,2,2,2,548,560,,1011,1021,,,Chisq
+P130009S057,Male Sex,1,1,2,2,463,461,,1011,1021,,,Chisq
+P130009S057,New York Heart Association (NYHA) class I/II,2,2,2,2,229,244,,1011,1020,,,Chisq
+P130009S057,New York Heart Association (NYHA) class I/II,1,1,2,2,782,776,,1011,1020,,,Chisq
+P130009S057,var,2,2,2,2,700,679,,1011,1021,,,Chisq
+P130009S057,var,1,1,2,2,311,342,,1011,1021,,,Chisq
+P130009S057,var #2,2,2,2,2,185,179,,1011,1021,,,Chisq
+P130009S057,var #2,1,1,2,2,826,842,,1011,1021,,,Chisq
+P130009S057,Previous Reintervention,2,2,2,2,239,261,,1011,1021,,,Chisq
+P130009S057,Previous Reintervention,1,1,2,2,772,760,,1011,1021,,,Chisq
+P130009S057,var #3,2,2,2,2,274,282,,1011,1021,,,Chisq
+P130009S057,var #3,1,1,2,2,737,739,,1011,1021,,,Chisq
+P130009S057,var #4,2,2,2,2,51,50,,1011,1021,,,Chisq
+P130009S057,var #4,1,1,2,2,960,971,,1011,1021,,,Chisq
+P130009S057,var #5,2,2,2,2,103,104,,1011,1021,,,Chisq
+P130009S057,var #5,1,1,2,2,908,917,,1011,1021,,,Chisq
+P130009S057,var #6,2,2,2,2,282,336,,1011,1021,,,Chisq
+P130009S057,var #6,1,1,2,2,729,685,,1011,1021,,,Chisq
+P130009S057,Chronic obstructive pulmonary disease Any,2,2,2,2,321,306,,1011,1021,,,Chisq
+P130009S057,Chronic obstructive pulmonary disease Any,1,1,2,2,690,715,,1011,1021,,,Chisq
+P130009S057,Oxygen-dependent,2,2,2,2,34,32,,1011,1021,,,Chisq
+P130009S057,Oxygen-dependent,1,1,2,2,977,989,,1011,1021,,,Chisq
+P130009S057,Atrial fibrillation,2,2,2,2,313,359,,1011,1021,,,Chisq
+P130009S057,Atrial fibrillation,1,1,2,2,698,662,,1011,1021,,,Chisq
+P130009S057,Permanent pacemaker,2,2,2,2,118,123,,1011,1021,,,Chisq
+P130009S057,Permanent pacemaker,1,1,2,2,893,898,,1011,1021,,,Chisq
+P130009S057,var #7,2,2,2,2,29,25,,1011,1019,,,Chisq
+P130009S057,var #7,1,1,2,2,982,994,,1011,1019,,,Chisq
+P130009S057,Frailty,2,2,2,2,12,15,,1011,1019,,,Chisq
+P130009S057,Frailty,1,1,2,2,999,1004,,1011,1019,,,Chisq
+P130009S057,Porcelain aorta,2,2,2,2,0,1,,1011,1019,,,Chisq
+P130009S057,Porcelain aorta,1,1,2,2,1011,1018,,1011,1019,,,Chisq
+P130009S057,Cirrhosis,2,2,2,2,0,5,,1011,1019,,,Chisq
+P130009S057,Cirrhosis,1,1,2,2,1011,1014,,1011,1019,,,Chisq
+P130021S002,Gender (Male) Gender (Male),2,2,2,2,211,212,,394,401,,,Chisq
+P130021S002,Gender (Male) Gender (Male),1,1,2,2,183,189,,394,401,,,Chisq
+P130021S002,NYHA Classification II II,2,2,2,2,56,53,,394,401,,,Chisq
+P130021S002,NYHA Classification II II,1,1,2,2,338,348,,394,401,,,Chisq
+P130021S002,III,2,2,2,2,258,277,,394,401,,,Chisq
+P130021S002,III,1,1,2,2,136,124,,394,401,,,Chisq
+P130021S002,IV,2,2,2,2,80,71,,394,401,,,Chisq
+P130021S002,IV,1,1,2,2,314,330,,394,401,,,Chisq
+P130021S002,Mortality; %) Coronary Artery Disease,2,2,2,2,297,306,,394,401,,,Chisq
+P130021S002,Mortality; %) Coronary Artery Disease,1,1,2,2,97,95,,394,401,,,Chisq
+P130021S002,Previous MI Previous MI,2,2,2,2,101,98,,394,401,,,Chisq
+P130021S002,Previous MI Previous MI,1,1,2,2,293,303,,394,401,,,Chisq
+P130021S002,Previous Interventions Coronary Artery Bypass Surgery,2,2,2,2,117,121,,394,401,,,Chisq
+P130021S002,Previous Interventions Coronary Artery Bypass Surgery,1,1,2,2,277,280,,394,401,,,Chisq
+P130021S002,Percutaneous Coronary,2,2,2,2,133,152,,394,401,,,Chisq
+P130021S002,Percutaneous Coronary,1,1,2,2,261,249,,394,401,,,Chisq
+P130021S002,Intervention Balloon Valvuloplasty,2,2,2,2,23,26,,394,401,,,Chisq
+P130021S002,Intervention Balloon Valvuloplasty,1,1,2,2,371,375,,394,401,,,Chisq
+P130021S002,Cerebral Vascular Disease,2,2,2,2,99,100,,390,396,,,Chisq
+P130021S002,Cerebral Vascular Disease,1,1,2,2,291,296,,390,396,,,Chisq
+P130021S002,Prior Stroke Prior Stroke,2,2,2,2,51,53,,394,400,,,Chisq
+P130021S002,Prior Stroke Prior Stroke,1,1,2,2,343,347,,394,400,,,Chisq
+P130021S002,Peripheral Vascular Disease,2,2,2,2,163,169,,391,398,,,Chisq
+P130021S002,Peripheral Vascular Disease,1,1,2,2,228,229,,391,398,,,Chisq
+P130021S002,Chronic Lung Disease/COPD,2,2,2,2,176,180,,394,401,,,Chisq
+P130021S002,Chronic Lung Disease/COPD,1,1,2,2,218,221,,394,401,,,Chisq
+P130021S002,Home Oxygen Home Oxygen,2,2,2,2,50,48,,393,401,,,Chisq
+P130021S002,Home Oxygen Home Oxygen,1,1,2,2,343,353,,393,401,,,Chisq
+P130021S002,Creatinine Level >2 mg/dl,2,2,2,2,13,19,,394,401,,,Chisq
+P130021S002,Creatinine Level >2 mg/dl,1,1,2,2,381,382,,394,401,,,Chisq
+P130021S002,Atrial Fibrillation / Atrial Flutter,2,2,2,2,161,190,,393,400,,,Chisq
+P130021S002,Atrial Fibrillation / Atrial Flutter,1,1,2,2,232,210,,393,400,,,Chisq
+P130021S002,Pre-Existing Permanent,2,2,2,2,92,83,,394,401,,,Chisq
+P130021S002,Pre-Existing Permanent,1,1,2,2,302,318,,394,401,,,Chisq
+P130021S002,Pacemaker Placement / ICD Aorta Calcification1 Severe Severe,2,2,2,2,47,46,,393,401,,,Chisq
+P130021S002,Pacemaker Placement / ICD Aorta Calcification1 Severe Severe,1,1,2,2,346,355,,393,401,,,Chisq
+P130021S002,Porcelain,2,2,2,2,1,0,,393,401,,,Chisq
+P130021S002,Porcelain,1,1,2,2,392,401,,393,401,,,Chisq
+P130021S002,Chest Wall Deformity,2,2,2,2,9,1,,394,401,,,Chisq
+P130021S002,Chest Wall Deformity,1,1,2,2,385,400,,394,401,,,Chisq
+P130021S002,Demographic Demographic Hostile Mediastinum,2,2,2,2,15,5,,394,399,,,Chisq
+P130021S002,Demographic Demographic Hostile Mediastinum,1,1,2,2,379,394,,394,399,,,Chisq
+P130021S002,Cirrhosis of the Liver,2,2,2,2,10,7,,394,401,,,Chisq
+P130021S002,Cirrhosis of the Liver,1,1,2,2,384,394,,394,401,,,Chisq
+P130021S002,Wheelchair Bound Wheelchair Bound,2,2,2,2,16,30,,394,401,,,Chisq
+P130021S002,Wheelchair Bound Wheelchair Bound,1,1,2,2,378,371,,394,401,,,Chisq

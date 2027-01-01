@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>manuscript</title>
+  <style>
+
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; line-height: 1.55; max-width: 860px; margin: 24px auto; padding: 0 20px; color: #1a1a1a; font-size: 15px; }
+h1 { font-size: 22px; line-height: 1.25; }
+h2 { font-size: 18px; margin-top: 30px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+h3 { font-size: 16px; }
+table { border-collapse: collapse; font-size: 12.5px; margin: 10px 0; }
+th, td { border: 1px solid #ccc; padding: 3px 7px; text-align: left; }
+th { background: #f4f6f8; }
+img { max-width: 100%; }
+code { background: #f3f3f3; padding: 1px 3px; font-size: 12.5px; }
+hr { border: none; border-top: 1px solid #ddd; margin: 28px 0; }
+blockquote { color: #555; border-left: 3px solid #ccc; margin-left: 0; padding-left: 12px; }
+</style>
+</head>
+<body>
+<h1 id="statistical-integrity-screening-of-pivotal-structural-heart-device-trials-a-baseline-distribution-study-of-17-randomised-trials-from-fda-premarket-summaries">Statistical
+integrity screening of pivotal structural-heart device trials: a
+baseline-distribution study of 17 randomised trials from FDA premarket
+summaries</h1>
+<p><strong>Preprint v1.0 — 1 January 2027</strong> — short report; not
+peer reviewed. Affiliation: independent researcher, Brisbane. AI-use and
+review process in §7; CRediT author statement; SHA-256 manifest
+(<code>SHA256SUMS</code>); the review record is in
+<code>review/manuscript-review-adjudication.md</code>; code, data and
+the source SSEDs:
+https://github.com/Travizm/structural-heart-device-integrity-screen</p>
+<p><strong>Author:</strong> Travis Driessen¹ (ORCID <a href="https://orcid.org/0009-0007-0610-1442">0009-0007-0610-1442</a>) ¹
+Independent researcher, Brisbane, Queensland, Australia.
+<strong>Correspondence:</strong> travisdriessen@gmail.com</p>
+<p><strong>Tables:</strong> 4. <strong>Figures:</strong> 2.</p>
+<hr />
+<h2 id="abstract">Abstract</h2>
+<p><strong>Background.</strong> Statistical tests of baseline
+comparability can detect non-random sampling in groups of randomised
+trials. They have been applied to large corpora of trials in anaesthesia
+and general medicine, but we found no study applying them to the
+premarket trials that support FDA approval of high-risk medical devices
+(PubMed search, 1 January 2027).</p>
+<p><strong>Methods.</strong> We enumerated every FDA premarket approval
+(PMA) in structural heart (transcatheter aortic valve replacement,
+patent foramen ovale closure, mitral and tricuspid valve repair) from
+the openFDA device database, retrieved the Summary of Safety and
+Effectiveness Data (SSED) for each original approval and for every
+indication-change supplement, extracted the two-arm baseline tables of
+randomised trials, and recomputed baseline p-values (Welch t for
+continuous variables, Pearson χ² for binary counts). Trial-level
+evidence was summarised with two null-calibrated statistics: a
+dissimilarity statistic D (χ² with k degrees of freedom) and a
+similarity statistic S (N(0,1)). Every result was then re-analysed with
+the published rounding-aware R package <code>reappraised</code> (ECDF of
+calculated continuous p-values; Monte-Carlo ANOVA study-wise
+probabilities; categorical frequency distributions). The rounding-aware
+re-analysis was a sensitivity analysis run after the naive screen had
+flagged two trials.</p>
+<p><strong>Results.</strong> Fourteen original PMA SSEDs and 17 of 52
+indication-change supplement SSEDs were retrievable; 9 and 8
+respectively carried an evaluable two-arm baseline table, giving 17
+trials and 13,865 participants. Twelve of the 17 baseline tables were
+as-randomised intention-to-treat populations and five as-treated or
+modified intention-to-treat; stratified by this, both strata were null
+(D p = 0.45 and 0.81). Across 505 baseline variables two trials met the
+nominal flag: EARLY TAVR (D = 61.3 on 23 df, p = 2.5 × 10⁻⁵) and PARTNER
+I Cohort B (p_D = 0.0248); 8 of 258 variables in the original-approval
+trials had p &lt; 0.05 against 12.9 expected, and the pooled D was 216.6
+on 258 df (p ≈ 0.97) in the original approvals, 276.6 on 247 df (p =
+0.095) in the supplements and 493.2 on 505 df (p ≈ 0.64) combined. Of
+the 52 indication-change supplements, 17 had a published SSED (all Panel
+Track) and the other 35 had no SSED posted on the FDA page. The EARLY
+TAVR signal came from a single variable printed to one decimal (aortic
+valve area 0.9 ± 0.23 vs 0.8 ± 0.23); the PARTNER I Cohort B signal came
+from three categorical variables each at p ≈ 0.034–0.039. Under the
+rounding-aware analysis the study-wise probability was 0.167 for EARLY
+TAVR and 0.555 for PARTNER I Cohort B; the smallest of 17 study-wise
+probabilities was 0.167. The ECDF of 96 calculated continuous p-values
+had AUC 0.459 (reported p 0.462; 0.5 expected), no reported p-value lay
+outside its rounding-possible range, and the categorical distribution
+tests gave p between 0.102 and 0.9998.</p>
+<p><strong>Conclusions.</strong> In 17 pivotal structural-heart device
+trials, two met the naive flag and a post hoc rounding-aware analysis of
+the continuous baseline p-values gave no extreme study-wise probability
+(smallest 0.167). To our knowledge, and on a limited PubMed search, no
+prior study has applied this screen to device trials; 17 of the 31
+retrieved SSEDs yielded a screenable two-arm baseline table. The screen
+can detect some large distortions of the baseline p-values; a null
+result excludes no form of fabrication and does not establish
+integrity.</p>
+<hr />
+<h2 id="introduction">1. Introduction</h2>
+<p>Randomised trials of medical devices support approval decisions, and
+their integrity has been examined less than their reporting. Under
+randomisation the p-values comparing baseline characteristics between
+arms are uniform, and systematic departures suggest non-random sampling
+or fabricated data [1–3]. The tests are cheap and use data every trial
+already publishes.</p>
+<p>Where applied, the signals are large: in 5,087 anaesthesia and
+general-medicine trials, 43% of 72 retracted trials had a baseline p
+within 0.05 of 0 or 1, and a 1-in-10,000 study-wise threshold flagged 8
+of 72 retracted against 82 of 5,015 unretracted [1]. At one journal 14%
+of 526 submitted trials carried false data [2]; in a consecutive sample
+26.2% of trials had a combined baseline p ≤ 0.05 or ≥ 0.95 against 10%
+expected [4]; in spine journals 5.5% of baseline frequencies did not sum
+to N and 33% of reported p-values could not be reproduced [5]. A
+Bayesian dispersion model outperformed the uniform-p test, which
+false-positived on rounded data [6]. Single-paper checks complement
+these: GRIM [7], statcheck [8], image duplication [9], tortured phrases
+[10], paper-mill submission screening [11]; more than 10,000 papers were
+retracted in 2023 [12], a rate of 0.048% across 100 countries [13].</p>
+<p>None of these methods decides fraud: the appraisal of the Carlisle
+method lists ten limitations and recommends several methods at once
+[14], and the study-level checklists (INSPECT-SR [15], TRACT [16], RIA
+[17]) and author-group dossiers [18] proceed the same way.</p>
+<p>Device trials have an integrity literature about reporting, not
+fabrication: of 177 studies behind 106 cardiovascular device approvals,
+49% were published and 11% of primary results differed from the FDA
+summary [19]; registration and outcome concordance improved after FDAAA
+[20]; 35.3% of lockbox-eligible records were hidden in 2018 [21]; device
+investigators draw more warning letters [22]; seeding studies persist
+[23]. A PubMed search on 1 January 2027 returned no study applying
+baseline-distribution statistics to device trials. This short report
+assembles the structural-heart corpus from FDA premarket summaries and
+runs the screen.</p>
+<h2 id="methods">2. Methods</h2>
+<h3 id="design-and-corpus">2.1 Design and corpus</h3>
+<p>Cross-sectional study of publicly available FDA documents; no human
+participants; no ethics approval required. The unit of analysis was the
+randomised trial as reported in an SSED.</p>
+<p>Structural-heart PMAs were identified from the openFDA device PMA
+endpoint by product code (NPT, NKM, NPS, MLV) for transcatheter aortic
+valve replacement (TAVR), patent foramen ovale (PFO) closure, and mitral
+and tricuspid valve repair. For each original approval and for each
+indication-change supplement we requested the SSED at the FDA’s public
+path
+<code>accessdata.fda.gov/cdrh_docs/pdf&lt;yy&gt;/&lt;PMA&gt;&lt;supplement&gt;B.pdf</code>
+(the original approval carries no supplement suffix). A document was
+accepted when the request returned HTTP 200.</p>
+<p>We also counted the completed randomised device studies registered on
+ClinicalTrials.gov for the same indications (215 records) as a check on
+the size of the underlying evidence base, and enumerated the
+indication-change supplements: of the 664 PMA supplements recorded for
+these seven PMAs in openFDA, 52 carry supplement_reason “Labeling Change
+- Indications/instructions/shelf life/tradename”. For a supplement whose
+SSED URL did not resolve, the FDA PMA page for that supplement was read
+to check whether it links an SSED at all, and the supplement’s review
+track was taken from openFDA (<code>supplement_type</code>).</p>
+<h3 id="extraction">2.2 Extraction</h3>
+<p>Baseline tables were extracted with pdfplumber’s table parser and a
+text-based parser; the extracted cells were converted to summary
+statistics: arithmetic mean and SD with n for continuous variables, and
+counts with arm totals for binary variables. Rows that were not baseline
+characteristics (adverse-event tables, outcome rows), rows with zero
+events in both arms, exact duplicate rows and complementary duplicate
+rows were removed before the statistical analysis. The same parser and
+rules were applied to the original approvals and to the supplements. 547
+baseline rows were parsed in total (96 continuous, 451 binary); 505 rows
+form the canonical set used by every analysis below (42 binary rows
+excluded: 20 where p could not be computed, 19 complementary duplicates,
+3 outcome rows). The 19 rows giving p = 1 from identical rounded
+statistics were kept: each contributes 0 to D and 1 to the degrees of
+freedom, and they remain in the rounding-aware inputs. The
+<code>reappraised</code> inputs are built from the same 505 rows. A
+stratified audit of 98 randomly drawn rows (seed 42) against the SSED
+text found no discrepancy, and it also showed that RESPECT prints two
+continuous baseline variables (age; time from stroke to randomisation)
+that the first parsing pass had missed; they were added after checking
+against the printed table. Trials whose SSED baseline table did not
+compare two randomised arms (for example, tables that compared access
+routes, or roll-in cohorts) were excluded and counted.</p>
+<h3 id="statistical-analysis">2.3 Statistical analysis</h3>
+<p><strong>Per-variable p-values.</strong> Baseline p-values were
+recomputed for every included variable: Welch’s t-test from the reported
+mean, SD and n for continuous variables; Pearson χ² for a 2×2 table of
+counts for binary variables. Where the SSED printed its own p-value, the
+recomputed value was compared with it (agreement defined as the same
+side of 0.05 and an absolute difference ≤ 0.05).</p>
+<p><strong>Trial-level statistics.</strong> For a trial with k baseline
+p-values:</p>
+<ul>
+<li>Dissimilarity: D = Σᵢ Φ⁻¹(1 − pᵢ/2)², distributed as χ²(k) under the
+null. Large D means p-values too extreme.</li>
+<li>Similarity: S = Σᵢ Φ⁻¹(pᵢ)/√k, distributed as N(0,1) under the null.
+Large S means p-values clustering near 1.</li>
+</ul>
+<p>Both statistics are exactly calibrated for exact, independent
+two-sided p-values — the halving in Φ⁻¹(1 − p/2) makes the variable
+standard normal under the null — which is the property a naive Stouffer
+sum of two-sided p-values lacks; those four statements are written out
+as Lean 4 types in <code>lean-spec/LeanSpec/IntegrityScreen.lean</code>
+(a specification with open proofs, not a verification). In this analysis
+the recomputed p-values are asymptotic (χ²), correlated within a trial,
+and rows were dropped on the basis of their own p-value, so D and S
+describe the table rather than test it. A row with p = 1 enters D (its
+χ² term is 0) but not S, whose Φ⁻¹(p) is infinite at p = 1; S is
+computed over the 486 rows with p &lt; 1. A trial was flagged when
+min(p_D, p_S) &lt; 0.025 (two tails at 0.05); that threshold carries no
+multiplicity control across 17 trials and two statistics, at which level
+about 0.85 false flags would be expected over 17 trials. A pooled
+statistic across the corpus was computed by summing D and k. Pooled
+values are computed from unrounded per-trial D, so a column of rounded
+table values can differ in the last digit (Table 2 sums to 276.7 from
+rounded values, 276.6 unrounded). The per-variable p in this analysis is
+asymptotic; a trial flag is a prompt to look, not a finding.</p>
+<p><strong>Rounding-aware re-analysis.</strong> Because reported means
+and SDs are rounded, the exact p computed from a rounded mean is not the
+p a reader should rely on. All results were re-analysed with the R
+package <code>reappraised</code> v0.2 [24], which simulates the
+distribution expected given rounded summary statistics:</p>
+<ul>
+<li>continuous baseline p-values (96 variables, 17 trials):
+<code>pval_cont_fn</code> (empirical-AUC of the calculated-p ECDF
+against 0.5) and its reported-p check (flags a reported p outside the
+range possible after rounding);</li>
+<li>study-wise probability: <code>anova_fn</code> (Carlisle’s
+Monte-Carlo ANOVA with rounded summary statistics,
+<code>method = &quot;orig&quot;</code>, sims = 200, btsp = 50, seed = 1), which
+gives each trial a probability;</li>
+<li>categorical baseline frequencies (17 trials, 409 binary variables,
+818 level rows): <code>cat_all_fn</code>, which compares the observed
+distribution of the number of participants with a characteristic per
+group, and the difference between groups, with the expected distribution
+(χ² goodness-of-fit p,
+<code>p_XS_5</code>/<code>p_XS_10</code>/<code>p_XS_40</code>).</li>
+</ul>
+<p><strong>Screening pipeline.</strong> The corpus was assembled and
+screened in the order: enumerate → retrieve → extract baseline table →
+recompute p → trial-level D and S → rounding-aware re-analysis →
+adjudication. That order corresponds to the general staged workflow for
+a targeted integrity screen (pre-register scope, metadata triage,
+study-level checklist, group statistical screen, redundancy,
+adjudication). This study was not preregistered.</p>
+<h3 id="software-and-reproducibility">2.4 Software and
+reproducibility</h3>
+<p>Python 3.11 with pdfplumber 0.11.10 and PyMuPDF 1.27.2.3 for
+extraction; R 4.3.0 with <code>reappraised</code> 0.2 (installed from
+source). Scripts and evidence files are in the repository
+(https://github.com/Travizm/structural-heart-device-integrity-screen):
+<code>screen_ssed_baselines.py</code>,
+<code>screen_supp_baselines.py</code> (D and S),
+<code>build_reappraised_inputs.py</code>,
+<code>run_reappraised_cont.R</code> (pval_cont_fn),
+<code>run_reappraised_anova.R</code>,
+<code>run_reappraised_cat_all.R</code>, <code>canonical_rows.py</code>,
+<code>screen_v2.py</code>, <code>audit_extraction.py</code>,
+<code>make_figures.py</code> (Figures 1–2),
+<code>power_simulation.py</code>, <code>make_exclusion_log.py</code>,
+<code>population_labels.py</code>,
+<code>fetch_pma_supplements.py</code>,
+<code>classify_supplements.py</code>; results in
+<code>evidence/ssed_screen_results.json</code>,
+<code>supp_screen_results.json</code>,
+<code>reappraised_pval_cont_result.rds</code>,
+<code>reappraised_anova_result.rds</code>,
+<code>reappraised_cat_all_result.rds</code>,
+<code>exclusion_log.csv</code> (row level, one row per parsed baseline
+row with its exclusion reason), <code>canonical_rows.json</code>,
+<code>extraction_audit.json</code>, <code>continuous_p_calc.csv</code>,
+<code>power_simulation.json</code>, and <code>figures/</code>. The
+extraction and the statistics can be re-run end to end from the SSEDs,
+which are public.</p>
+<h2 id="results">3. Results</h2>
+<h3 id="corpus">3.1 Corpus</h3>
+<p>Fourteen original PMA SSEDs were retrieved (14 of 14). Nine of the 14
+carried a baseline table of two randomised arms (Table 1); the remaining
+five (CoreValve extreme-risk, SAPIEN 3 high-risk, Trilogy, Gore HELEX,
+CardioSEAL) do not, and could not enter the screen. Of 52
+indication-change supplements across the seven main PMAs, 17 SSEDs were
+retrievable from the FDA public path (17 of 52) and 8 of those carried a
+randomised two-arm baseline table (Table 2). The other 35 have no SSED
+published: the FDA PMA page for each carries no SSED link (0 mismatches
+with the 35 unretrieved), and every one of the 17 published SSEDs is a
+Panel Track supplement while the 35 without one are 13 Special
+(Immediate Track), 11 Real-Time Process, 9 Normal 180 Day Track and 2
+Normal 180 Day Track No User Fee. The final corpus is 17 trials, 13,865
+participants (Figure 1).</p>
+<p>Twelve of the 17 baseline tables are labelled by the SSEDs as the
+intention-to-treat (all-randomised) population; five are as-treated or
+modified intention-to-treat — PARTNER 3 (as treated; 1,000 randomised,
+950 in the table), SURTAVI (mITT; 1,746 vs 1,660), Evolut Low Risk (as
+treated; 1,468 vs 1,403), CLASP IID (mITT; an interim analysis of 180 of
+300 randomised) and CLASP II TR (mITT; 450 vs 442) (Table 1, Table 2,
+<code>evidence/population_labels.tsv</code>). The uniformity of baseline
+p-values is exact only for the as-randomised population, so the five
+non-ITT tables draw the screen on the as-analysed subset. Stratified,
+the null does not move: the 12 as-randomised trials give D = 367.8 on
+365 df (p = 0.45), S = 0.05, and the 5 as-treated or mITT trials D =
+125.4 on 140 df (p = 0.81), S = −0.51.</p>
+<figure>
+<img role="img" aria-label="Figure 1. Corpus flow" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3MjAiIGhlaWdodD0iNTIwIiB2aWV3Qm94PSIwIDAgNzIwIDUyMCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiPgo8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ3aGl0ZSIvPgo8ZGVmcz48bWFya2VyIGlkPSJhIiBtYXJrZXJXaWR0aD0iOCIgbWFya2VySGVpZ2h0PSI4IiByZWZYPSI3IiByZWZZPSI0IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wLDAgTDgsNCBMMCw4IHoiIGZpbGw9IiM1NTUiLz48L21hcmtlcj48L2RlZnM+Cjx0ZXh0IHg9IjM2MCIgeT0iMjIiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkNvcnB1cyBmbG93OiBGREEgU1NFRHMgdG8gc2NyZWVuZWQgYmFzZWxpbmUgcm93czwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjQwIiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjYyIiByeD0iNCIgZmlsbD0iI2YyZjVmOCIgc3Ryb2tlPSIjMWYzNTUwIi8+Cjx0ZXh0IHg9IjEyNSIgeT0iNjAiIGZvbnQtc2l6ZT0iMTMiIHRleHQtYW5jaG9yPSJtaWRkbGUiPk9yaWdpbmFsIFBNQSBTU0VEczwvdGV4dD4KPHRleHQgeD0iMTI1IiB5PSI3NyIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTQgcmV0cmlldmVkICgxNCByZXF1ZXN0ZWQpPC90ZXh0Pgo8dGV4dCB4PSIxMjUiIHk9Ijk0IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj45IHdpdGggdHdvIHJhbmRvbWlzZWQgYXJtczwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjEzMCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI2MiIgcng9IjQiIGZpbGw9IiNmMmY1ZjgiIHN0cm9rZT0iIzFmMzU1MCIvPgo8dGV4dCB4PSIxMjUiIHk9IjE1MCIgZm9udC1zaXplPSIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+SW5kaWNhdGlvbiBzdXBwbGVtZW50czwvdGV4dD4KPHRleHQgeD0iMTI1IiB5PSIxNjciIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjUyIGVudW1lcmF0ZWQsIDE3IHJldHJpZXZlZDwvdGV4dD4KPHRleHQgeD0iMTI1IiB5PSIxODQiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjggd2l0aCB0d28gcmFuZG9taXNlZCBhcm1zPC90ZXh0Pgo8cmVjdCB4PSIyNzAiIHk9IjcwIiB3aWR0aD0iMTkwIiBoZWlnaHQ9Ijk1IiByeD0iNCIgZmlsbD0iI2YyZjVmOCIgc3Ryb2tlPSIjMWYzNTUwIi8+Cjx0ZXh0IHg9IjM2NSIgeT0iOTAiIGZvbnQtc2l6ZT0iMTMiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE3IHJhbmRvbWlzZWQgdHJpYWxzPC90ZXh0Pgo8dGV4dCB4PSIzNjUiIHk9IjEwNyIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MTMsODY1IHBhcnRpY2lwYW50czwvdGV4dD4KPHRleHQgeD0iMzY1IiB5PSIxMjQiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjU0NyBiYXNlbGluZSByb3dzIHBhcnNlZDwvdGV4dD4KPHRleHQgeD0iMzY1IiB5PSIxNDEiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjk2IGNvbnRpbnVvdXMgwrcgNDA5IGJpbmFyeTwvdGV4dD4KPHJlY3QgeD0iNDkwIiB5PSI0NSIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI2MiIgcng9IjQiIGZpbGw9IiNmMmY1ZjgiIHN0cm9rZT0iIzFmMzU1MCIvPgo8dGV4dCB4PSI1OTUiIHk9IjY1IiBmb250LXNpemU9IjEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5OYWl2ZSBzY3JlZW4gKDUwNSByb3dzKTwvdGV4dD4KPHRleHQgeD0iNTk1IiB5PSI4MiIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+PC90ZXh0Pgo8dGV4dCB4PSI1OTUiIHk9Ijk5IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj40MiBleGNsdWRlZDogMjAgcCBub3Q8L3RleHQ+Cjx0ZXh0IHg9IjU5NSIgeT0iMTE2IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5jb21wdXRhYmxlIMK3IDE5IGR1cGxpY2F0ZXM8L3RleHQ+Cjx0ZXh0IHg9IjU5NSIgeT0iMTMzIiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4zIG91dGNvbWUgcm93czwvdGV4dD4KPHJlY3QgeD0iNDkwIiB5PSIxNTAiIHdpZHRoPSIyMTAiIGhlaWdodD0iODIiIHJ4PSI0IiBmaWxsPSIjZjJmNWY4IiBzdHJva2U9IiMxZjM1NTAiLz4KPHRleHQgeD0iNTk1IiB5PSIxNzAiIGZvbnQtc2l6ZT0iMTMiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJlYXBwcmFpc2VkIGlucHV0czwvdGV4dD4KPHRleHQgeD0iNTk1IiB5PSIxODciIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjUwNSByb3dzIChzYW1lIHNldCk8L3RleHQ+Cjx0ZXh0IHg9IjU5NSIgeT0iMjA0IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4xNyB0cmlhbHMgY29udGludW91czwvdGV4dD4KPHRleHQgeD0iNTk1IiB5PSIyMjEiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE3IHRyaWFscyBiaW5hcnk8L3RleHQ+CjxyZWN0IHg9IjI3MCIgeT0iMjIwIiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjYyIiByeD0iNCIgZmlsbD0iI2YyZjVmOCIgc3Ryb2tlPSIjMWYzNTUwIi8+Cjx0ZXh0IHg9IjM2NSIgeT0iMjQwIiBmb250LXNpemU9IjEzIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5PcmlnaW5hbC1hcHByb3ZhbCB0cmlhbHM8L3RleHQ+Cjx0ZXh0IHg9IjM2NSIgeT0iMjU3IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yNTggdmFyaWFibGVzIMK3IDkgdHJpYWxzPC90ZXh0Pgo8dGV4dCB4PSIzNjUiIHk9IjI3NCIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+cG9vbGVkIEQgMjE2LjYsIHAgMC45NzwvdGV4dD4KPHJlY3QgeD0iMjcwIiB5PSIzMDAiIHdpZHRoPSIxOTAiIGhlaWdodD0iNjIiIHJ4PSI0IiBmaWxsPSIjZjJmNWY4IiBzdHJva2U9IiMxZjM1NTAiLz4KPHRleHQgeD0iMzY1IiB5PSIzMjAiIGZvbnQtc2l6ZT0iMTMiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN1cHBsZW1lbnQgdHJpYWxzPC90ZXh0Pgo8dGV4dCB4PSIzNjUiIHk9IjMzNyIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MjQ3IHZhcmlhYmxlcyDCtyA4IHRyaWFsczwvdGV4dD4KPHRleHQgeD0iMzY1IiB5PSIzNTQiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPnBvb2xlZCBEIDI3Ni42LCBwIDAuMDk1PC90ZXh0Pgo8cmVjdCB4PSIyNzAiIHk9IjM4MCIgd2lkdGg9IjE5MCIgaGVpZ2h0PSI2MiIgcng9IjQiIGZpbGw9IiNmMmY1ZjgiIHN0cm9rZT0iIzFmMzU1MCIvPgo8dGV4dCB4PSIzNjUiIHk9IjQwMCIgZm9udC1zaXplPSIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QWxsIHRyaWFsczwvdGV4dD4KPHRleHQgeD0iMzY1IiB5PSI0MTciIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjUwNSB2YXJpYWJsZXMgwrcgMTcgdHJpYWxzPC90ZXh0Pgo8dGV4dCB4PSIzNjUiIHk9IjQzNCIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+cG9vbGVkIEQgNDkzLjIsIHAgMC42NDwvdGV4dD4KPHJlY3QgeD0iMjAiIHk9IjIyMCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSI2MiIgcng9IjQiIGZpbGw9IiNmMmY1ZjgiIHN0cm9rZT0iIzFmMzU1MCIvPgo8dGV4dCB4PSIxMjUiIHk9IjI0MCIgZm9udC1zaXplPSIxMyIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Tm90IHNjcmVlbmFibGU8L3RleHQ+Cjx0ZXh0IHg9IjEyNSIgeT0iMjU3IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41IG9mIDE0IG9yaWdpbmFsczwvdGV4dD4KPHRleHQgeD0iMTI1IiB5PSIyNzQiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjkgb2YgMTcgcmV0cmlldmVkIHN1cHBsZW1lbnRzPC90ZXh0Pgo8bGluZSB4MT0iMjMwIiB5MT0iNzEiIHgyPSIyNzAiIHkyPSIxMDAiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KPGxpbmUgeDE9IjIzMCIgeTE9IjE2MSIgeDI9IjI3MCIgeTI9IjEzMCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhKSIvPgo8bGluZSB4MT0iNDYwIiB5MT0iMTA1IiB4Mj0iNDkwIiB5Mj0iNzYiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KPGxpbmUgeDE9IjQ2MCIgeTE9IjEzMCIgeDI9IjQ5MCIgeTI9IjE4MSIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhKSIvPgo8bGluZSB4MT0iMzY1IiB5MT0iMTY1IiB4Mj0iMzY1IiB5Mj0iMjIwIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMS40IiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CjxsaW5lIHgxPSIzNjUiIHkxPSIyODIiIHgyPSIzNjUiIHkyPSIzMDAiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjQiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KPGxpbmUgeDE9IjM2NSIgeTE9IjM2MiIgeDI9IjM2NSIgeTI9IjM4MCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuNCIgbWFya2VyLWVuZD0idXJsKCNhKSIvPgo8L3N2Zz4=" alt="Figure 1. Corpus flow" />
+<figcaption aria-hidden="true">Figure 1. Corpus flow</figcaption>
+</figure>
+<p><strong>Table 1. Original-approval trials (n = 9)</strong></p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>PMA</th>
+<th>Trial (arms)</th>
+<th>N</th>
+<th>Population</th>
+<th>k</th>
+<th>D</th>
+<th>p_D</th>
+<th>S</th>
+<th>p_S</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P100009</td>
+<td>EVEREST II (MitraClip vs surgery)</td>
+<td>279</td>
+<td>ITT</td>
+<td>16</td>
+<td>11.1</td>
+<td>0.804</td>
+<td>0.99</td>
+<td>0.160</td>
+</tr>
+<tr>
+<td>P120021</td>
+<td>RESPECT (Amplatzer PFO occluder vs medical therapy)</td>
+<td>980</td>
+<td>ITT</td>
+<td>17</td>
+<td>10.9</td>
+<td>0.864</td>
+<td>0.77</td>
+<td>0.222</td>
+</tr>
+<tr>
+<td>P130009</td>
+<td>PARTNER II Cohort B (SAPIEN XT vs SAPIEN)</td>
+<td>560</td>
+<td>ITT</td>
+<td>26</td>
+<td>18.6</td>
+<td>0.855</td>
+<td>0.12</td>
+<td>0.451</td>
+</tr>
+<tr>
+<td>P180029</td>
+<td>REPRISE III (Lotus vs CoreValve)</td>
+<td>912</td>
+<td>ITT</td>
+<td>43</td>
+<td>32.4</td>
+<td>0.882</td>
+<td>0.16</td>
+<td>0.437</td>
+</tr>
+<tr>
+<td>P190023</td>
+<td>PORTICO RCT (Portico vs CAV)</td>
+<td>750</td>
+<td>ITT</td>
+<td>44</td>
+<td>36.8</td>
+<td>0.769</td>
+<td>0.83</td>
+<td>0.203</td>
+</tr>
+<tr>
+<td>P220003</td>
+<td>CLASP IID (PASCAL vs MitraClip)</td>
+<td>180</td>
+<td>mITT</td>
+<td>39</td>
+<td>27.0</td>
+<td>0.926</td>
+<td>1.28</td>
+<td>0.100</td>
+</tr>
+<tr>
+<td>P230007</td>
+<td>TRILUMINATE (TriClip vs OMT)</td>
+<td>350</td>
+<td>ITT</td>
+<td>30</td>
+<td>27.9</td>
+<td>0.578</td>
+<td>−0.63</td>
+<td>0.737</td>
+</tr>
+<tr>
+<td>P110021</td>
+<td>PARTNER I Cohort A (SAPIEN vs surgical AVR)</td>
+<td>699</td>
+<td>ITT</td>
+<td>23</td>
+<td>17.8</td>
+<td>0.767</td>
+<td>0.44</td>
+<td>0.329</td>
+</tr>
+<tr>
+<td>P100041</td>
+<td>PARTNER I Cohort B (SAPIEN vs standard therapy)</td>
+<td>358</td>
+<td>ITT</td>
+<td>20</td>
+<td>34.2</td>
+<td><strong>0.025</strong></td>
+<td>−2.05</td>
+<td>0.980</td>
+</tr>
+</tbody>
+</table>
+<p>N = analysis population as printed in the SSED baseline table (arms
+summed); Population = the label the SSED puts on that table (ITT =
+intention-to-treat, the all-randomised set; AT = as treated; mITT =
+modified ITT); k = number of analysable baseline variables; D and S as
+defined in the Methods. p_D is the upper tail of χ²(k); p_S the upper
+tail of N(0,1). In the five AT/mITT trials the randomised total is
+larger than N: PARTNER 3 1,000, SURTAVI 1,746, Evolut Low Risk 1,468,
+CLASP IID 300 (interim analysis of 180), CLASP II TR 450
+(evidence/population_labels.tsv).</p>
+<p><strong>Table 2. Supplement (indication-change) trials (n =
+8)</strong></p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr>
+<th>PMA supplement</th>
+<th>Trial (arms)</th>
+<th>N</th>
+<th>Population</th>
+<th>k</th>
+<th>D</th>
+<th>p_D</th>
+<th>S</th>
+<th>p_S</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P140031 S182</td>
+<td>EARLY TAVR (TAVR vs clinical surveillance)</td>
+<td>901</td>
+<td>ITT</td>
+<td>23</td>
+<td>61.3</td>
+<td><strong>2.5 × 10⁻⁵</strong></td>
+<td>−1.88</td>
+<td>0.970</td>
+</tr>
+<tr>
+<td>P140031 S085</td>
+<td>PARTNER 3 (TAVR vs SAVR, low risk)</td>
+<td>950</td>
+<td>AT</td>
+<td>17</td>
+<td>23.3</td>
+<td>0.141</td>
+<td>−1.75</td>
+<td>0.960</td>
+</tr>
+<tr>
+<td>P130021 S033</td>
+<td>SURTAVI (TAVR vs SAVR, intermediate risk)</td>
+<td>1,660</td>
+<td>mITT</td>
+<td>15</td>
+<td>11.4</td>
+<td>0.725</td>
+<td>−0.61</td>
+<td>0.729</td>
+</tr>
+<tr>
+<td>P130021 S058</td>
+<td>Evolut Low Risk (TAVR vs SAVR)</td>
+<td>1,403</td>
+<td>AT</td>
+<td>19</td>
+<td>20.2</td>
+<td>0.385</td>
+<td>−1.85</td>
+<td>0.968</td>
+</tr>
+<tr>
+<td>P130021 S002</td>
+<td>CoreValve High Risk (TAVR vs SAVR)</td>
+<td>795</td>
+<td>ITT</td>
+<td>25</td>
+<td>28.7</td>
+<td>0.278</td>
+<td>0.12</td>
+<td>0.450</td>
+</tr>
+<tr>
+<td>P130009 S057</td>
+<td>PARTNER II Cohort A (SAPIEN XT vs SAVR)</td>
+<td>2,032</td>
+<td>ITT</td>
+<td>18</td>
+<td>21.7</td>
+<td>0.247</td>
+<td>0.02</td>
+<td>0.491</td>
+</tr>
+<tr>
+<td>P100009 S028</td>
+<td>COAPT (MitraClip + GDMT vs GDMT)</td>
+<td>614</td>
+<td>ITT</td>
+<td>80</td>
+<td>66.6</td>
+<td>0.857</td>
+<td>0.60</td>
+<td>0.276</td>
+</tr>
+<tr>
+<td>P220003 S029</td>
+<td>CLASP II TR (PASCAL + OMT vs OMT)</td>
+<td>442</td>
+<td>mITT</td>
+<td>50</td>
+<td>43.5</td>
+<td>0.729</td>
+<td>0.41</td>
+<td>0.343</td>
+</tr>
+</tbody>
+</table>
+<h3 id="naive-screen">3.2 Naive screen</h3>
+<p>Original approvals (258 variables): 8 had p &lt; 0.05 against 12.9
+expected, one had p &lt; 0.01, the smallest was 0.0064. Pooled over the
+9 trials, D = 216.6 on 258 df (p ≈ 0.97). One trial, PARTNER I Cohort B,
+sat at the flag boundary (p_D = 0.0248 against a threshold of 0.025);
+across 9 trials that is what chance produces (expected 0.45 at p &lt;
+0.05; Bonferroni-adjusted p = 0.22 across the 9 original approvals for D
+alone and 0.42 across all 17 trials for D alone; across the 34
+trial-statistics that form the min(p_D, p_S) family the adjustment is
+0.84) and the rounding-aware re-analysis gave it a study-wise p of
+0.555. Under the stated rule (min(p_D, p_S) &lt; 0.025) it meets the
+flag, as does EARLY TAVR; about 0.85 flags would be expected by chance
+across 17 trials.</p>
+<p>Where the SSED printed its own baseline p-value (8 trials, 206
+variables), the recomputation agreed in 206 of 206.</p>
+<p>Supplements (247 variables): one trial met the flag, EARLY TAVR, D =
+61.3 on 23 df, p = 2.5 × 10⁻⁵. Pooled over the 8 supplement trials, D =
+276.6 on 247 df (p = 0.095); after removing EARLY TAVR, D = 215.3 on 224
+df (p = 0.65). Combined across all 17 trials, D = 493.2 on 505 df (p ≈
+0.64). Pooled S was 0.75 for the original approvals, −1.10 for the
+supplements and −0.23 combined (nothing in the similarity arm).</p>
+<h3 id="the-two-boundary-signals">3.3 The two boundary signals</h3>
+<p>The EARLY TAVR flag was driven by a single variable: aortic valve
+area 0.9 ± 0.23 vs 0.8 ± 0.23 (n = 436 and 425), both means printed to
+one decimal (p = 2.9 × 10⁻¹⁰; contribution to D, z² = 39.7 of 61.3). At
+one decimal the difference is bounded by the rounding interval
+(0.85–0.95 vs 0.75–0.85), so the p-value ranges from near 0 to 1
+depending on the unrounded values. Removing that row leaves a
+descriptive leave-one-out D of 21.6 on 22 df; the nominal tail of that
+value (0.49) has no testing meaning, since the row was chosen after
+seeing it.</p>
+<p>The PARTNER I Cohort B signal (p_D = 0.0248) was not one row: three
+binary variables each sat at p ≈ 0.034–0.039 — any comorbidity 74/179 vs
+94/179 (p = 0.034), extensively calcified aorta 34/179 vs 20/179 (p =
+0.039), atrial fibrillation 28/85 vs 39/80 (p = 0.039), contributing z²
+= 4.5, 4.3 and 4.3 of 34.2. No single row is extreme, and the trial’s
+continuous-variable study-wise probability is 0.555.</p>
+<h3 id="rounding-aware-re-analysis">3.4 Rounding-aware re-analysis</h3>
+<p>Continuous variables (96 variables in 17 trials): - the ECDF of the
+96 calculated p-values had AUC 0.459 (bootstrap 95% CI 0.400 to 0.525;
+mean p 0.548; the AUC is about one minus the mean p, so this is a modest
+lean towards similarity), and the ECDF of the 47 variables with a
+printed p-value gave AUC 0.462 (0.5 expected under the null); - none of
+the 47 printed p-values lay outside the range possible after rounding (0
+of 47).</p>
+<p>Figure 2 plots the ECDF of the 96 calculated p-values against the
+uniform line.</p>
+<figure>
+<img role="img" aria-label="Figure 2. ECDF of calculated baseline p-values" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NjAiIGhlaWdodD0iNDQwIiB2aWV3Qm94PSIwIDAgNjYwIDQ0MCIgZm9udC1mYW1pbHk9IkhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWYiPgo8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ3aGl0ZSIvPgo8bGluZSB4MT0iNzAuMCIgeTE9IjM4MC4wIiB4Mj0iNjM1LjAiIHkyPSIzODAuMCIgc3Ryb2tlPSIjMzMzIiBzdHJva2Utd2lkdGg9IjEuMiIvPgo8bGluZSB4MT0iNzAuMCIgeTE9IjM4MC4wIiB4Mj0iNzAuMCIgeTI9IjMwLjAiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIxLjIiLz4KPGxpbmUgeDE9IjcwLjAiIHkxPSIzODAuMCIgeDI9IjcwLjAiIHkyPSIzODUuMCIgc3Ryb2tlPSIjMzMzIi8+Cjx0ZXh0IHg9IjcwLjAiIHk9IjQwMC4wIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wPC90ZXh0Pgo8bGluZSB4MT0iNzAuMCIgeTE9IjM4MC4wIiB4Mj0iNjUuMCIgeTI9IjM4MC4wIiBzdHJva2U9IiMzMzMiLz4KPHRleHQgeD0iNjIuMCIgeT0iMzg0LjAiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJlbmQiPjA8L3RleHQ+CjxsaW5lIHgxPSIyMTEuMiIgeTE9IjM4MC4wIiB4Mj0iMjExLjIiIHkyPSIzODUuMCIgc3Ryb2tlPSIjMzMzIi8+Cjx0ZXh0IHg9IjIxMS4yIiB5PSI0MDAuMCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC4yNTwvdGV4dD4KPGxpbmUgeDE9IjcwLjAiIHkxPSIyOTIuNSIgeDI9IjY1LjAiIHkyPSIyOTIuNSIgc3Ryb2tlPSIjMzMzIi8+Cjx0ZXh0IHg9IjYyLjAiIHk9IjI5Ni41IiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0iZW5kIj4wLjI1PC90ZXh0Pgo8bGluZSB4MT0iMzUyLjUiIHkxPSIzODAuMCIgeDI9IjM1Mi41IiB5Mj0iMzg1LjAiIHN0cm9rZT0iIzMzMyIvPgo8dGV4dCB4PSIzNTIuNSIgeT0iNDAwLjAiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjAuNTwvdGV4dD4KPGxpbmUgeDE9IjcwLjAiIHkxPSIyMDUuMCIgeDI9IjY1LjAiIHkyPSIyMDUuMCIgc3Ryb2tlPSIjMzMzIi8+Cjx0ZXh0IHg9IjYyLjAiIHk9IjIwOS4wIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0iZW5kIj4wLjU8L3RleHQ+CjxsaW5lIHgxPSI0OTMuOCIgeTE9IjM4MC4wIiB4Mj0iNDkzLjgiIHkyPSIzODUuMCIgc3Ryb2tlPSIjMzMzIi8+Cjx0ZXh0IHg9IjQ5My44IiB5PSI0MDAuMCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MC43NTwvdGV4dD4KPGxpbmUgeDE9IjcwLjAiIHkxPSIxMTcuNSIgeDI9IjY1LjAiIHkyPSIxMTcuNSIgc3Ryb2tlPSIjMzMzIi8+Cjx0ZXh0IHg9IjYyLjAiIHk9IjEyMS41IiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0iZW5kIj4wLjc1PC90ZXh0Pgo8bGluZSB4MT0iNjM1LjAiIHkxPSIzODAuMCIgeDI9IjYzNS4wIiB5Mj0iMzg1LjAiIHN0cm9rZT0iIzMzMyIvPgo8dGV4dCB4PSI2MzUuMCIgeT0iNDAwLjAiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE8L3RleHQ+CjxsaW5lIHgxPSI3MC4wIiB5MT0iMzAuMCIgeDI9IjY1LjAiIHkyPSIzMC4wIiBzdHJva2U9IiMzMzMiLz4KPHRleHQgeD0iNjIuMCIgeT0iMzQuMCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9ImVuZCI+MTwvdGV4dD4KPGxpbmUgeDE9IjcwLjAiIHkxPSIzODAuMCIgeDI9IjYzNS4wIiB5Mj0iMzAuMCIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+CjxwYXRoIGQ9Ik03MC4wLDM4MC4wIEw3MC4wLDM3Ni40IEwxMDkuNiwzNzIuNyBMMTEwLjEsMzY5LjEgTDEyNi40LDM2NS40IEwxMzIuMiwzNTguMSBMMTMyLjIsMzU4LjEgTDE0My40LDM1MC44IEwxNDMuNCwzNTAuOCBMMTQ2LjMsMzQ3LjIgTDE0Ni44LDM0My41IEwxNDkuMCwzMzkuOSBMMTU0LjgsMzM2LjIgTDE1OC41LDMzMi42IEwxNzEuNywzMjkuMCBMMTcxLjgsMzI1LjMgTDE3Ny4zLDMyMS43IEwxODguMSwzMTguMCBMMTg4LjYsMzE0LjQgTDE5NS40LDMxMC43IEwxOTUuNywzMDcuMSBMMjExLjIsMzAzLjQgTDIyMi42LDI5OS44IEwyMjguMiwyOTYuMSBMMjM5LjUsMjg4LjkgTDIzOS41LDI4OC45IEwyNDUuMiwyODUuMiBMMjUwLjgsMjc0LjMgTDI1MC44LDI3NC4zIEwyNTAuOCwyNzQuMyBMMjUzLjYsMjcwLjYgTDI2NS41LDI2Ny4wIEwyNzUuNywyNjMuMyBMMjc3LjksMjU5LjcgTDI5MC40LDI1Mi40IEwyOTAuNCwyNTIuNCBMMjkxLjEsMjQ4LjggTDMwMS42LDI0MS41IEwzMDEuNiwyNDEuNSBMMzAyLjMsMjM3LjggTDMwNi4zLDIzNC4yIEwzMDcuMywyMzAuNSBMMzEyLjksMjIzLjIgTDMxMi45LDIyMy4yIEwzMTguNiwyMTkuNiBMMzI5LjksMjE1LjkgTDM0MS4yLDIwOC42IEwzNDEuMiwyMDguNiBMMzUyLjUsMjA1LjAgTDM1OC4xLDIwMS40IEwzNjcuNSwxOTcuNyBMMzY4LjcsMTk0LjEgTDM2OS40LDE5MC40IEwzNzUuMSwxODYuOCBMMzg0LjEsMTgzLjEgTDM5MC4yLDE3OS41IEw0MTIuOCwxNzUuOCBMNDE0LjYsMTcyLjIgTDQxOC4wLDE2OC41IEw0MzYuNywxNjQuOSBMNDQ1LjYsMTYxLjIgTDQ0OC4wLDE1Ny42IEw0NTkuOCwxNTQuMCBMNDY1LjUsMTUwLjMgTDQ3Mi44LDE0Ni43IEw0NzYuOCwxNDMuMCBMNDg0LjcsMTM5LjQgTDUxNy42LDEzNS43IEw1MjIuMCwxMzIuMSBMNTI0LjksMTI4LjQgTDUyNy43LDEyNC44IEw1NDEuMiwxMjEuMSBMNTQ0LjYsMTE3LjUgTDU1MC4yLDExMy45IEw1NjEuNSwxMTAuMiBMNTY3LjIsMTA2LjYgTDU3OC41LDEwMi45IEw1ODQuMSw5OS4zIEw1OTIuMSw5NS42IEw1OTYuOSw5Mi4wIEw2MjUuOCw4OC4zIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIEw2MzUuMCwzMC4wIiBmaWxsPSJub25lIiBzdHJva2U9IiMxZjM1NTAiIHN0cm9rZS13aWR0aD0iMS44Ii8+Cjx0ZXh0IHg9IjM1Mi41IiB5PSI0MjguMCIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q2FsY3VsYXRlZCBiYXNlbGluZSBwLXZhbHVlIChjb250aW51b3VzIHZhcmlhYmxlcyk8L3RleHQ+Cjx0ZXh0IHg9IjE4IiB5PSIyMDUuMCIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgdHJhbnNmb3JtPSJyb3RhdGUoLTkwIDE4IDIwNS4wKSI+Q3VtdWxhdGl2ZSBwcm9wb3J0aW9uPC90ZXh0Pgo8dGV4dCB4PSI5OC4yIiB5PSI1NC41IiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJzdGFydCI+biA9IDk2IHZhcmlhYmxlcywgMTcgdHJpYWxzPC90ZXh0Pgo8dGV4dCB4PSI5OC4yIiB5PSI3MS41IiBmb250LXNpemU9IjEyLjUiIHRleHQtYW5jaG9yPSJzdGFydCI+RUNERiBBVUMgPSAwLjQ1OSAoMC41IGV4cGVjdGVkKTwvdGV4dD4KPHRleHQgeD0iOTguMiIgeT0iODguNSIgZm9udC1zaXplPSIxMi41IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiM3NzciPmRhc2hlZDogVW5pZm9ybSgwLDEpPC90ZXh0Pgo8L3N2Zz4=" alt="Figure 2. ECDF of calculated baseline p-values" />
+<figcaption aria-hidden="true">Figure 2. ECDF of calculated baseline
+p-values</figcaption>
+</figure>
+<p><strong>Table 3. Study-wise probabilities from Carlisle’s Monte-Carlo
+ANOVA (reappraised <code>anova_fn</code>; the 17 trials with at least
+one continuous baseline variable)</strong></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>Trial</th>
+<th>study-wise p</th>
+<th>Trial</th>
+<th>study-wise p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EARLY TAVR (P140031 S182)</td>
+<td>0.167</td>
+<td>CoreValve High Risk (P130021 S002)</td>
+<td>0.541</td>
+</tr>
+<tr>
+<td>EVEREST II (P100009)</td>
+<td>0.171</td>
+<td>TRILUMINATE (P230007)</td>
+<td>0.541</td>
+</tr>
+<tr>
+<td>PARTNER I Cohort A (P110021)</td>
+<td>0.179</td>
+<td>PARTNER I Cohort B (P100041)</td>
+<td>0.555</td>
+</tr>
+<tr>
+<td>PARTNER 3 (P140031 S085)</td>
+<td>0.334</td>
+<td>CLASP IID (P220003)</td>
+<td>0.654</td>
+</tr>
+<tr>
+<td>Evolut Low Risk (P130021 S058)</td>
+<td>0.374</td>
+<td>PORTICO RCT (P190023)</td>
+<td>0.770</td>
+</tr>
+<tr>
+<td>PARTNER II Cohort B (P130009)</td>
+<td>0.375</td>
+<td>CLASP II TR (P220003 S029)</td>
+<td>0.780</td>
+</tr>
+<tr>
+<td>SURTAVI (P130021 S033)</td>
+<td>0.405</td>
+<td>COAPT (P100009 S028)</td>
+<td>0.830</td>
+</tr>
+<tr>
+<td>PARTNER II Cohort A (P130009 S057)</td>
+<td>0.433</td>
+<td>REPRISE III (P180029)</td>
+<td>0.864</td>
+</tr>
+<tr>
+<td>RESPECT (P120021)</td>
+<td>0.929</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The smallest study-wise probability was 0.167; neither naive flag
+stayed extreme (EARLY TAVR 0.167; PARTNER I Cohort B 0.555).</p>
+<h3 id="categorical-variables">3.5 Categorical variables</h3>
+<p>409 binary baseline variables across 17 trials (818 level rows)
+entered <code>cat_all_fn</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>χ² p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Number with characteristic per group, 5-bin</td>
+<td>0.102</td>
+</tr>
+<tr>
+<td>Number with characteristic per group, 40-bin</td>
+<td>0.9998</td>
+</tr>
+<tr>
+<td>Difference between trial groups, 5-bin</td>
+<td>0.943</td>
+</tr>
+<tr>
+<td>Difference between trial groups, 10-bin</td>
+<td>0.9997</td>
+</tr>
+</tbody>
+</table>
+<p>p_XS compares the observed distribution of counts per group, and of
+the difference between groups, with a model-based expected distribution
+pooled across variables: a goodness-of-fit test of the pooled
+distribution, not a per-trial test. Values near 1 indicate that the χ²
+reference is miscalibrated for these dependent, sparse data rather than
+reassurance; no evidential weight is drawn from them.</p>
+<p><strong>Table 4. Summary of all screens</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Screen</th>
+<th>n</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Naive D (original approvals)</td>
+<td>258 variables, 9 trials</td>
+<td>D = 216.6 on 258 df, p ≈ 0.97</td>
+</tr>
+<tr>
+<td>Naive D (supplements)</td>
+<td>247 variables, 8 trials</td>
+<td>D = 276.6 on 247 df, p = 0.095 (0.65 without EARLY TAVR)</td>
+</tr>
+<tr>
+<td>Naive D (all)</td>
+<td>505 variables, 17 trials</td>
+<td>D = 493.2 on 505 df, p ≈ 0.64</td>
+</tr>
+<tr>
+<td>Reappraised continuous ECDF</td>
+<td>96 variables, 17 trials</td>
+<td>AUC 0.459 (reported 0.462); 0 rounding-flagged p</td>
+</tr>
+<tr>
+<td>Reappraised study-wise p</td>
+<td>17 trials</td>
+<td>min 0.167</td>
+</tr>
+<tr>
+<td>Reappraised categorical</td>
+<td>409 variables, 17 trials</td>
+<td>p 0.102–0.9998</td>
+</tr>
+</tbody>
+</table>
+<h2 id="discussion">4. Discussion</h2>
+<p>In 17 pivotal structural-heart device trials, covering 13,865
+participants, we found no evidence of non-random sampling in the
+baseline data. The naive screen produced two boundary signals. For EARLY
+TAVR the driver was one continuous variable printed to one decimal
+(aortic valve area), and the rounding-aware continuous analysis did not
+retain it (study-wise p = 0.167). For PARTNER I Cohort B the signal came
+from three binary variables at p ≈ 0.034–0.039, and the
+continuous-variable study-wise probability (0.555) does not retest those
+rows; the only categorical evidence is the corpus-level test (p ≥ 0.10),
+which is not trial-specific. No trial is cleared by this screen; the
+inference it supports is hypothesis-generating. The distribution of
+continuous baseline p-values showed no departure by the ECDF AUC (0.459
+against 0.5 expected), the categorical frequency distributions were
+consistent with expectation, and the smallest study-wise probability
+across the 17 trials with continuous data was 0.167.</p>
+<p>To our knowledge no prior study has applied the baseline-distribution
+screen to device trials; a limited PubMed search found none. The result
+on the other hand does not show the trials are clean; the screen cannot
+say that (a fabricated table can be internally consistent), the corpus
+is small (17 trials, 505 variables), and the corpus is only the part the
+FDA chose to publish.</p>
+<p>Several features of the corpus are worth noting for anyone repeating
+it. SSEDs are a free source of the baseline table but often lack a
+usable randomised one: 14 of 14 original approvals and 17 of 52
+indication-change supplements were retrievable. But only 9 of 14
+originals and 8 of 17 supplements carried a two-arm randomised baseline
+table; the rest compare access routes, roll-in cohorts or observational
+arms. The share of the evidence base that can be screened this way is
+therefore a fraction of the approvals, and should be reported as such.
+The evaluable subset may differ systematically from the approvals it
+came from — missing-at-random is untested, and the missing documents
+could be larger, older or less completely reported trials.</p>
+<p>A second limit of the re-analysis: the ECDF AUC is a summary of the
+mean calculated p-value and could conceal departures at both tails; the
+study-wise probabilities come from 200 Monte-Carlo simulations; and the
+exclusion rules depend on the observed p-value, so a data-dependent rule
+can by itself manufacture a null. An earlier recommendation — that the
+first question for a device field is what fraction of pivotal trials
+report assessable baseline data — applies here too: in implant dentistry
+26.6% of trials reported no usable baseline data [25].</p>
+<p>The method’s limits apply unchanged. Carlisle’s method assumes
+independent variables, which a baseline table violates; the study-wise
+probabilities are Monte-Carlo approximations; a negative screen can only
+exclude gross fabrication. And the corpus was not screened for
+duplication, text anomalies, or image reuse — the checks that catch the
+paper-mill class of fraud [9,10] and the author-group duplication that
+shows in pairwise table comparison [26]. This study is the
+distributional part of a full screen, on a document set that has not
+been examined before.</p>
+<p>What would strengthen the result: the supplement types that publish
+no SSED (35 of 52) cannot be screened from the FDA document set at all
+without the sponsor’s own report; the withdrawals and recalls since each
+approval; the ClinicalTrials.gov records’ outcome concordance, which the
+literature shows is where device trials do fail [19,20]; and a
+field-wide corpus of the 165 pivotal cardiovascular device trials
+enumerated elsewhere [20].</p>
+<h2 id="limitations">5. Limitations</h2>
+<ul>
+<li>17 trials only; the group tests have modest power and a null result
+excludes gross fabrication, not subtler anomalies.</li>
+<li>Corpus restricted to structural heart; generalisability to other
+device fields is untested.</li>
+<li>5 of 14 original approvals and 9 of 17 retrieved supplements could
+not be screened because SSED baseline tables were not two randomised
+arms; the 35 other indication-change supplements have no SSED published
+(the FDA page carries no SSED link; all 17 published ones are Panel
+Track).</li>
+<li>5 of the 17 baseline tables are as-treated or mITT populations
+(randomised totals larger than N), so the uniformity assumption is exact
+only for the 12 as-randomised tables; stratified, both strata are null
+(p = 0.45 and 0.81).</li>
+<li>Extraction was automated with manual checks; some rows (label text,
+continuous vs binary handling) depend on parsing and were dropped when
+ambiguous.</li>
+<li>Naive per-variable p uses asymptotic χ² on sparse counts. The
+rounding-aware analysis was run post hoc, after the naive screen
+produced two boundary signals; it is a sensitivity analysis, not a
+pre-specified primary analysis.</li>
+<li><code>reappraised</code>’s continuous functions assume independence
+and, with 96 variables in 17 trials, the AUC has a wide interval.</li>
+<li>No post-baseline outcome checks, no image or text checks in this
+study.</li>
+<li>Power (simulation, 2,000 replicates per cell, p-values independent):
+the per-trial false-flag rate under the null is 0.05 (0.0515 at k = 22),
+and 0.55 of simulated 17-trial corpora flag at least one trial by
+chance. For a tampered baseline table whose p-values follow Beta(a,1)
+with mean p = 0.40 the flag rule detects 39% of trials at k = 15, 51% at
+k = 22, 75% at k = 40 and 95% at k = 76; at mean p = 0.35 the rates are
+70%, 84%, 97% and 100%, and at 0.45 they are 14% to 43%. So the screen
+detects gross distortion (mean p around 0.35 or lower in a
+moderate-sized table) and is underpowered for smaller shifts; in the
+simulation a pooled D over the 96 simulated continuous p-values, and the
+any-trial-flagged test over 17 trials, both reach power 1.0 at mean p =
+0.35 (the paper’s own pooled test uses 505 variables and was not
+simulated). The simulation assumes independent p-values, so the
+trial-level figures are optimistic.</li>
+<li>The exclusion of rows (42 of 547) depended on their observed
+p-values.</li>
+</ul>
+<h2 id="conclusion">6. Conclusion</h2>
+<p>In 17 pivotal structural-heart device trials, a post hoc
+rounding-aware sensitivity analysis found no departure in the continuous
+baseline p-values and the corpus-level categorical tests were consistent
+with expectation; no trial is cleared by that screen. The approach runs
+on the FDA’s public summaries and could be extended to the whole device
+field; both document access and statistical sensitivity limit that
+extension.</p>
+<h2 id="ai-use-and-review-process">7. AI use and review process</h2>
+<p>The study was carried out in an AI agent harness (Hermes Agent,
+macOS): a language model (DeepSeek deepseek-flash) with web access, code
+execution and a file tree retrieved the FDA documents, extracted the
+baseline tables, wrote and ran the Python screens, the R
+(<code>reappraised</code>) analyses, the power simulation and the Lean 4
+specification, and drafted this report.</p>
+<p>The draft was then reviewed by three further models under a scripted
+adversarial brief — muse-ember-1.1 (rounds 1–2), Claude Opus 5.6 (round
+4) and Gemini 4 Argon (round 5). The briefs, replies and the
+point-by-point adjudication (rounds 1–9) are in <code>review/</code>. A
+finding was accepted only after it was re-derived from the deposited
+files; the record includes findings rejected after re-checking, and a
+correction to one reviewer’s own arithmetic. No model is an author. The
+author set the question and scope, ruled on each review finding,
+approved the corpus and analyses, and is solely responsible for the
+content.</p>
+<hr />
+<h2 id="declarations">Declarations</h2>
+<p><strong>Competing interests:</strong> The author declares no
+competing interests. <strong>Funding:</strong> This research received no
+specific grant from any funding agency; no funder had a role in the
+design, analysis or writing. <strong>Ethics:</strong> study of public
+regulatory documents; no human participants; no ethics approval
+required. <strong>Author contributions (CRediT):</strong> Travis
+Driessen — Conceptualization; Data curation; Formal analysis;
+Investigation; Methodology; Project administration; Software;
+Validation; Visualization; Writing – original draft; Writing – review
+&amp; editing. <strong>Use of AI:</strong> AI-assisted throughout; the
+harness, the models and the review process are described in §7.
+<strong>Reporting guideline:</strong> the report follows the STROBE
+checklist for cross-sectional studies (<code>STROBE_checklist.md</code>;
+supplementary item 13).</p>
+<h2 id="data-and-code-availability">Data and code availability</h2>
+<p>FDA SSEDs are public: <code>sseds/</code> (14) and
+<code>sseds_supp/</code> (17). Derived data, the extraction and analysis
+scripts, the exclusion log and the figure files are in the repository
+https://github.com/Travizm/structural-heart-device-integrity-screen
+(<code>evidence/</code>, <code>figures/</code>, scripts in §2.4); a
+versioned archive with a DOI will be deposited at Zenodo. No proprietary
+data.</p>
+<h2 id="figure-legends">Figure legends</h2>
+<p><strong>Figure 1.</strong> Flow of documents and baseline rows, from
+FDA SSEDs to the screened variable sets. Original PMA SSEDs: 14
+retrieved, 9 with two randomised arms. Indication-change supplements: 52
+enumerated, 17 retrieved, 8 with two randomised arms. 17 randomised
+trials, 13,865 participants, 547 baseline rows parsed (96 continuous,
+451 binary): 505 rows form the canonical set used by every analysis (42
+excluded: 20 p not computable, 19 complementary duplicates, 3 outcome
+rows); the same 505 rows are used in the <code>reappraised</code>
+inputs.</p>
+<p><strong>Figure 2.</strong> Empirical distribution function of the 96
+calculated continuous baseline p-values (17 trials) against the uniform
+line (dashed). ECDF AUC 0.459 against 0.5 expected; the AUC is computed
+as <code>reappraised::auc_calc</code> does (ranks, ties = max).</p>
+<h2 id="references">References</h2>
+<ol type="1">
+<li>Carlisle JB. Data fabrication and other reasons for non-random
+sampling in 5087 randomised, controlled trials in anaesthetic and
+general medical journals. Anaesthesia 2017;72:944–52.
+doi:10.1111/anae.13938</li>
+<li>Carlisle JB. False individual patient data and zombie randomised
+controlled trials submitted to Anaesthesia. Anaesthesia 2021;76:472–9.
+doi:10.1111/anae.15263</li>
+<li>Bolland MJ, Avenell A, Grey A. Statistical techniques to assess
+publication integrity in groups of randomized trials: a narrative
+review. J Clin Epidemiol 2024;170:111365.
+doi:10.1016/j.jclinepi.2024.111365</li>
+<li>Distribution of combined p-values for baseline variables in a
+consecutive sample of randomized controlled trials. BMC Med Res Methodol
+2026. doi:10.1186/s12874-026-03082-x</li>
+<li>Bolland MJ, Avenell A, Grey A. Accuracy and distribution of baseline
+categorical variables and p-values in spine randomized controlled
+trials. R Soc Open Sci 2025;12:240170. doi:10.1098/rsos.240170</li>
+<li>Barnett A. Automated detection of over- and under-dispersion in
+baseline tables in randomised controlled trials. F1000Research
+2023;11:783. doi:10.12688/f1000research.123002.2</li>
+<li>Brown NJL, Heathers JAJ. The GRIM test: a simple technique detects
+numerous anomalies in the reporting of results in psychology. PeerJ
+Preprints 2016;4:e2064v1. https://peerj.com/preprints/2064</li>
+<li>Nuijten MB, Hartgerink CHJ, van Assen MALM, Epskamp S, Wicherts JM.
+The prevalence of statistical reporting errors in psychology
+(1985–2013). Behav Res Methods 2016;48:1205–26.
+doi:10.3758/s13428-015-0664-2</li>
+<li>Bik EM, Casadevall A, Fang FC. The prevalence of inappropriate image
+duplication in biomedical research publications. mBio 2016;7:e00809-16.
+doi:10.1128/mBio.00809-16</li>
+<li>Cabanac G, Labbé C, Magazinov A. Tortured phrases: a dubious writing
+style emerging in science. arXiv:2107.06751, 2021</li>
+<li>COPE &amp; STM. Paper mills: research report from COPE &amp; STM.
+Version 1, June 2022.
+https://members.publicationethics.org/files/paper-mills-cope-stm-research-report.pdf</li>
+<li>Van Noorden R. More than 10,000 research papers were retracted in
+2023 — a new record. Nature 2023;624:479–81.
+doi:10.1038/d41586-023-03974-8</li>
+<li>Sebo P, Sebo M. Geographical disparities in research misconduct:
+retraction patterns by country. J Med Internet Res 2025;27:e65775.
+doi:10.2196/65775</li>
+<li>Mascha EJ, Vetter TR, Pittet JF. An appraisal of the
+Carlisle–Stouffer–Fisher method for assessing study data integrity and
+fraud. Anesth Analg 2017;125:1381–5. PMID 28786843</li>
+<li>Wilkinson J, et al. INSPECT-SR tool for assessing trustworthiness of
+randomised controlled trials. BMJ 2026;394:e100611.
+doi:10.1136/bmj-2026-100611</li>
+<li>Mol BW, et al. Checklist to assess Trustworthiness in RAndomised
+Controlled Trials (TRACT checklist). Res Integr Peer Rev 2023;8:6.
+doi:10.1186/s41073-023-00130-8</li>
+<li>Weibel S, et al. Identifying and managing problematic trials: a
+research integrity assessment tool for RCTs in evidence synthesis. Res
+Synth Methods 2023;14:357–69. doi:10.1002/jrsm.1599</li>
+<li>Nielsen J, et al. Assessing the scientific integrity of the
+collected work of one author or author group. J Clin Epidemiol
+2025;180:111603. doi:10.1016/j.jclinepi.2024.111603</li>
+<li>Chang L, et al. Selective reporting in trials of high risk
+cardiovascular devices. BMJ 2015;350:h2613. doi:10.1136/bmj.h2613</li>
+<li>Swanson MJ, Johnston JL, Ross JS. Registration, publication, and
+outcome reporting among pivotal clinical trials that supported FDA
+approval of high-risk cardiovascular devices. Trials 2021;22:817.
+doi:10.1186/s13063-021-05790-9</li>
+<li>Lockbox for registered trials of unapproved devices. N Engl J Med
+2018. doi:10.1056/NEJMc1800780</li>
+<li>Garmendia CA, Bhansali N, Madhivanan P. Research misconduct in
+FDA-regulated clinical trials: warning letters and disqualification
+proceedings. Ther Innov Regul Sci 2018. PMID 29714564</li>
+<li>Steffen JE, et al. Grave fraudulence in medical device research: the
+PIN seeding study for the Pinnacle hip system. Account Res
+2018;25:37–66. doi:10.1080/08989621.2017.1405259</li>
+<li>Bolland M. reappraised: statistical tools for assessing publication
+integrity of groups of trials. R package v0.2.
+https://cran.r-project.org/web/packages/reappraised/index.html</li>
+<li>Shi J-Y, et al. Evidence and risk indicators of non-random sampling
+in clinical trials in implant dentistry. J Clin Periodontol
+2022;49:144–52. doi:10.1111/jcpe.13571</li>
+<li>Mol BW, et al. Data integrity of 14 randomised controlled trials.
+Eur J Obstet Gynecol Reprod Biol 2024;298:98–103.
+doi:10.1016/j.ejogrb.2024.05.007</li>
+</ol>
+<hr />
+<h2 id="supplementary-material-available-in-the-project-directory">Supplementary
+material (available in the project directory)</h2>
+<ol type="1">
+<li><code>evidence/baseline_data.json</code> — 9 original trials,
+per-variable summary statistics.</li>
+<li><code>evidence/supp_baseline_data.json</code> — 8 supplement
+trials.</li>
+<li><code>evidence/ssed_screen_results.json</code>,
+<code>supp_screen_results.json</code> — per-trial statistics.</li>
+<li><code>evidence/reappraised_cont.csv</code>,
+<code>reappraised_cat_all.csv</code> — the data frames fed to
+<code>reappraised</code>.</li>
+<li><code>evidence/reappraised_pval_cont_result.rds</code>,
+<code>reappraised_anova_result.rds</code>,
+<code>reappraised_cat_all_result.rds</code> — rounding-aware
+outputs.</li>
+<li><code>evidence/pubmed_probe.json</code> — the evidence-gap probe
+queries and counts.</li>
+<li><code>evidence/exclusion_log.csv</code> — 547 rows, 42 excluded with
+the reason for each.</li>
+<li><code>evidence/power_simulation.json</code>,
+<code>power_simulation.py</code> — the null calibration and power
+simulation.</li>
+<li><code>figures/fig1_flow.svg</code>,
+<code>figures/fig2_ecdf.svg</code> — Figures 1 and 2.</li>
+<li><code>evidence/extraction_audit.json</code> — the 98-row stratified
+extraction audit (seed 42): 98 of 98 rows matched the SSED text.</li>
+<li><code>evidence/population_labels.tsv</code> — randomised N, table N
+and population label for the 17 trials.</li>
+<li><code>evidence/supplement_classification.json</code>,
+<code>evidence/openfda_supplements.json</code> — the 52 supplements:
+SSED link on the FDA page, retrieved status, track.</li>
+<li><code>STROBE_checklist.md</code> — STROBE cross-sectional checklist
+mapped to the manuscript.</li>
+<li><code>lean-spec/LeanSpec/IntegrityScreen.lean</code> — Lean 4
+statements of the four distributional claims (S1–S4) with the hypotheses
+as types; seven of nine declarations are <code>sorry</code>
+(<code>lean-spec/axioms_check.lean</code> prints <code>sorryAx</code>),
+two elementary lemmas are proved: a specification, not a
+verification.</li>
+<li><code>review/</code> — the review briefs, model replies and
+point-by-point adjudication (rounds 1–9).</li>
+<li><code>SHA256SUMS</code> — SHA-256 of every file in the deposit at
+the v1.0 commit; <code>lean-spec/BUILD_LOG.txt</code> — Lean toolchain,
+Mathlib revision, build result and <code>#print axioms</code>
+output.</li>
+</ol>
+</body>
+</html>

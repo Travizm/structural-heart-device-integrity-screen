@@ -1,0 +1,1595 @@
+{
+ "P100009": {
+  "k": 16,
+  "D": 11.09,
+  "p_dissimilarity": 0.804,
+  "S": 0.99,
+  "p_similarity": 0.16,
+  "n_reported_p": 16,
+  "agree_with_reported": 16,
+  "rows": [
+   {
+    "label": "Age (years), Mean \u00b1 SD (N)",
+    "kind": "cont",
+    "p": 0.3262096225051747,
+    "reported_p": 0.321
+   },
+   {
+    "label": "Patients over 75 years of age",
+    "kind": "cat",
+    "p": 0.6599795208164561,
+    "reported_p": 0.679
+   },
+   {
+    "label": "Female Gender",
+    "kind": "cat",
+    "p": 0.5296942151140037,
+    "reported_p": 0.6
+   },
+   {
+    "label": "Coronary Artery Disease",
+    "kind": "cat",
+    "p": 0.9143322062666708,
+    "reported_p": 0.99
+   },
+   {
+    "label": "Prior Myocardial Infarction",
+    "kind": "cat",
+    "p": 0.9114496026711603,
+    "reported_p": 0.99
+   },
+   {
+    "label": "Atrial Fibrillation History",
+    "kind": "cat",
+    "p": 0.36804473709225793,
+    "reported_p": 0.415
+   },
+   {
+    "label": "Prior Stroke",
+    "kind": "cat",
+    "p": 0.4045843326945193,
+    "reported_p": 0.413
+   },
+   {
+    "label": "Diabetes",
+    "kind": "cat",
+    "p": 0.4101566202104,
+    "reported_p": 0.5
+   },
+   {
+    "label": "Moderate to Severe Renal Disease",
+    "kind": "cat",
+    "p": 0.5836290324831578,
+    "reported_p": 0.72
+   },
+   {
+    "label": "Chronic Obstructive Pulmonary Disease (w/ or w/o Home O ) 2",
+    "kind": "cat",
+    "p": 0.9969293579478681,
+    "reported_p": 0.99
+   },
+   {
+    "label": "Previous Cardiovascular Surgery",
+    "kind": "cat",
+    "p": 0.5179613152321794,
+    "reported_p": 0.541
+   },
+   {
+    "label": "Previous Percutaneous Coronary Intervention",
+    "kind": "cat",
+    "p": 0.11040183790507138,
+    "reported_p": 0.124
+   },
+   {
+    "label": "NYHA Class III/IV Heart Failure",
+    "kind": "cat",
+    "p": 0.5560813726416278,
+    "reported_p": 0.614
+   },
+   {
+    "label": "Functional MR Etiology",
+    "kind": "cat",
+    "p": 0.895176094714252,
+    "reported_p": 0.888
+   },
+   {
+    "label": "LV Ejection Fraction (%), Mean \u00b1 SD (N)",
+    "kind": "cont",
+    "p": 0.6582866495599548,
+    "reported_p": 0.649
+   },
+   {
+    "label": "LV Internal Diameter systole (cm), Mean \u00b1 SD (N)",
+    "kind": "cont",
+    "p": 0.06111723055459226,
+    "reported_p": 0.161
+   }
+  ]
+ },
+ "P120021": {
+  "k": 15,
+  "D": 10.24,
+  "p_dissimilarity": 0.804,
+  "S": 0.84,
+  "p_similarity": 0.201,
+  "n_reported_p": 14,
+  "agree_with_reported": 14,
+  "rows": [
+   {
+    "label": "Sex, male",
+    "kind": "cat",
+    "p": 0.5274757170201849,
+    "reported_p": 0.564
+   },
+   {
+    "label": "Previous myocardial infarction",
+    "kind": "cat",
+    "p": 0.27598691521885016,
+    "reported_p": 0.452
+   },
+   {
+    "label": "Previous transient ischemic attack",
+    "kind": "cat",
+    "p": 0.6119812356525938,
+    "reported_p": 0.626
+   },
+   {
+    "label": "Stroke prior to qualifying cryptogenic stroke",
+    "kind": "cat",
+    "p": 0.9925679613108914,
+    "reported_p": null
+   },
+   {
+    "label": "Substantial Shunt at Rest or Valsalvac",
+    "kind": "cat",
+    "p": 0.6444318851228656,
+    "reported_p": 0.655
+   },
+   {
+    "label": "Atrial septal aneurysmd",
+    "kind": "cat",
+    "p": 0.8117760712982484,
+    "reported_p": 0.842
+   },
+   {
+    "label": "Current Smoker",
+    "kind": "cat",
+    "p": 0.09713619377506655,
+    "reported_p": 0.109
+   },
+   {
+    "label": "Former smoker",
+    "kind": "cat",
+    "p": 0.3175216115262381,
+    "reported_p": 0.322
+   },
+   {
+    "label": "Diabetes mellitus",
+    "kind": "cat",
+    "p": 0.25774633180557355,
+    "reported_p": 0.278
+   },
+   {
+    "label": "Hypercholesterolemia",
+    "kind": "cat",
+    "p": 0.6867171233575422,
+    "reported_p": 0.696
+   },
+   {
+    "label": "Hypertension",
+    "kind": "cat",
+    "p": 0.9316837536931487,
+    "reported_p": 0.945
+   },
+   {
+    "label": "Atrial fibrillation",
+    "kind": "cat",
+    "p": 0.3110921595939783,
+    "reported_p": 0.494
+   },
+   {
+    "label": "Birth control/HRT",
+    "kind": "cat",
+    "p": 0.200355606946989,
+    "reported_p": 0.228
+   },
+   {
+    "label": "Migraine",
+    "kind": "cat",
+    "p": 0.895605266016271,
+    "reported_p": 0.948
+   },
+   {
+    "label": "Other risk factor",
+    "kind": "cat",
+    "p": 0.6239301673046865,
+    "reported_p": 0.636
+   }
+  ]
+ },
+ "P130009": {
+  "k": 25,
+  "D": 18.55,
+  "p_dissimilarity": 0.818,
+  "S": 0.12,
+  "p_similarity": 0.451,
+  "n_reported_p": 25,
+  "agree_with_reported": 25,
+  "rows": [
+   {
+    "label": "Age \u2013 yr",
+    "kind": "cont",
+    "p": 0.411103596205628,
+    "reported_p": 0.4439
+   },
+   {
+    "label": "Male sex \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.6699131693659945,
+    "reported_p": 0.6736
+   },
+   {
+    "label": "STS score\u2020",
+    "kind": "cont",
+    "p": 0.13620490506826965,
+    "reported_p": 0.1461
+   },
+   {
+    "label": "Logistic EuroSCORE\u2021",
+    "kind": "cont",
+    "p": 0.10057471684966901,
+    "reported_p": 0.2994
+   },
+   {
+    "label": "I/II",
+    "kind": "cat",
+    "p": 0.602692024003041,
+    "reported_p": 0.6539
+   },
+   {
+    "label": "Coronary artery disease \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.6343664036864467,
+    "reported_p": 0.6552
+   },
+   {
+    "label": "Previous myocardial infarction \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.6270357410798455,
+    "reported_p": 0.674
+   },
+   {
+    "label": "CABG",
+    "kind": "cat",
+    "p": 0.856578036479702,
+    "reported_p": 0.9237
+   },
+   {
+    "label": "PCI",
+    "kind": "cat",
+    "p": 0.25642264924472813,
+    "reported_p": 0.2843
+   },
+   {
+    "label": "Balloon aortic valvuloplasty",
+    "kind": "cat",
+    "p": 0.5519077803957471,
+    "reported_p": 0.5902
+   },
+   {
+    "label": "Cerebral vascular disease \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.5170757128617518,
+    "reported_p": 0.6004
+   },
+   {
+    "label": "Peripheral vascular disease \u2014 no.. (%)",
+    "kind": "cat",
+    "p": 0.32079620767588013,
+    "reported_p": 0.3524
+   },
+   {
+    "label": "Any",
+    "kind": "cat",
+    "p": 0.3569576613328939,
+    "reported_p": 0.3963
+   },
+   {
+    "label": "Oxygen-dependent",
+    "kind": "cat",
+    "p": 0.4594286255723649,
+    "reported_p": 0.4734
+   },
+   {
+    "label": "Creatinine > 2 mg/dL (177 \u03bcmol/liter) \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.6986713133696649,
+    "reported_p": 0.7907
+   },
+   {
+    "label": "Atrial fibrillation \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.33580386656298866,
+    "reported_p": 0.3411
+   },
+   {
+    "label": "Permanent pacemaker \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.25795327762375614,
+    "reported_p": 0.2814
+   },
+   {
+    "label": "Pulmonary hypertension \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.1866397022307951,
+    "reported_p": 0.1934
+   },
+   {
+    "label": "Frailty\u00a7 \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.8113117245506635,
+    "reported_p": 0.8633
+   },
+   {
+    "label": "Extensively calcified aorta \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.15529438443394558,
+    "reported_p": 0.1896
+   },
+   {
+    "label": "Chest-wall deformity \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.9481209378425709,
+    "reported_p": 0.9999
+   },
+   {
+    "label": "Liver disease \u2014 no. (%)",
+    "kind": "cat",
+    "p": 0.781222472293063,
+    "reported_p": 0.8396
+   },
+   {
+    "label": "Mean aortic-valve gradient \u2014 mmHg",
+    "kind": "cont",
+    "p": 0.9325312642616643,
+    "reported_p": 0.9655
+   },
+   {
+    "label": "Mean LVEF \u2014 %",
+    "kind": "cont",
+    "p": 0.6648712818662637,
+    "reported_p": 0.7558
+   },
+   {
+    "label": "Moderate or severe mitral regurgitation** \u2014 no./total no.",
+    "kind": "cat",
+    "p": 0.2919851668496629,
+    "reported_p": 0.333
+   }
+  ]
+ },
+ "P180029": {
+  "k": 40,
+  "D": 32.38,
+  "p_dissimilarity": 0.799,
+  "S": 0.16,
+  "p_similarity": 0.437,
+  "n_reported_p": 0,
+  "agree_with_reported": 0,
+  "rows": [
+   {
+    "label": "Age at time of consent (years)",
+    "kind": "cont",
+    "p": 0.848129839789951,
+    "reported_p": null
+   },
+   {
+    "label": "Female",
+    "kind": "cat",
+    "p": 0.5593021975373675,
+    "reported_p": null
+   },
+   {
+    "label": "Extreme risk",
+    "kind": "cat",
+    "p": 0.6273195323309833,
+    "reported_p": null
+   },
+   {
+    "label": "STS Score (%)",
+    "kind": "cont",
+    "p": 0.4837751794469125,
+    "reported_p": null
+   },
+   {
+    "label": "STS Score \u2265 8",
+    "kind": "cat",
+    "p": 0.6505057648295063,
+    "reported_p": null
+   },
+   {
+    "label": "Porcelain aorta",
+    "kind": "cat",
+    "p": 0.4420971509715464,
+    "reported_p": null
+   },
+   {
+    "label": "Severe pulmonary hypertension",
+    "kind": "cat",
+    "p": 0.9109204440200571,
+    "reported_p": null
+   },
+   {
+    "label": "Orthopedic disease",
+    "kind": "cat",
+    "p": 0.052082643461948,
+    "reported_p": null
+   },
+   {
+    "label": "Neuromuscular disease",
+    "kind": "cat",
+    "p": 0.4146250626323175,
+    "reported_p": null
+   },
+   {
+    "label": "Prior chest radiation therapy",
+    "kind": "cat",
+    "p": 0.836785299739113,
+    "reported_p": null
+   },
+   {
+    "label": "Hostile chest",
+    "kind": "cat",
+    "p": 0.7258981297278366,
+    "reported_p": null
+   },
+   {
+    "label": "Severe lung disease",
+    "kind": "cat",
+    "p": 0.6576913447428958,
+    "reported_p": null
+   },
+   {
+    "label": "CABG at risk with re-operation",
+    "kind": "cat",
+    "p": 0.20690195608981957,
+    "reported_p": null
+   },
+   {
+    "label": "Childs Class A or B liver disease",
+    "kind": "cat",
+    "p": 0.8624232859603637,
+    "reported_p": null
+   },
+   {
+    "label": "Frailty",
+    "kind": "cat",
+    "p": 0.6224813176295771,
+    "reported_p": null
+   },
+   {
+    "label": "Age \u2265 90 years",
+    "kind": "cat",
+    "p": 0.33204226664245157,
+    "reported_p": null
+   },
+   {
+    "label": "Other",
+    "kind": "cat",
+    "p": 0.11191422613404119,
+    "reported_p": null
+   },
+   {
+    "label": "Diabetes mellitus (medically treated)",
+    "kind": "cat",
+    "p": 0.60069820418959,
+    "reported_p": null
+   },
+   {
+    "label": "History of hyperlipidemia (medically treated)",
+    "kind": "cat",
+    "p": 0.7354043664209098,
+    "reported_p": null
+   },
+   {
+    "label": "History of hypertension",
+    "kind": "cat",
+    "p": 0.27938524132073417,
+    "reported_p": null
+   },
+   {
+    "label": "History of peripheral vascular disease",
+    "kind": "cat",
+    "p": 0.0912704391907238,
+    "reported_p": null
+   },
+   {
+    "label": "History of dialysis dependent renal failure",
+    "kind": "cat",
+    "p": 0.027574907309226352,
+    "reported_p": null
+   },
+   {
+    "label": "COPD - Supplemental oxygen dependent",
+    "kind": "cat",
+    "p": 0.8895120930561339,
+    "reported_p": null
+   },
+   {
+    "label": "History of coronary artery disease",
+    "kind": "cat",
+    "p": 0.5272098682131354,
+    "reported_p": null
+   },
+   {
+    "label": "History of myocardial infarction",
+    "kind": "cat",
+    "p": 0.7814477243940624,
+    "reported_p": null
+   },
+   {
+    "label": "History of congestive heart failure",
+    "kind": "cat",
+    "p": 0.34462618391175626,
+    "reported_p": null
+   },
+   {
+    "label": "History of percutaneous coronary intervention",
+    "kind": "cat",
+    "p": 0.8426328138765679,
+    "reported_p": null
+   },
+   {
+    "label": "History of CABG",
+    "kind": "cat",
+    "p": 0.9147339997475884,
+    "reported_p": null
+   },
+   {
+    "label": "History of atrial fibrillation",
+    "kind": "cat",
+    "p": 0.283500369400049,
+    "reported_p": null
+   },
+   {
+    "label": "History of atrial flutter",
+    "kind": "cat",
+    "p": 0.26832917854865385,
+    "reported_p": null
+   },
+   {
+    "label": "Prior pacemaker implant",
+    "kind": "cat",
+    "p": 0.6513055945615166,
+    "reported_p": null
+   },
+   {
+    "label": "Class II",
+    "kind": "cat",
+    "p": 0.28045302372987047,
+    "reported_p": null
+   },
+   {
+    "label": "Class III",
+    "kind": "cat",
+    "p": 0.442254218437084,
+    "reported_p": null
+   },
+   {
+    "label": "Class IV",
+    "kind": "cat",
+    "p": 0.641758886971106,
+    "reported_p": null
+   },
+   {
+    "label": "History of transient ischemic attack",
+    "kind": "cat",
+    "p": 0.8364793295480455,
+    "reported_p": null
+   },
+   {
+    "label": "History of cerebrovascular accident",
+    "kind": "cat",
+    "p": 0.16716208151853842,
+    "reported_p": null
+   },
+   {
+    "label": "Mini-cognitive assessment for dementia score",
+    "kind": "cont",
+    "p": 0.31082914395110506,
+    "reported_p": null
+   },
+   {
+    "label": "Use of wheelchair",
+    "kind": "cat",
+    "p": 0.5917445334076411,
+    "reported_p": null
+   },
+   {
+    "label": "Falls in the past 6 months",
+    "kind": "cont",
+    "p": 0.37466483080733226,
+    "reported_p": null
+   },
+   {
+    "label": "Maximal grip strength average (kg)",
+    "kind": "cont",
+    "p": 0.3122776804086166,
+    "reported_p": null
+   }
+  ]
+ },
+ "P190023": {
+  "k": 44,
+  "D": 36.84,
+  "p_dissimilarity": 0.769,
+  "S": 0.83,
+  "p_similarity": 0.203,
+  "n_reported_p": 0,
+  "agree_with_reported": 0,
+  "rows": [
+   {
+    "label": "Age, mean (SD), y",
+    "kind": "cont",
+    "p": 0.1897145866807033,
+    "reported_p": null
+   },
+   {
+    "label": "Female",
+    "kind": "cat",
+    "p": 0.6971863299495076,
+    "reported_p": null
+   },
+   {
+    "label": "NYHA II",
+    "kind": "cat",
+    "p": 0.645009560868002,
+    "reported_p": null
+   },
+   {
+    "label": "NYHA III",
+    "kind": "cat",
+    "p": 0.35118052593883603,
+    "reported_p": null
+   },
+   {
+    "label": "NYHA IV",
+    "kind": "cat",
+    "p": 0.41922406428769127,
+    "reported_p": null
+   },
+   {
+    "label": "Mean (SD)",
+    "kind": "cont",
+    "p": 0.4208616776142089,
+    "reported_p": null
+   },
+   {
+    "label": "STS <4%",
+    "kind": "cat",
+    "p": 0.3574198321540307,
+    "reported_p": null
+   },
+   {
+    "label": "STS 4-7.9%",
+    "kind": "cat",
+    "p": 0.8081330884140839,
+    "reported_p": null
+   },
+   {
+    "label": "STS \u22658%",
+    "kind": "cat",
+    "p": 0.24194308472197304,
+    "reported_p": null
+   },
+   {
+    "label": "EuroSCORE II, %",
+    "kind": "cont",
+    "p": 0.684927002812739,
+    "reported_p": null
+   },
+   {
+    "label": "Extreme risk",
+    "kind": "cat",
+    "p": 0.6413389928329531,
+    "reported_p": null
+   },
+   {
+    "label": "Hypertension",
+    "kind": "cat",
+    "p": 0.03280846803191028,
+    "reported_p": null
+   },
+   {
+    "label": "Diabetes mellitus",
+    "kind": "cat",
+    "p": 0.7888168379503073,
+    "reported_p": null
+   },
+   {
+    "label": "Oral controlled",
+    "kind": "cat",
+    "p": 0.8594360944766699,
+    "reported_p": null
+   },
+   {
+    "label": "Kidney disease",
+    "kind": "cat",
+    "p": 0.9304115590563795,
+    "reported_p": null
+   },
+   {
+    "label": "Atrial fibrillation",
+    "kind": "cat",
+    "p": 0.0642671623485123,
+    "reported_p": null
+   },
+   {
+    "label": "Permanent pacemaker",
+    "kind": "cat",
+    "p": 0.43014013494138126,
+    "reported_p": null
+   },
+   {
+    "label": "Pre-existing RBBB",
+    "kind": "cat",
+    "p": 0.21807478261816493,
+    "reported_p": null
+   },
+   {
+    "label": "Prior stroke",
+    "kind": "cat",
+    "p": 0.011022607620489266,
+    "reported_p": null
+   },
+   {
+    "label": "Prior transient ischemic attack",
+    "kind": "cat",
+    "p": 0.3336164259839186,
+    "reported_p": null
+   },
+   {
+    "label": "Carotid artery disease",
+    "kind": "cat",
+    "p": 0.46660931809459205,
+    "reported_p": null
+   },
+   {
+    "label": "Coronary artery disease",
+    "kind": "cat",
+    "p": 0.8959018258242325,
+    "reported_p": null
+   },
+   {
+    "label": "Prior coronary stenting",
+    "kind": "cat",
+    "p": 0.8437871695912043,
+    "reported_p": null
+   },
+   {
+    "label": "Prior bypass graft surgery",
+    "kind": "cat",
+    "p": 0.4074515604350839,
+    "reported_p": null
+   },
+   {
+    "label": "Prior myocardial infarction",
+    "kind": "cat",
+    "p": 0.25832435297296613,
+    "reported_p": null
+   },
+   {
+    "label": "Peripheral vascular disease",
+    "kind": "cat",
+    "p": 0.6495245049500673,
+    "reported_p": null
+   },
+   {
+    "label": "Chronic lung disease",
+    "kind": "cat",
+    "p": 0.7044898362276225,
+    "reported_p": null
+   },
+   {
+    "label": "Hostile chest/Prohibitive chest deformity",
+    "kind": "cat",
+    "p": 0.11402513247520871,
+    "reported_p": null
+   },
+   {
+    "label": "Porcelain aorta",
+    "kind": "cat",
+    "p": 0.8831417550126005,
+    "reported_p": null
+   },
+   {
+    "label": "Severe liver disease",
+    "kind": "cat",
+    "p": 0.7359262185701374,
+    "reported_p": null
+   },
+   {
+    "label": "Pulmonary hypertension",
+    "kind": "cat",
+    "p": 0.9455232248970318,
+    "reported_p": null
+   },
+   {
+    "label": "Total frailty score (out of 4), mean (SD)",
+    "kind": "cont",
+    "p": 0.10793790463003594,
+    "reported_p": null
+   },
+   {
+    "label": "Katz index of activities of daily living, \u22644",
+    "kind": "cat",
+    "p": 0.7870460190049539,
+    "reported_p": null
+   },
+   {
+    "label": "Grip strength, <BMI and height-based cut-off",
+    "kind": "cat",
+    "p": 0.2698481468966051,
+    "reported_p": null
+   },
+   {
+    "label": "15-foot (5m) walk test \u2265Height and sex-based cut-off",
+    "kind": "cat",
+    "p": 0.9509358570776536,
+    "reported_p": null
+   },
+   {
+    "label": "Albumin < 3.5g/dl",
+    "kind": "cat",
+    "p": 0.42219180598116146,
+    "reported_p": null
+   },
+   {
+    "label": "KCCQ-OS score, mean (SD)",
+    "kind": "cont",
+    "p": 0.5258669673573754,
+    "reported_p": null
+   },
+   {
+    "label": "EQ-5D Index score, mean (SD)",
+    "kind": "cont",
+    "p": 0.4767813548314678,
+    "reported_p": null
+   },
+   {
+    "label": "Six-minute walk distance, mean (SD), m",
+    "kind": "cont",
+    "p": 0.8772573986808044,
+    "reported_p": null
+   },
+   {
+    "label": "Aortic valve area, mean (SD), cm2",
+    "kind": "cont",
+    "p": 0.4075282003315468,
+    "reported_p": null
+   },
+   {
+    "label": "Mean gradient, mean (SD), mm Hg",
+    "kind": "cont",
+    "p": 0.7229959952542113,
+    "reported_p": null
+   },
+   {
+    "label": "Ejection fraction, mean (SD), %",
+    "kind": "cont",
+    "p": 0.9039686385883973,
+    "reported_p": null
+   },
+   {
+    "label": "Mitral insufficiency (moderate/severe)",
+    "kind": "cat",
+    "p": 0.4874779461016322,
+    "reported_p": null
+   },
+   {
+    "label": "Tricuspid insufficiency (moderate/severe)",
+    "kind": "cat",
+    "p": 0.9535663522192214,
+    "reported_p": null
+   }
+  ]
+ },
+ "P220003": {
+  "k": 39,
+  "D": 27.04,
+  "p_dissimilarity": 0.926,
+  "S": 1.28,
+  "p_similarity": 0.0998,
+  "n_reported_p": 25,
+  "agree_with_reported": 25,
+  "rows": [
+   {
+    "label": "Age (years)",
+    "kind": "cont",
+    "p": 0.9213260005718562,
+    "reported_p": 0.926
+   },
+   {
+    "label": "Male",
+    "kind": "cat",
+    "p": 0.8286825834490449,
+    "reported_p": 0.869
+   },
+   {
+    "label": "Asian",
+    "kind": "cat",
+    "p": 0.3382602163337324,
+    "reported_p": 0.598
+   },
+   {
+    "label": "Black or African American",
+    "kind": "cat",
+    "p": 0.8120915568232039,
+    "reported_p": null
+   },
+   {
+    "label": "White",
+    "kind": "cat",
+    "p": 0.5247254904970751,
+    "reported_p": null
+   },
+   {
+    "label": "Other",
+    "kind": "cat",
+    "p": 0.19994665565880326,
+    "reported_p": null
+   },
+   {
+    "label": "Not available\u2021",
+    "kind": "cat",
+    "p": 0.9681540382222535,
+    "reported_p": null
+   },
+   {
+    "label": "Body mass index (kg/m\u00b2)",
+    "kind": "cont",
+    "p": 0.7033244598144504,
+    "reported_p": 0.499
+   },
+   {
+    "label": "Class I",
+    "kind": "cat",
+    "p": 0.46182427115849634,
+    "reported_p": 0.573
+   },
+   {
+    "label": "Class II",
+    "kind": "cat",
+    "p": 0.9615476734501331,
+    "reported_p": null
+   },
+   {
+    "label": "Class III",
+    "kind": "cat",
+    "p": 0.6707538006001581,
+    "reported_p": null
+   },
+   {
+    "label": "Class IV",
+    "kind": "cat",
+    "p": 0.1846835215228926,
+    "reported_p": null
+   },
+   {
+    "label": "Left ventricular ejection fraction (LVEF; %)",
+    "kind": "cont",
+    "p": 0.3526134436071321,
+    "reported_p": 0.346
+   },
+   {
+    "label": "Society of Thoracic Surgeons (STS) score for mitral valve replacement ",
+    "kind": "cont",
+    "p": 0.17846935997929925,
+    "reported_p": 0.437
+   },
+   {
+    "label": "STS score for mitral valve repair (%)",
+    "kind": "cont",
+    "p": 0.18651857665031213,
+    "reported_p": 0.476
+   },
+   {
+    "label": "European System for Cardiac Operative Risk Evaluation (EuroSCORE) II (",
+    "kind": "cont",
+    "p": 0.673989714606702,
+    "reported_p": 0.736
+   },
+   {
+    "label": "\u0094\u0003\u0016",
+    "kind": "cat",
+    "p": 0.7249915018959376,
+    "reported_p": 0.837
+   },
+   {
+    "label": "Cardiomyopathy",
+    "kind": "cat",
+    "p": 0.49755393867551234,
+    "reported_p": 0.517
+   },
+   {
+    "label": "Coronary artery disease \u0095\u0003\u0018\u0013\b\u0003VWHQRVLV",
+    "kind": "cat",
+    "p": 0.9617467823148859,
+    "reported_p": null
+   },
+   {
+    "label": "Hypertension",
+    "kind": "cat",
+    "p": 0.21400362085162056,
+    "reported_p": 0.263
+   },
+   {
+    "label": "Myocardial infarction",
+    "kind": "cat",
+    "p": 0.3505579989356187,
+    "reported_p": 0.385
+   },
+   {
+    "label": "Stroke",
+    "kind": "cat",
+    "p": 0.08809435097092175,
+    "reported_p": 0.169
+   },
+   {
+    "label": "Atrial fibrillation",
+    "kind": "cat",
+    "p": 0.6919468500150245,
+    "reported_p": 0.752
+   },
+   {
+    "label": "Pacemaker/implantable cardioverter defibrillator",
+    "kind": "cat",
+    "p": 0.061902646966777386,
+    "reported_p": 0.096
+   },
+   {
+    "label": "Percutaneous coronary intervention (PCI)/stent",
+    "kind": "cat",
+    "p": 0.8962412540039698,
+    "reported_p": null
+   },
+   {
+    "label": "0",
+    "kind": "cat",
+    "p": 0.5110780520641292,
+    "reported_p": 0.873
+   },
+   {
+    "label": "1",
+    "kind": "cat",
+    "p": 0.6190161801767022,
+    "reported_p": 1.0
+   },
+   {
+    "label": "Chronic obstructive pulmonary disease (COPD)",
+    "kind": "cat",
+    "p": 0.7436781702341242,
+    "reported_p": 0.838
+   },
+   {
+    "label": "Home oxygen use",
+    "kind": "cat",
+    "p": 0.9143512688948497,
+    "reported_p": null
+   },
+   {
+    "label": "Diabetes",
+    "kind": "cat",
+    "p": 0.2158527236000271,
+    "reported_p": 0.235
+   },
+   {
+    "label": "Renal insufficiency or failure",
+    "kind": "cat",
+    "p": 0.30234778639345317,
+    "reported_p": 0.335
+   },
+   {
+    "label": "Stage III (eGFR 30-59)",
+    "kind": "cat",
+    "p": 0.25110200065354227,
+    "reported_p": 0.311
+   },
+   {
+    "label": "Stage IV (eGFR 15-29)",
+    "kind": "cat",
+    "p": 0.9513325273605665,
+    "reported_p": null
+   },
+   {
+    "label": "COVID-19",
+    "kind": "cat",
+    "p": 0.6476298449887781,
+    "reported_p": null
+   },
+   {
+    "label": "0",
+    "kind": "cat",
+    "p": 0.4641568494970031,
+    "reported_p": 0.736
+   },
+   {
+    "label": "1",
+    "kind": "cat",
+    "p": 0.29880842204205194,
+    "reported_p": 1.0
+   },
+   {
+    "label": "2",
+    "kind": "cat",
+    "p": 0.953471271917321,
+    "reported_p": null
+   },
+   {
+    "label": "3",
+    "kind": "cat",
+    "p": 0.4757306889588643,
+    "reported_p": null
+   },
+   {
+    "label": "Total number of days hospitalized for heart failure in the last 12 mon",
+    "kind": "cont",
+    "p": 0.7327138231773208,
+    "reported_p": 0.678
+   }
+  ]
+ },
+ "P230007": {
+  "k": 27,
+  "D": 27.85,
+  "p_dissimilarity": 0.419,
+  "S": -0.63,
+  "p_similarity": 0.737,
+  "n_reported_p": 0,
+  "agree_with_reported": 0,
+  "rows": [
+   {
+    "label": "Age",
+    "kind": "cont",
+    "p": 0.7979063500897037,
+    "reported_p": null
+   },
+   {
+    "label": "Male",
+    "kind": "cat",
+    "p": 0.6674502314023509,
+    "reported_p": null
+   },
+   {
+    "label": "Caucasian",
+    "kind": "cat",
+    "p": 0.38838976989290364,
+    "reported_p": null
+   },
+   {
+    "label": "Black/African American",
+    "kind": "cat",
+    "p": 0.45569867673671655,
+    "reported_p": null
+   },
+   {
+    "label": "American Indian/Alaska Native",
+    "kind": "cat",
+    "p": 0.31661817388751784,
+    "reported_p": null
+   },
+   {
+    "label": "Declined or unable to disclose",
+    "kind": "cat",
+    "p": 0.41488192403923474,
+    "reported_p": null
+   },
+   {
+    "label": "Hispanic or Latino",
+    "kind": "cat",
+    "p": 0.2752335240748343,
+    "reported_p": null
+   },
+   {
+    "label": "Not Hispanic or Latino",
+    "kind": "cat",
+    "p": 0.07109171246486792,
+    "reported_p": null
+   },
+   {
+    "label": "Declined/unknown",
+    "kind": "cat",
+    "p": 0.16706427691489412,
+    "reported_p": null
+   },
+   {
+    "label": "Body mass index (BMI, kg/m2)",
+    "kind": "cont",
+    "p": 0.8652492668791768,
+    "reported_p": null
+   },
+   {
+    "label": "disease",
+    "kind": "cat",
+    "p": 0.41556312298776005,
+    "reported_p": null
+   },
+   {
+    "label": "pacemaker",
+    "kind": "cat",
+    "p": 0.5477388313584706,
+    "reported_p": null
+   },
+   {
+    "label": "Dyslipidemia",
+    "kind": "cat",
+    "p": 0.006439340157979633,
+    "reported_p": null
+   },
+   {
+    "label": "Hypertension",
+    "kind": "cat",
+    "p": 0.8919290410794306,
+    "reported_p": null
+   },
+   {
+    "label": "Liver disease",
+    "kind": "cat",
+    "p": 0.31650721657956443,
+    "reported_p": null
+   },
+   {
+    "label": "Peripheral vascular disease",
+    "kind": "cat",
+    "p": 0.718115717048917,
+    "reported_p": null
+   },
+   {
+    "label": "Prior mitral valve intervention",
+    "kind": "cat",
+    "p": 0.7106096194228212,
+    "reported_p": null
+   },
+   {
+    "label": "Moderate",
+    "kind": "cat",
+    "p": 0.4439391245837667,
+    "reported_p": null
+   },
+   {
+    "label": "Severe grade 3 (severe)",
+    "kind": "cat",
+    "p": 0.3803113621057448,
+    "reported_p": null
+   },
+   {
+    "label": "Severe grade 4 (massive)",
+    "kind": "cat",
+    "p": 0.459960792450113,
+    "reported_p": null
+   },
+   {
+    "label": "Severe grade 5 (torrential)",
+    "kind": "cat",
+    "p": 0.9938341629375428,
+    "reported_p": null
+   },
+   {
+    "label": "Functional",
+    "kind": "cat",
+    "p": 0.4649990911894437,
+    "reported_p": null
+   },
+   {
+    "label": "Degenerative",
+    "kind": "cat",
+    "p": 0.4265952762008988,
+    "reported_p": null
+   },
+   {
+    "label": "Mixed",
+    "kind": "cat",
+    "p": 0.17186407244673793,
+    "reported_p": null
+   },
+   {
+    "label": "Coaptation gap (mm)",
+    "kind": "cont",
+    "p": 0.15380625511384693,
+    "reported_p": null
+   },
+   {
+    "label": "(174)",
+    "kind": "cont",
+    "p": 0.4557771942394171,
+    "reported_p": null
+   },
+   {
+    "label": "(169)",
+    "kind": "cont",
+    "p": 0.32079138068107294,
+    "reported_p": null
+   }
+  ]
+ },
+ "P110021": {
+  "k": 23,
+  "D": 17.83,
+  "p_dissimilarity": 0.767,
+  "S": 0.44,
+  "p_similarity": 0.329,
+  "n_reported_p": 22,
+  "agree_with_reported": 22,
+  "rows": [
+   {
+    "label": "Table 9 - Patient Baseline Demogra phics TAVI (SAPIEN) AVR (Control) C",
+    "kind": "cont",
+    "p": 0.0720496062831528,
+    "reported_p": 0.07
+   },
+   {
+    "label": "Male sex, n (%)",
+    "kind": "cat",
+    "p": 0.7187606894210835,
+    "reported_p": 0.82
+   },
+   {
+    "label": "STS score b, mean-iSD",
+    "kind": "cont",
+    "p": 0.6976315468075116,
+    "reported_p": 0.61
+   },
+   {
+    "label": "NYHA (New York Heart Association) class, n/total n (%): 0.79 If .",
+    "kind": "cat",
+    "p": 0.8795726660078004,
+    "reported_p": null
+   },
+   {
+    "label": "Coronary artery disease, n/total n (%)",
+    "kind": "cat",
+    "p": 0.54827751729702,
+    "reported_p": 0.66
+   },
+   {
+    "label": "Previous myocardial infarction, n/total n (%)",
+    "kind": "cat",
+    "p": 0.34058493049251254,
+    "reported_p": 0.35
+   },
+   {
+    "label": "Previous intervention, n/total n/total n (%) CABG (coronaryartery bypa",
+    "kind": "cat",
+    "p": 0.7847972018024265,
+    "reported_p": 0.82
+   },
+   {
+    "label": "PCI (percutaneous coronary intervention)",
+    "kind": "cat",
+    "p": 0.590039302056967,
+    "reported_p": 0.63
+   },
+   {
+    "label": "Balloon aortic valvuloplasty",
+    "kind": "cat",
+    "p": 0.18890175957256342,
+    "reported_p": 0.2
+   },
+   {
+    "label": "Cerebral vascular disease, n/total n (%)",
+    "kind": "cat",
+    "p": 0.4620307218752739,
+    "reported_p": 0.49
+   },
+   {
+    "label": "Peripheral vascular disease, n/total n (%)",
+    "kind": "cat",
+    "p": 0.6820280969562162,
+    "reported_p": 0.7
+   },
+   {
+    "label": "COPD (chronic obstructive pulmonary disease), n Any",
+    "kind": "cat",
+    "p": 0.8606215321668599,
+    "reported_p": 0.88
+   },
+   {
+    "label": "Oxygen-dependent",
+    "kind": "cat",
+    "p": 0.8479298720858807,
+    "reported_p": 0.9
+   },
+   {
+    "label": "Creatinine >2 mg/dl (177 lumol/liter), n/total n (%) &",
+    "kind": "cat",
+    "p": 0.03995590675623423,
+    "reported_p": 0.04
+   },
+   {
+    "label": "Atrial fibrillation, n/total n (%)",
+    "kind": "cat",
+    "p": 0.5724139300009863,
+    "reported_p": 0.6
+   },
+   {
+    "label": "Permanent pacemaker, n/total n (%)",
+    "kind": "cat",
+    "p": 0.5262051267685128,
+    "reported_p": 0.58
+   },
+   {
+    "label": "Pulmonary hypertension, n/total n (%)",
+    "kind": "cat",
+    "p": 0.16041507207730266,
+    "reported_p": 0.15
+   },
+   {
+    "label": "Extensively calcified aorta, n (%)",
+    "kind": "cat",
+    "p": 0.41824324671551355,
+    "reported_p": 0.69
+   },
+   {
+    "label": "Deleterious effects of chest-wall irradiation, n (%)",
+    "kind": "cat",
+    "p": 0.9915758194337708,
+    "reported_p": 1.0
+   },
+   {
+    "label": "1.00 Chest-wall deformity, n (%)",
+    "kind": "cat",
+    "p": 0.3190411003389964,
+    "reported_p": 1.0
+   },
+   {
+    "label": "1.00 Frailty**",
+    "kind": "cat",
+    "p": 0.5087665524660493,
+    "reported_p": 0.58
+   },
+   {
+    "label": "Liver Disease, n/total n (%)",
+    "kind": "cat",
+    "p": 0.48926140614209207,
+    "reported_p": 0.64
+   },
+   {
+    "label": "Echocardiographic findings Aortic valve area - cm2 0.7\u00b10.2. 0.11I Mean",
+    "kind": "cont",
+    "p": 0.41064252300062265,
+    "reported_p": 0.42
+   }
+  ]
+ },
+ "P100041": {
+  "k": 20,
+  "D": 34.2,
+  "p_dissimilarity": 0.0248,
+  "S": -2.05,
+  "p_similarity": 0.98,
+  "n_reported_p": 19,
+  "agree_with_reported": 19,
+  "rows": [
+   {
+    "label": "Age (yr), mean\u00b1SD",
+    "kind": "cont",
+    "p": 0.9109339254133969,
+    "reported_p": 0.95
+   },
+   {
+    "label": "Male sex, n (%)",
+    "kind": "cat",
+    "p": 0.8321333135865049,
+    "reported_p": 0.92
+   },
+   {
+    "label": "S TS scoreb, mean\u00b1SD",
+    "kind": "cont",
+    "p": 0.2143579461649764,
+    "reported_p": 0.21
+   },
+   {
+    "label": "1 1",
+    "kind": "cat",
+    "p": 0.5338662767936775,
+    "reported_p": null
+   },
+   {
+    "label": "C oronary artery disease, n (%)",
+    "kind": "cat",
+    "p": 0.16242051133655733,
+    "reported_p": 0.2
+   },
+   {
+    "label": "P revious myocardial infa rction, n/total n (%)",
+    "kind": "cat",
+    "p": 0.08531645481067557,
+    "reported_p": 0.1
+   },
+   {
+    "label": "C ABG",
+    "kind": "cat",
+    "p": 0.09979937142826178,
+    "reported_p": 0.12
+   },
+   {
+    "label": "P CI (percutaneous coron ary intervention)",
+    "kind": "cat",
+    "p": 0.3223271789583053,
+    "reported_p": 0.39
+   },
+   {
+    "label": "B alloon aortic valvulopla sty",
+    "kind": "cat",
+    "p": 0.07341258622792572,
+    "reported_p": 0.09
+   },
+   {
+    "label": "C erebral vascular disease , n/total n (%)",
+    "kind": "cat",
+    "p": 0.9121032832114933,
+    "reported_p": 1.0
+   },
+   {
+    "label": "P eripheral vascular disea se, n/total n (%)",
+    "kind": "cat",
+    "p": 0.22565716483620935,
+    "reported_p": 0.24
+   },
+   {
+    "label": "Any",
+    "kind": "cat",
+    "p": 0.03416923946645409,
+    "reported_p": 0.04
+   },
+   {
+    "label": "Oxygen-dependent",
+    "kind": "cat",
+    "p": 0.31840635159216957,
+    "reported_p": 0.38
+   },
+   {
+    "label": "n (%)",
+    "kind": "cat",
+    "p": 0.08818859435791948,
+    "reported_p": 0.1
+   },
+   {
+    "label": "A trial fibrillation, n/total n (%)",
+    "kind": "cat",
+    "p": 0.03877674540944474,
+    "reported_p": 0.04
+   },
+   {
+    "label": "P ermanent pacemaker, n/ total n (%)",
+    "kind": "cat",
+    "p": 0.5856312829581903,
+    "reported_p": 0.68
+   },
+   {
+    "label": "P ulmonary hypertension, n/total n (%)",
+    "kind": "cat",
+    "p": 0.8235345076150291,
+    "reported_p": 0.9
+   },
+   {
+    "label": "E xtensively calcified aort a, n (%)",
+    "kind": "cat",
+    "p": 0.038691384644445256,
+    "reported_p": 0.05
+   },
+   {
+    "label": "n (%)",
+    "kind": "cat",
+    "p": 0.8509346878724068,
+    "reported_p": 1.0
+   },
+   {
+    "label": "C hest-wall deformity, n ( %)",
+    "kind": "cat",
+    "p": 0.2048035226371134,
+    "reported_p": 0.29
+   }
+  ]
+ }
+}

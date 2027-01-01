@@ -1,0 +1,120 @@
+{
+ "Carlisle baseline AND device trial": {
+  "count": 2,
+  "ids": [
+   "31509073",
+   "21820543"
+  ],
+  "titles": [
+   "31509073 | A Novel Dual-Phase Activation-Dependent Foot-Switch Mechanism for Surgical Energy Devices as an Asset in Early Surgical  | Surg Innov 2020 Feb",
+   "21820543 | A plantar flexion device exercise programme for patients with peripheral arterial disease: a randomised prospective feas | Physiotherapy 2011 Sep"
+  ]
+ },
+ "data fabrication AND device trial": {
+  "count": 1,
+  "ids": [
+   "15305804"
+  ],
+  "titles": [
+   "15305804 | A study of warning letters issued to clinical investigators by the United States Food and Drug Administration. | Clin Invest Med 2004 Jun"
+  ]
+ },
+ "data integrity AND medical device": {
+  "count": 25,
+  "ids": [
+   "43046517",
+   "42608747",
+   "42531375",
+   "42270792",
+   "42175114",
+   "42069783"
+  ],
+  "titles": [
+   "43046517 | Artificial Intelligence in the Advancement of Mechanical Circulatory Support and Cardiac Care: A Systematic Review of It | Artif Organs 2026 Nov 17",
+   "42608747 | Ensuring the quality of in silico evidence: application to medical devices. | Brief Bioinform 2026 Jul 3",
+   "42531375 | Regulatory Approaches to Cybersecurity Risk Management for AI-Enabled Medical Device Software in Korea, the United State | JMIR Med Inform 2026 Jul 30",
+   "42270792 | An adversarial-resilient intrusion detection framework for internet of medical things (IoMT) using digital twin-enabled  | Sci Rep 2026 Jun 10",
+   "42175114 | Make Open Source Compliant: Validation in Non-Interventional Clinical Studies. | Stud Health Technol Inform 2026 May 21",
+   "42069783 | Secured framework for IoT based healthcare application. | Sci Rep 2026 May 2"
+  ]
+ },
+ "research misconduct AND medical device": {
+  "count": 2,
+  "ids": [
+   "29714564",
+   "9315431"
+  ],
+  "titles": [
+   "29714564 | Research Misconduct in FDA-Regulated Clinical Trials: A Cross-sectional Analysis of Warning Letters and Disqualification | Ther Innov Regul Sci 2018 Sep",
+   "9315431 | Biomedical ethics and the biomedical engineer: a review. | Crit Rev Biomed Eng 1997"
+  ]
+ },
+ "baseline p-values AND randomised trials": {
+  "count": 33,
+  "ids": [
+   "43105436",
+   "42106950",
+   "40161895",
+   "39829675",
+   "38930114",
+   "38735122"
+  ],
+  "titles": [
+   "43105436 | Comparative Effectiveness of Percutaneous Electrical Nerve Stimulation and Pulsed Radiofrequency for Trigeminal Zoster-A | J Pain Res 2026",
+   "42106950 | Safety and feasibility of the eLym\u2122 system for interstitial decongestion in acute decompensated heart failure: primary r | Eur J Heart Fail 2026 Dec 18",
+   "40161895 | Three-year results of the MOTION randomized controlled trial for treatment of lumbar spinal stenosis using the percutane | Interv Pain Med 2025 Mar",
+   "39829675 | Accuracy and distribution of baseline categorical variables and p-values in spine randomized controlled trials. | R Soc Open Sci 2025 Jan",
+   "38930114 | Working Memory Recovery in Adolescents with Concussion: Longitudinal fMRI Study. | J Clin Med 2024 Jun 19",
+   "38735122 | Data integrity of 14 randomised controlled trials. | Eur J Obstet Gynecol Reprod Biol 2024 Jul"
+  ]
+ },
+ "baseline p-values AND device": {
+  "count": 3,
+  "ids": [
+   "42106950",
+   "40161895",
+   "22135497"
+  ],
+  "titles": [
+   "42106950 | Safety and feasibility of the eLym\u2122 system for interstitial decongestion in acute decompensated heart failure: primary r | Eur J Heart Fail 2026 Dec 18",
+   "40161895 | Three-year results of the MOTION randomized controlled trial for treatment of lumbar spinal stenosis using the percutane | Interv Pain Med 2025 Mar",
+   "22135497 | Role of rheumatology clinical nurse specialists in optimizing management of hand osteoarthritis during daily practice in | J Multidiscip Healthc 2011"
+  ]
+ },
+ "device RCT trustworthiness": {
+  "count": 47,
+  "ids": [
+   "43119354",
+   "43075954",
+   "42860829",
+   "42802786",
+   "42624589",
+   "42586732"
+  ],
+  "titles": [
+   "43119354 | Impact of an airway clearance device (SIMEOX) combined with telephysiotherapy on quality of life and pulmonary exacerbat | BMJ Open Respir Res 2026 Nov 30",
+   "43075954 | Ten Years After Annular Closure and Lumbar Discectomy in Patients with Large Annular Defects. | Spine (Phila Pa 1976) 2026 Nov 24",
+   "42860829 | Dual-Wavelength Laser Therapy for Painful Diabetic Peripheral Neuropathy: A Randomized, Double-Blind, and Sham-Controlle | Pain Res Manag 2026",
+   "42802786 | Provox Life HMEs for Pulmonary Rehabilitation in HME-Na\u00efve Laryngectomy Patients: A Randomized Controlled Trial. | Laryngoscope Investig Otolaryngol 2026 Oct",
+   "42624589 | Efficacy and safety of a novel semiautomated vitrification system for human blastocysts: a study protocol for a multicen | BMJ Open 2026 Aug 19",
+   "42586732 | Encapsulated faecal microbiota transfer to target immune activation in patients with cirrhosis and ascites (TransImmune) | BMJ Open 2026 Aug 12"
+  ]
+ },
+ "Carlisle all": {
+  "count": 5,
+  "ids": [
+   "42995542",
+   "39800012",
+   "37306800",
+   "28786843",
+   "27239273"
+  ],
+  "titles": [
+   "42995542 | Distribution of combined p-values for baseline variables in a consecutive sample of randomized controlled trials. | BMC Med Res Methodol 2026 Nov 6",
+   "39800012 | Assessing the scientific integrity of the collected work of one author or author group. | J Clin Epidemiol 2025 Apr",
+   "37306800 | Characteristics of baseline frequency data in spinal RCTs do not suggest widespread non-random allocation. | Eur Spine J 2023 Sep",
+   "28786843 | An Appraisal of the Carlisle-Stouffer-Fisher Method for Assessing Study Data Integrity and Fraud. | Anesth Analg 2017 Oct",
+   "27239273 | How blockchain-timestamped protocols could improve the trustworthiness of medical science. | F1000Res 2016"
+  ]
+ }
+}

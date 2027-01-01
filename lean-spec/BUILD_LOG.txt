@@ -1,0 +1,25 @@
+Lean 4 build record — lean-spec
+Date: 1 January 2027
+
+lean-toolchain: leanprover/lean4:v4.37.1
+lean --version: Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+mathlib rev: 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf (inputRev v4.37.1)
+
+lake build: Build completed successfully (18453 jobs).
+
+#print axioms (lake env lean axioms_check.lean):
+'IntegrityScreen.twoSidedP_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegrityScreen.twoSidedP_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegrityScreen.map_twoSidedP_stdGauss' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'IntegrityScreen.map_sq_zOfP_uniform' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'IntegrityScreen.map_invPhi_uniform' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'IntegrityScreen.sum_chiSq_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'IntegrityScreen.map_S_stdGauss' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'IntegrityScreen.D_and_S_null_laws' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'IntegrityScreen.naive_stouffer_ne_stdGauss' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+sha256 of built LeanSpec .olean files:
+  bf9ca3b67e7faeaeb4959897c7adb676672f71391182421d393791e30a29facd  Basic.olean
+  dab8e84bc44f2d119dbabfb0ab0f42f6cbf204f9730f7788c1169563346183e2  IntegrityScreen.olean
+
+.lake (7.6 GB) is not kept in the repository. Rebuild: `lake exe cache get && lake build`.

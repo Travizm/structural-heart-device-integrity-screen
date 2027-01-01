@@ -1,0 +1,572 @@
+{
+ "P100009": {
+  "labels": [],
+  "randomised": [
+   [
+    14,
+    "b Of the 184 patients randomized to Device, 178 received Device. Of the 95 patients randomized to Control, 80 underwent mitral valve surgery."
+   ],
+   [
+    15,
+    "The EVEREST II RCT was a prospective, randomized, controlled, multi-center study of 279"
+   ]
+  ]
+ },
+ "P120021": {
+  "labels": [
+   [
+    17,
+    "Table 6: Study Population Demographics and Baseline Characteristics \u2013 ITT Population"
+   ],
+   [
+    18,
+    "Table 7: Baseline Stroke Risk Factors - ITT Population"
+   ],
+   [
+    22,
+    "Table 15: Summary of primary endpoint analyses results (ITT population)"
+   ],
+   [
+    25,
+    "Table 16: Summary of primary endpoint analyses results (Per-Protocol population)"
+   ]
+  ],
+  "randomised": []
+ },
+ "P130009": {
+  "labels": [
+   [
+    25,
+    "Table 12: Patient Disposition at Follow-up (ITT Population)"
+   ]
+  ],
+  "randomised": [
+   [
+    57,
+    "Clinical data collected through non-randomized registries of the 29 mm SAPIEN XT"
+   ]
+  ]
+ },
+ "P180029": {
+  "labels": [
+   [
+    31,
+    "Table 11: VARC Events Through 30 Days and 1 Year; ITT Analysis Set, Binary Rates"
+   ],
+   [
+    32,
+    "Table 11: VARC Events Through 30 Days and 1 Year; ITT Analysis Set, Binary Rates"
+   ],
+   [
+    37,
+    "Table 15: Mortality and Stroke to 1 Year by Gender; ITT Analysis Set"
+   ]
+  ],
+  "randomised": [
+   [
+    17,
+    "912 randomized patients enrolled at 55 investigational sites in the US, Germany,"
+   ],
+   [
+    17,
+    "System. Subjects were randomized 2:1 to the Lotus Valve System (23 mm, 25 mm,"
+   ],
+   [
+    37,
+    "to Lotus and 146 were randomized to CoreValve. There were 463 female patients"
+   ],
+   [
+    39,
+    "the same as for the Lotus randomized controlled trial (RCT). A total of 50 subjects were enrolled at"
+   ]
+  ]
+ },
+ "P190023": {
+  "labels": [
+   [
+    22,
+    "(as shown in Table 12 below). Non-inferiority tests were performed in the ITT"
+   ],
+   [
+    23,
+    "summarized in Table 13 and Figure 5 below. The primary analysis was based on the ITT"
+   ],
+   [
+    25,
+    "Table 15: Study Population Demographics and Baseline Parameters (ITT population)"
+   ],
+   [
+    26,
+    "Table 15: Study Population Demographics and Baseline Parameters (ITT population)"
+   ],
+   [
+    27,
+    "the ITT and AT analysis populations are shown in Table 17, along with 95%"
+   ],
+   [
+    28,
+    "Intention-to-Treat (ITT) and As-Treated (AT) populations are shown in Table 18."
+   ]
+  ],
+  "randomised": [
+   [
+    16,
+    "included 750 randomized patients enrolled at 52 investigational sites in the United States"
+   ],
+   [
+    23,
+    "At the time of database lock, a total of 750 patients were randomized in the study,"
+   ],
+   [
+    24,
+    "Of the 750 randomized patients, 82.3% were alive and available for follow-up (i.e. not"
+   ],
+   [
+    37,
+    "There were 313 randomized patients (165 Portico valve and 148 CAV) with an"
+   ],
+   [
+    51,
+    "at 1 year) revealed event rates of 14.9% in the randomized Portico group and 13.4% in"
+   ]
+  ]
+ },
+ "P220003": {
+  "labels": [
+   [
+    18,
+    "Table 5: Visit Compliance (Randomized Cohort) - mITT (Safety) Population"
+   ],
+   [
+    18,
+    "Table 6: Visit Compliance (Registry Cohort) \u2013 Implanted Population"
+   ],
+   [
+    21,
+    "Table 8: Reasons for Prohibitive Risk (Randomized Cohort) - mITT (Safety) Population"
+   ],
+   [
+    23,
+    "Table 10: Anatomical Criteria (Registry Cohort) - Implanted Population"
+   ],
+   [
+    24,
+    "Table 11: MAEs at 30 Days (Randomized Cohort) - mITT (Safety) Population"
+   ]
+  ],
+  "randomised": [
+   [
+    16,
+    "The planned sample size was 300 patients for the randomized cohort and 150 patients for"
+   ],
+   [
+    16,
+    "of 300 patients in the randomized cohort and all patients would continue to be followed"
+   ],
+   [
+    16,
+    "2021. A total of 300 patients were enrolled in the randomized cohort and 98 patients in the"
+   ],
+   [
+    16,
+    "The first planned interim analysis of the randomized cohort included 180 patients (117 in the"
+   ],
+   [
+    18,
+    "At the time of database lock, of the randomized patients eligible for the 6-month visit, 94.5%"
+   ],
+   [
+    18,
+    "Randomized Cohort (N=180)"
+   ]
+  ]
+ },
+ "P230007": {
+  "labels": [
+   [
+    25,
+    "Table 10. Primary Analysis Result \u2013 Randomized Cohort ITT Population."
+   ],
+   [
+    26,
+    "Table 11. Summary of Powered Secondary Endpoint Results \u2013 Randomized Cohort ITT"
+   ],
+   [
+    28,
+    "Table 13. CEC-Adjudicated Adverse Events through 12 Months \u2013 Randomized Cohort ITT"
+   ],
+   [
+    35,
+    "Randomized Cohort ITT Population. At baseline, 59% of subjects in the device group"
+   ],
+   [
+    36,
+    "Table 17. Results of Echocardiographic Endpoints \u2013 Randomized Cohort ITT Population"
+   ]
+  ],
+  "randomised": [
+   [
+    12,
+    "The trial was to enroll up to 550 patients in the Randomized Cohort and up to 200 patients in"
+   ],
+   [
+    15,
+    "A sample size of 350 randomized patients was simulated to provide approximately 83% power"
+   ],
+   [
+    18,
+    "the Eligibility Committee and were randomized or had an attempted procedure, including 141"
+   ],
+   [
+    18,
+    "in the Roll-in Cohort, 572 in the Randomized Cohort, and 188 in the Single-Arm Cohort."
+   ],
+   [
+    18,
+    "Randomized Cohort and the first 100 patients with an attempted procedure in the Single-Arm"
+   ],
+   [
+    23,
+    "Demographics and Baseline Randomized Cohort (N=350) Single-Arm"
+   ]
+  ]
+ },
+ "P110021": {
+  "labels": [
+   [
+    21,
+    "7) Improved Quality of Life (QOL) from baseline at 30 days, 6 and 12 months (ITT)."
+   ]
+  ],
+  "randomised": [
+   [
+    27,
+    "close to those observed in the randomized study (18.45% and 28.52%, respectively)."
+   ],
+   [
+    49,
+    "The non-randomized Continued Access Protocolenrolled 843 transapical patients and 745"
+   ],
+   [
+    49,
+    "Randomized 104 4 4 3.8% 26 26 29.0%"
+   ],
+   [
+    49,
+    "Randomized 244 8 8 3.3% 46 46 22.2%"
+   ],
+   [
+    49,
+    "Randomized 104 6 6 5.8% 3 3 9.6%"
+   ],
+   [
+    49,
+    "Randomized 244 10 10 4.1% 1 I 4.6%"
+   ]
+  ]
+ },
+ "P100041": {
+  "labels": [],
+  "randomised": [
+   [
+    17,
+    "randomized into the study from May 11, 2007 through arch 16, 2009. The database for this"
+   ],
+   [
+    22,
+    "and As Treated (AT). Of the 358 patients in the inoperable cohort, 179 were randomized to"
+   ],
+   [
+    34,
+    "PARTNER IDE Cohort B 358 randomized 173 95.0% NAP 69.3%"
+   ],
+   [
+    34,
+    "PARTNER Cohort B Standard 358 randomized 0 97.2% NAP 49.3%"
+   ]
+  ]
+ },
+ "P140031S182": {
+  "labels": [
+   [
+    11,
+    "Table 1. The primary endpoint analysis was the ITT analysis."
+   ],
+   [
+    12,
+    "Table 2. Overall Study Compliance (ITT Population)"
+   ],
+   [
+    12,
+    "Table 3. Patient Demographics and Baseline Characteristics (ITT Population)"
+   ],
+   [
+    14,
+    "Table 4. Primary Endpoint Analysis (ITT Population)"
+   ],
+   [
+    17,
+    "Table 5. Superiority Testing of Secondary Endpoints (ITT Population)"
+   ],
+   [
+    18,
+    "Table 6. CEC-Adjudicated Adverse Events Through 2 Years (ITT Population)"
+   ]
+  ],
+  "randomised": [
+   [
+    11,
+    "At the time of database extract, a total of 901 patients were randomized in the study. The"
+   ],
+   [
+    11,
+    "All randomized patients. 455 446"
+   ]
+  ]
+ },
+ "P140031S085": {
+  "labels": [
+   [
+    11,
+    "(ITT), As Treated (AT), and Valve Implant (VI), as summarized in Table 1 and Figure 11."
+   ]
+  ],
+  "randomised": [
+   [
+    11,
+    "At the time of database lock, a total of 1000 patients were randomized in the study, including"
+   ],
+   [
+    11,
+    "All randomized patients. 503 497"
+   ]
+  ]
+ },
+ "P130021S033": {
+  "labels": [
+   [
+    13,
+    "in Table 2 and Figure 8. The primary analysis was the mITT analysis."
+   ],
+   [
+    16,
+    "Table 4: Patient Demographics and Baseline Characteristics \u2013 mITT Population"
+   ],
+   [
+    17,
+    "Table 5: All-Cause Mortality or Disabling Stroke at 24 Months - mITT Population"
+   ],
+   [
+    18,
+    "Table 6: All-Cause Mortality or Disabling Stroke at 24 Months - ITT and Implanted"
+   ],
+   [
+    25,
+    "Table 8: Adverse Events (0-24 Months) - mITT Population"
+   ],
+   [
+    34,
+    "Table 9: Procedural Data Summary for TAVR Subjects \u2013 mITT Population"
+   ]
+  ],
+  "randomised": [
+   [
+    8,
+    "1746 randomized patients. There were 87 investigational sites."
+   ],
+   [
+    13,
+    "At the time of database lock, a total of 1746 subjects were randomized in this study,"
+   ],
+   [
+    14,
+    "Intention-to-treat (ITT) All randomized subjects 867 879"
+   ]
+  ]
+ },
+ "P130021S058": {
+  "labels": [
+   [
+    13,
+    "Table 3: Overall Study Compliance (ITT Population)"
+   ],
+   [
+    23,
+    "Table 8: Patient Prosthesis Mismatch (Implanted Population)"
+   ]
+  ],
+  "randomised": [
+   [
+    6,
+    "2018 and included 1468 randomized patients. There were 86 investigational sites in the"
+   ],
+   [
+    10,
+    "At the time of database lock, a total of 1468 patients were randomized in this study,"
+   ],
+   [
+    11,
+    "Intention-to-treat (ITT) All randomized patients 734 734"
+   ],
+   [
+    13,
+    "Randomized 734 100.0% 1 0 9 0 0 2"
+   ],
+   [
+    13,
+    "Randomized 734 100.0% 4 1 45 2 0 1"
+   ]
+  ]
+ },
+ "P100009S028": {
+  "labels": [
+   [
+    13,
+    "Table 4: Patient Demographics and Baseline Characteristics (ITT Population)"
+   ],
+   [
+    19,
+    "Table 7: Summary of Hierarchical Secondary Endpoints (ITT Population)"
+   ],
+   [
+    23,
+    "Figure 8: KCCQ Overall Summary Score at Baseline and 12 Months (ITT"
+   ],
+   [
+    24,
+    "Figure 9: 6MWD at Baseline and 12 Months (ITT Population)"
+   ],
+   [
+    26,
+    "Figure 13: LVEDV Change from Baseline to 12 Months (ITT Population)"
+   ]
+  ],
+  "randomised": [
+   [
+    6,
+    "randomized patients. There were 78 investigational sites."
+   ],
+   [
+    11,
+    "At the time of database lock, a total of 614 subjects were randomized in this trial, including"
+   ],
+   [
+    11,
+    "Intention-to-Treat (ITT) All randomized subjects 302 312"
+   ],
+   [
+    30,
+    "and severe secondary MR. The trial randomized (1:1) a total of 304 subjects into two study"
+   ]
+  ]
+ },
+ "P220003S029": {
+  "labels": [
+   [
+    11,
+    "(Safety), mITT (Effectiveness), As-Treated (AT), and Per-Protocol (PP), as defined in Table"
+   ],
+   [
+    12,
+    "Table 2. Visit Compliance - mITT Population."
+   ],
+   [
+    13,
+    "Table 3. Patient Demographics and Baseline Characteristics - mITT Population."
+   ],
+   [
+    16,
+    "Table 4. Primary Endpoint Analysis - mITT Population."
+   ],
+   [
+    17,
+    "Table 6. Results of the Primary Endpoint Components at 6 Months - mITT Population"
+   ],
+   [
+    18,
+    "Table 7. Results of Hierarchically Tested Secondary Effectiveness Endpoints \u2013 mITT"
+   ]
+  ],
+  "randomised": [
+   [
+    10,
+    "A sample size of 450 randomized patients was simulated to provide greater than 85%"
+   ],
+   [
+    11,
+    "At the time of database extract, a total of 450 patients were randomized in the trial, including"
+   ],
+   [
+    12,
+    "Intent-to-Treat (ITT) All randomized patients. Analysis was based on 302 148"
+   ],
+   [
+    12,
+    "At the time of database lock, of the randomized patients eligible for the 6-month visit, 95.3%"
+   ]
+  ]
+ },
+ "P130009S057": {
+  "labels": [
+   [
+    12,
+    "of the ITT population are presented in Table 2. Among the SAPIEN XT population, 775"
+   ],
+   [
+    12,
+    "Table 2: Demographics and Baseline Characteristics (ITT Population)"
+   ],
+   [
+    14,
+    "stroke at 2 years and each component are presented for the ITT population in Table 3"
+   ],
+   [
+    14,
+    "Table 3: All-Cause Death or Disabling (Major) Stroke at 2 Years (ITT Population)"
+   ],
+   [
+    17,
+    "method for multiple tests are presented for the ITT population in Table 5 and for the"
+   ],
+   [
+    21,
+    "in Table 11 for the ITT population."
+   ]
+  ],
+  "randomised": []
+ },
+ "P130021S002": {
+  "labels": [
+   [
+    14,
+    "Table 4: Demographics of the Study Population (ITT)"
+   ],
+   [
+    17,
+    "Table 5: Primary Endpoint: All-Cause Mortality at 12 Months \u2013 As Treated Population"
+   ],
+   [
+    18,
+    "Table 6: Primary Endpoint: All-Cause Mortality \u2013 As Treated Population"
+   ],
+   [
+    18,
+    "Implanted, and Per Protocol populations, as presented in Tables 7 - 10 and"
+   ],
+   [
+    19,
+    "Table 8: Primary Endpoint: All-Cause Mortality \u2013 Intent-to-Treat Population"
+   ],
+   [
+    20,
+    "Table 9: Primary Endpoint: All-Cause Mortality \u2013 Implanted Population"
+   ]
+  ],
+  "randomised": [
+   [
+    7,
+    "enrolled into the trial, 394 were randomized to TAVR (330 for iliofemoral and 64 for"
+   ]
+  ]
+ }
+}

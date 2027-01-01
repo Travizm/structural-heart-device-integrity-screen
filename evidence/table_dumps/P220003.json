@@ -1,0 +1,2326 @@
+[
+ {
+  "page": 18,
+  "n_rows": 9,
+  "header": [
+   [
+    "",
+    "Randomized Cohort (N=180)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "30 Days",
+    "",
+    "6 Months",
+    ""
+   ],
+   [
+    "Visit Status",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Randomized Cohort (N=180)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "30 Days",
+    "",
+    "6 Months",
+    ""
+   ],
+   [
+    "Visit Status",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "PASCAL",
+    "MitraClip",
+    "PASCAL",
+    "MitraClip"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N=117)",
+    "(N=63)",
+    "(N=117)",
+    "(N=63)"
+   ],
+   [
+    "Ineligible for visit",
+    "1",
+    "1",
+    "7",
+    "4"
+   ],
+   [
+    "Eligible for visit*",
+    "116",
+    "62",
+    "110",
+    "59"
+   ],
+   [
+    "Follow-up visit completed\u2020",
+    "98.3% (114/116)",
+    "100.0% (62/62)",
+    "94.5% (104/110)",
+    "94.9% (56/59)"
+   ]
+  ]
+ },
+ {
+  "page": 18,
+  "n_rows": 7,
+  "header": [
+   [
+    "",
+    "Registry Cohort (N=92)",
+    ""
+   ],
+   [
+    "Visit Status",
+    "",
+    ""
+   ],
+   [
+    "",
+    "30 Days",
+    "6 Months"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Registry Cohort (N=92)",
+    ""
+   ],
+   [
+    "Visit Status",
+    "",
+    ""
+   ],
+   [
+    "",
+    "30 Days",
+    "6 Months"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "Ineligible for visit",
+    "1",
+    "6"
+   ],
+   [
+    "Eligible for visit*",
+    "91",
+    "86"
+   ],
+   [
+    "Follow-up visit completed\u2020",
+    "96.7% (88/91)",
+    "90.7% (78/86)"
+   ]
+  ]
+ },
+ {
+  "page": 19,
+  "n_rows": 37,
+  "header": [
+   [
+    "",
+    "Randomized Cohort Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "Demographics and Baseline",
+    "(N=180)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "p-value\u2020"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Randomized Cohort Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "Demographics and Baseline",
+    "(N=180)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "p-value\u2020"
+   ],
+   [
+    "Characteristics",
+    "PASCAL",
+    "MitraClip",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N=117)",
+    "(N=63)",
+    ""
+   ],
+   [
+    "Age (years)",
+    "81.1 \u00b1 6.87 (117)",
+    "81.2 \u00b1 6.24 (63)",
+    "0.926"
+   ],
+   [
+    "Sex at birth",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Male",
+    "66.7% (78/117)",
+    "68.3% (43/63)",
+    "0.869"
+   ],
+   [
+    "Race",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Asian",
+    "4.3% (5/117)",
+    "1.6% (1/63)",
+    "0.598"
+   ],
+   [
+    "Black or African American",
+    "2.6% (3/117)",
+    "3.2% (2/63)",
+    ""
+   ],
+   [
+    "White",
+    "71.8% (84/117)",
+    "76.2% (48/63)",
+    ""
+   ],
+   [
+    "Other",
+    "2.6% (3/117)",
+    "0.0% (0/63)",
+    ""
+   ],
+   [
+    "Not available\u2021",
+    "18.8% (22/117)",
+    "19.0% (12/63)",
+    ""
+   ],
+   [
+    "Body mass index (kg/m\u00b2)",
+    "25.9 \u00b1 5.40 (117)",
+    "26.2 \u00b1 4.82 (63)",
+    "0.499"
+   ],
+   [
+    "New York Heart Association (NYHA) functional class",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Class I",
+    "0.9% (1/117)",
+    "0.0% (0/63)",
+    "0.573"
+   ],
+   [
+    "Class II",
+    "38.5% (45/117)",
+    "38.1% (24/63)",
+    ""
+   ],
+   [
+    "Class III",
+    "57.3% (67/117)",
+    "54.0% (34/63)",
+    ""
+   ],
+   [
+    "Class IV",
+    "3.4% (4/117)",
+    "7.9% (5/63)",
+    ""
+   ],
+   [
+    "Left ventricular ejection fraction (LVEF; %)",
+    "59.6 \u00b1 8.68 (117)",
+    "58.3 \u00b1 9.04 (63)",
+    "0.346"
+   ],
+   [
+    "Society of Thoracic Surgeons (STS) score for mitral valve replacement (%)",
+    "5.7 \u00b1 3.27 (117)",
+    "5.1 \u00b1 2.58 (63)",
+    "0.437"
+   ],
+   [
+    "STS score for mitral valve repair (%)",
+    "4.1 \u00b1 2.82 (117)",
+    "3.6 \u00b1 2.16 (63)",
+    "0.476"
+   ],
+   [
+    "European System for Cardiac Operative Risk Evaluation (EuroSCORE) II (%)",
+    "3.9 \u00b1 2.93 (117)",
+    "4.1 \u00b1 3.09 (63)",
+    "0.736"
+   ],
+   [
+    "Clinical frailty total score\u00a7",
+    "",
+    "",
+    ""
+   ],
+   [
+    "\u0094\u0003\u0016",
+    "17.9% (21/117)",
+    "15.9% (10/63)",
+    "0.837"
+   ],
+   [
+    "> 3",
+    "82.1% (96/117)",
+    "84.1% (53/63)",
+    ""
+   ],
+   [
+    "Cardiomyopathy",
+    "13.7% (16/117)",
+    "17.5% (11/63)",
+    "0.517"
+   ],
+   [
+    "Coronary artery disease \u0095\u0003\u0018\u0013\b\u0003VWHQRVLV",
+    "39.3% (46/117)",
+    "39.7% (25/63)",
+    "1.000"
+   ],
+   [
+    "Hypertension",
+    "83.8% (98/117)",
+    "90.5% (57/63)",
+    "0.263"
+   ],
+   [
+    "Myocardial infarction",
+    "16.2% (19/117)",
+    "11.1% (7/63)",
+    "0.385"
+   ],
+   [
+    "Stroke",
+    "7.7% (9/117)",
+    "1.6% (1/63)",
+    "0.169"
+   ],
+   [
+    "Atrial fibrillation",
+    "57.3% (67/117)",
+    "60.3% (38/63)",
+    "0.752"
+   ],
+   [
+    "Pacemaker/implantable cardioverter defibrillator",
+    "6.0% (7/117)",
+    "14.3% (9/63)",
+    "0.096"
+   ],
+   [
+    "Percutaneous coronary intervention (PCI)/stent",
+    "23.1% (27/117)",
+    "22.2% (14/63)",
+    "1.000"
+   ],
+   [
+    "Total number of open-heart surgeries (valve and coronary artery bypass graft)",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 20,
+  "n_rows": 27,
+  "header": [
+   [
+    "",
+    "Randomized Cohort Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "Demographics and Baseline",
+    "(N=180)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "p-value\u2020"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Randomized Cohort Summary Statistics*",
+    "",
+    ""
+   ],
+   [
+    "Demographics and Baseline",
+    "(N=180)",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "p-value\u2020"
+   ],
+   [
+    "Characteristics",
+    "PASCAL",
+    "MitraClip",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N=117)",
+    "(N=63)",
+    ""
+   ],
+   [
+    "0",
+    "87.2% (102/117)",
+    "90.5% (57/63)",
+    "0.873"
+   ],
+   [
+    "1",
+    "12.0% (14/117)",
+    "9.5% (6/63)",
+    ""
+   ],
+   [
+    "2",
+    "0.9% (1/117)",
+    "0.0% (0/63)",
+    ""
+   ],
+   [
+    "Chronic obstructive pulmonary disease (COPD)",
+    "17.1% (20/117)",
+    "19.0% (12/63)",
+    "0.838"
+   ],
+   [
+    "Home oxygen use",
+    "5.1% (6/117)",
+    "4.8% (3/63)",
+    "1.000"
+   ],
+   [
+    "Diabetes",
+    "16.2% (19/117)",
+    "23.8% (15/63)",
+    "0.235"
+   ],
+   [
+    "Renal insufficiency or failure",
+    "35.0% (41/117)",
+    "42.9% (27/63)",
+    "0.335"
+   ],
+   [
+    "Stage I (eGFR >=90)",
+    "0.0% (0/117)",
+    "0.0% (0/63)",
+    "-"
+   ],
+   [
+    "Stage II (eGFR 60-89)",
+    "5.1% (6/117)",
+    "4.8% (3/63)",
+    "1.000"
+   ],
+   [
+    "Stage III (eGFR 30-59)",
+    "28.2% (33/117)",
+    "36.5% (23/63)",
+    "0.311"
+   ],
+   [
+    "Stage IV (eGFR 15-29)",
+    "1.7% (2/117)",
+    "1.6% (1/63)",
+    "1.000"
+   ],
+   [
+    "Stage V (eGFR <15)",
+    "0.0% (0/117)",
+    "0.0% (0/63)",
+    "-"
+   ],
+   [
+    "History of renal replacement therapy (e.g., dialysis)",
+    "0.9% (1/117)",
+    "0.0% (0/63)",
+    "1.000"
+   ],
+   [
+    "COVID-19",
+    "0.9% (1/111)",
+    "1.7% (1/59)",
+    "1.000"
+   ],
+   [
+    "Mitral regurgitation (MR) sHYHULW\\\u0003\u0095\u0003 \u0016\u000e\u0003DW\u0003baseline\u06c5",
+    "100.0% (117/117)",
+    "100.0% (63/63)",
+    "-"
+   ],
+   [
+    "Number of hospitalizations for heart failure in the last 12 months",
+    "",
+    "",
+    ""
+   ],
+   [
+    "0",
+    "65.8% (77/117)",
+    "60.3% (38/63)",
+    "0.736"
+   ],
+   [
+    "1",
+    "23.1% (27/117)",
+    "30.2% (19/63)",
+    ""
+   ],
+   [
+    "2",
+    "7.7% (9/117)",
+    "7.9% (5/63)",
+    ""
+   ],
+   [
+    "3",
+    "3.4% (4/117)",
+    "1.6% (1/63)",
+    ""
+   ],
+   [
+    "Total number of days hospitalized for heart failure in the last 12 months (for those who had heart failure hospitalization)",
+    "8.6 \u00b1 6.87 (38)",
+    "8.0 \u00b1 6.73 (25)",
+    "0.678"
+   ]
+  ]
+ },
+ {
+  "page": 21,
+  "n_rows": 17,
+  "header": [
+   [
+    "",
+    "Summary Statistics\u2020",
+    ""
+   ],
+   [
+    "Prohibitive Risk Factors*",
+    "PASCAL",
+    "MitraClip"
+   ],
+   [
+    "",
+    "(N=117)",
+    "(N=63)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Summary Statistics\u2020",
+    ""
+   ],
+   [
+    "Prohibitive Risk Factors*",
+    "PASCAL",
+    "MitraClip"
+   ],
+   [
+    "",
+    "(N=117)",
+    "(N=63)"
+   ],
+   [
+    "Society of Thoracic Surgeons (STS) predicted mortality risk score for mitral valve replacement: \u0095\u001b\b",
+    "21.4% (25/117)",
+    "14.3% (9/63)"
+   ],
+   [
+    "STS predicted mortality risk score for mitral valve repair: \u0095\u0019\b\u0003",
+    "17.9% (21/117)",
+    "9.5% (6/63)"
+   ],
+   [
+    "Porcelain aorta or extensively calcified ascending aorta",
+    "1.7% (2/117)",
+    "0.0% (0/63)"
+   ],
+   [
+    "Frailty (assessed by in-person cardiac surgeon consultation)",
+    "84.6% (99/117)",
+    "90.5% (57/63)"
+   ],
+   [
+    "Hostile chest",
+    "6.0% (7/117)",
+    "6.3% (4/63)"
+   ],
+   [
+    "Severe liver disease/cirrhosis (Model for End-Stage Liver Disease score >12)",
+    "0.0% (0/117)",
+    "1.6% (1/63)"
+   ],
+   [
+    "Severe pulmonary hypertension (systolic pulmonary artery pressure > 2/3 systemic pressure)",
+    "2.6% (3/117)",
+    "4.8% (3/63)"
+   ],
+   [
+    "Right ventricular dysfunction",
+    "0.9% (1/117)",
+    "1.6% (1/63)"
+   ],
+   [
+    "Chemotherapy for malignancy",
+    "1.7% (2/117)",
+    "1.6% (1/63)"
+   ],
+   [
+    "Immobility",
+    "11.1% (13/117)",
+    "12.7% (8/63)"
+   ],
+   [
+    "Acquired immunodeficiency syndrome (AIDS)",
+    "0.0% (0/117)",
+    "0.0% (0/63)"
+   ],
+   [
+    "High risk of aspiration",
+    "3.4% (4/117)",
+    "7.9% (5/63)"
+   ],
+   [
+    "Internal mammary artery (IMA) at high risk of injury",
+    "1.7% (2/117)",
+    "0.0% (0/63)"
+   ],
+   [
+    "Other",
+    "28.2% (33/117)",
+    "22.2% (14/63)"
+   ]
+  ]
+ },
+ {
+  "page": 21,
+  "n_rows": 9,
+  "header": [
+   [
+    "",
+    "Registry Cohort"
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*"
+   ],
+   [
+    "",
+    "(N=92)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Registry Cohort"
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*"
+   ],
+   [
+    "",
+    "(N=92)"
+   ],
+   [
+    "Age (years)",
+    "81.4 \u00b1 6.41 (92)"
+   ],
+   [
+    "Sex at birth",
+    ""
+   ],
+   [
+    "Male",
+    "62.0% (57/92)"
+   ],
+   [
+    "Race",
+    ""
+   ],
+   [
+    "Asian",
+    "3.3% (3/92)"
+   ],
+   [
+    "Black or African American",
+    "4.3% (4/92)"
+   ]
+  ]
+ },
+ {
+  "page": 22,
+  "n_rows": 42,
+  "header": [
+   [
+    "",
+    "Registry Cohort"
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*"
+   ],
+   [
+    "",
+    "(N=92)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Registry Cohort"
+   ],
+   [
+    "Demographics and Baseline Characteristics",
+    "Summary Statistics*"
+   ],
+   [
+    "",
+    "(N=92)"
+   ],
+   [
+    "White",
+    "72.8% (67/92)"
+   ],
+   [
+    "Other",
+    "4.3% (4/92)"
+   ],
+   [
+    "Not available\u2020",
+    "15.2% (14/92)"
+   ],
+   [
+    "Body mass index (kg/m\u00b2)",
+    "25.5 \u00b1 4.43 (92)"
+   ],
+   [
+    "New York Heart Association (NYHA) functional class",
+    ""
+   ],
+   [
+    "Class I",
+    "3.3% (3/92)"
+   ],
+   [
+    "Class II",
+    "28.3% (26/92)"
+   ],
+   [
+    "Class III",
+    "64.1% (59/92)"
+   ],
+   [
+    "Class IV",
+    "4.3% (4/92)"
+   ],
+   [
+    "Left ventricular ejection fraction (LVEF; %)",
+    "58.7 \u00b1 10.58 (92)"
+   ],
+   [
+    "Society of Thoracic Surgeons (STS) score for mitral valve replacement (%)",
+    "6.6 \u00b1 4.90 (92)"
+   ],
+   [
+    "STS score for mitral valve repair (%)",
+    "4.6 \u00b1 4.07 (92)"
+   ],
+   [
+    "European System for Cardiac Operative Risk Evaluation (EuroSCORE) II (%)",
+    "5.0 \u00b1 4.34 (92)"
+   ],
+   [
+    "Clinical frailty total score\u2021",
+    ""
+   ],
+   [
+    "\u0094\u0003\u0016",
+    "17.4% (16/92)"
+   ],
+   [
+    "> 3",
+    "82.6% (76/92)"
+   ],
+   [
+    "Cardiomyopathy",
+    "19.6% (18/92)"
+   ],
+   [
+    "Coronary artery disease \u0095\u0003\u0018\u0013\b\u0003VWHQRVLV",
+    "43.5% (40/92)"
+   ],
+   [
+    "Hypertension",
+    "83.7% (77/92)"
+   ],
+   [
+    "Myocardial infarction",
+    "16.3% (15/92)"
+   ],
+   [
+    "Stroke",
+    "5.4% (5/92)"
+   ],
+   [
+    "Atrial fibrillation",
+    "68.5% (63/92)"
+   ],
+   [
+    "Pacemaker/implantable cardioverter defibrillator",
+    "16.3% (15/92)"
+   ],
+   [
+    "Percutaneous coronary intervention (PCI)/stent",
+    "21.7% (20/92)"
+   ],
+   [
+    "Total number of open-heart surgeries (valve and coronary artery bypass graft)",
+    ""
+   ],
+   [
+    "0",
+    "81.5% (75/92)"
+   ],
+   [
+    "1",
+    "17.4% (16/92)"
+   ],
+   [
+    "2",
+    "1.1% (1/92)"
+   ],
+   [
+    "Chronic obstructive pulmonary disease (COPD)",
+    "14.1% (13/92)"
+   ],
+   [
+    "Home oxygen use",
+    "7.6% (7/92)"
+   ],
+   [
+    "Diabetes",
+    "19.6% (18/92)"
+   ],
+   [
+    "Renal insufficiency or failure",
+    "51.1% (47/92)"
+   ],
+   [
+    "Stage I (eGFR >=90)",
+    "0.0% (0/92)"
+   ],
+   [
+    "Stage II (eGFR 60-89)",
+    "5.4% (5/92)"
+   ],
+   [
+    "Stage III (eGFR 30-59)",
+    "39.1% (36/92)"
+   ],
+   [
+    "Stage IV (eGFR 15-29)",
+    "6.5% (6/92)"
+   ],
+   [
+    "Stage V (eGFR <15)",
+    "0.0% (0/92)"
+   ],
+   [
+    "History of renal replacement therapy (e.g., dialysis)",
+    "0.0% (0/92)"
+   ],
+   [
+    "COVID-19",
+    "3.4% (3/89)"
+   ]
+  ]
+ },
+ {
+  "page": 23,
+  "n_rows": 9,
+  "header": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Registry Cohort Summary Statistics* (N=92)"
+   ],
+   [
+    "0LWUDO\u0003UHJXUJLWDWLRQ\u0003 05 \u0003VHYHULW\\\u0003\u0095\u0003\u0016\u000e\u0003DW\u0003EDVHOLQH\u00a7",
+    "100.0% (92/92)"
+   ],
+   [
+    "Number of hospitalizations for heart failure in the last 12 months",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Demographics and Baseline Characteristics",
+    "Registry Cohort Summary Statistics* (N=92)"
+   ],
+   [
+    "0LWUDO\u0003UHJXUJLWDWLRQ\u0003 05 \u0003VHYHULW\\\u0003\u0095\u0003\u0016\u000e\u0003DW\u0003EDVHOLQH\u00a7",
+    "100.0% (92/92)"
+   ],
+   [
+    "Number of hospitalizations for heart failure in the last 12 months",
+    ""
+   ],
+   [
+    "0",
+    "62.6% (57/91)"
+   ],
+   [
+    "1",
+    "23.1% (21/91)"
+   ],
+   [
+    "2",
+    "8.8% (8/91)"
+   ],
+   [
+    "3",
+    "4.4% (4/91)"
+   ],
+   [
+    "4",
+    "1.1% (1/91)"
+   ],
+   [
+    "Total number of days hospitalized for heart failure in the last 12 months (for those who had heart failure hospitalization)",
+    "7.9 \u00b1 8.49 (33)"
+   ]
+  ]
+ },
+ {
+  "page": 23,
+  "n_rows": 14,
+  "header": [
+   [
+    "",
+    "Summary"
+   ],
+   [
+    "Anatomical Criteria",
+    "Statistics*"
+   ],
+   [
+    "",
+    "(N=92)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Summary"
+   ],
+   [
+    "Anatomical Criteria",
+    "Statistics*"
+   ],
+   [
+    "",
+    "(N=92)"
+   ],
+   [
+    "Presence of two or more independent significant jets",
+    "42.4% (39/92)"
+   ],
+   [
+    "Evidence of severe bileaflet/multi-scallop prolapse involvement",
+    "17.4% (16/92)"
+   ],
+   [
+    "Mitral valve orifice area <4.0 cm\u00b2",
+    "15.2% (14/92)"
+   ],
+   [
+    "Large flail gap (>10 mm) and/or large flail width (>15 mm)\u2020",
+    "13.0% (12/92)"
+   ],
+   [
+    "Presence of one significant jet in the commissural area",
+    "12.0% (11/92)"
+   ],
+   [
+    "Presence of significant cleft or perforation in the grasping area",
+    "6.5% (6/92)"
+   ],
+   [
+    "Leaflet mobility length <8 mm",
+    "4.3% (4/92)"
+   ],
+   [
+    "Evidence of moderate to severe calcification in the grasping area",
+    "4.3% (4/92)"
+   ],
+   [
+    "History of endocarditis and significant tissue defects in the leaflet\u2020",
+    "1.1% (1/92)"
+   ],
+   [
+    "Total number of anatomical criteria met",
+    ""
+   ],
+   [
+    "1",
+    "83.7% (77/92)"
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "n_rows": 7,
+  "header": [
+   [
+    "",
+    "Rate*",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Discharge",
+    "",
+    "30 Days",
+    "",
+    "6 Months",
+    ""
+   ],
+   [
+    "Event",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Rate*",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Discharge",
+    "",
+    "30 Days",
+    "",
+    "6 Months",
+    ""
+   ],
+   [
+    "Event",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "PASCAL",
+    "MitraClip",
+    "PASCAL",
+    "MitraClip",
+    "PASCAL",
+    "MitraClip"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N=117)",
+    "(N=63)",
+    "(N=117)",
+    "(N=63)",
+    "(N=117)",
+    "(N=63)"
+   ],
+   [
+    "complications requiring surgery",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "n_rows": 12,
+  "header": [
+   [
+    "",
+    "Rate* (N=92)",
+    "",
+    ""
+   ],
+   [
+    "Event",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Discharge",
+    "30 Days",
+    "6 Months"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Rate* (N=92)",
+    "",
+    ""
+   ],
+   [
+    "Event",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Discharge",
+    "30 Days",
+    "6 Months"
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Major adverse events",
+    "-",
+    "-",
+    "12.0% (15, 11)"
+   ],
+   [
+    "All-cause mortality",
+    "-",
+    "2.2% (2, 2)",
+    "6.5% (6, 6)"
+   ],
+   [
+    "Heart failure hospitalization",
+    "-",
+    "5.5% (6, 5)",
+    "6.6% (9, 6)"
+   ],
+   [
+    "New onset of permanent atrial fibrillation",
+    "-",
+    "0% (0, 0)",
+    "-"
+   ],
+   [
+    "Non-elective mitral valve re-intervention (either percutaneous or surgical)",
+    "-",
+    "-",
+    "1.1% (1, 1)"
+   ],
+   [
+    "Residual atrial septal defect; % (n/Total N)",
+    "-",
+    "80.6% (50/62)",
+    "73.7% (28/38)"
+   ],
+   [
+    "Transfusion of \u00952 units of whole blood or packed red blood cells; % (n/Total N)",
+    "2.2% (2/92)",
+    "-",
+    "-"
+   ],
+   [
+    "Gastrointestinal complications requiring surgery",
+    "-",
+    "0% (0, 0)",
+    "-"
+   ]
+  ]
+ },
+ {
+  "page": 28,
+  "n_rows": 5,
+  "header": [
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 31,
+  "n_rows": 7,
+  "header": [
+   [
+    "",
+    "30 Days",
+    "",
+    "",
+    "",
+    "6 Months",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "PASCAL",
+    "",
+    "MitraClip",
+    "",
+    "PASCAL",
+    "",
+    "MitraClip",
+    ""
+   ],
+   [
+    "Event",
+    "(N=117)",
+    "",
+    "(N=63)",
+    "",
+    "(N=117)",
+    "",
+    "(N=63)",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "30 Days",
+    "",
+    "",
+    "",
+    "6 Months",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "PASCAL",
+    "",
+    "MitraClip",
+    "",
+    "PASCAL",
+    "",
+    "MitraClip",
+    ""
+   ],
+   [
+    "Event",
+    "(N=117)",
+    "",
+    "(N=63)",
+    "",
+    "(N=117)",
+    "",
+    "(N=63)",
+    ""
+   ],
+   [
+    "",
+    "No.",
+    "Patients",
+    "No.",
+    "Patients",
+    "No.",
+    "Patients",
+    "No.",
+    "Patients"
+   ],
+   [
+    "",
+    "Events",
+    "% (n/N)",
+    "Events",
+    "% (n/N)",
+    "Events",
+    "% (n/N)",
+    "Events",
+    "% (n/N)"
+   ],
+   [
+    "Acute kidney injury",
+    "1",
+    "0.9% (1/117)",
+    "0",
+    "0.0% (0/63)",
+    "1",
+    "0.9% (1/117)",
+    "0",
+    "0.0% (0/63)"
+   ],
+   [
+    "Anemia",
+    "0",
+    "0.0% (0/117)",
+    "1",
+    "1.6% (1/63)",
+    "0",
+    "0.0% (0/117)",
+    "1",
+    "1.6% (1/63)"
+   ]
+  ]
+ },
+ {
+  "page": 33,
+  "n_rows": 16,
+  "header": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 34,
+  "n_rows": 13,
+  "header": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 35,
+  "n_rows": 10,
+  "header": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 35,
+  "n_rows": 13,
+  "header": [
+   [
+    "",
+    "",
+    "Summary Statistic*",
+    ""
+   ],
+   [
+    "Parameter",
+    "Visit",
+    "PASCAL",
+    "MitraClip"
+   ],
+   [
+    "",
+    "",
+    "(N=117)",
+    "(N=63)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "Summary Statistic*",
+    ""
+   ],
+   [
+    "Parameter",
+    "Visit",
+    "PASCAL",
+    "MitraClip"
+   ],
+   [
+    "",
+    "",
+    "(N=117)",
+    "(N=63)"
+   ],
+   [
+    "Left ventricular end-diastolic diameter (LVEDD; mm)",
+    "Baseline",
+    "57.1 \u00b1 6.54 (117)",
+    "57.4 \u00b1 6.50 (63)"
+   ],
+   [
+    "",
+    "Discharge\u2020",
+    "54.2 \u00b1 6.72 (111)",
+    "56.0 \u00b1 5.77 (59)"
+   ],
+   [
+    "",
+    "30 days",
+    "53.2 \u00b1 6.58 (108)",
+    "54.8 \u00b1 6.43 (59)"
+   ],
+   [
+    "",
+    "6 months",
+    "51.5 \u00b1 8.02 (89)",
+    "53.5 \u00b1 6.39 (50)"
+   ],
+   [
+    "Left ventricular end-systolic diameter (LVESD; mm)",
+    "Baseline",
+    "38.3 \u00b1 7.66 (116)",
+    "39.8 \u00b1 7.83 (62)"
+   ],
+   [
+    "",
+    "Discharge\u2020",
+    "38.0 \u00b1 7.62 (108)",
+    "40.3 \u00b1 7.44 (58)"
+   ],
+   [
+    "",
+    "30 days",
+    "37.3 \u00b1 7.21 (106)",
+    "40.0 \u00b1 9.80 (58)"
+   ],
+   [
+    "",
+    "6 months",
+    "36.0 \u00b1 7.25 (88)",
+    "37.4 \u00b1 6.92 (49)"
+   ],
+   [
+    "Ejection fraction (%)",
+    "Baseline",
+    "59.6 \u00b1 8.68 (117)",
+    "58.3 \u00b1 9.04 (63)"
+   ],
+   [
+    "",
+    "Discharge\u2020",
+    "57.1 \u00b1 7.97 (116)",
+    "54.8 \u00b1 8.98 (62)"
+   ]
+  ]
+ },
+ {
+  "page": 36,
+  "n_rows": 9,
+  "header": [
+   [
+    "",
+    "",
+    "Summary Statistic*",
+    ""
+   ],
+   [
+    "Parameter",
+    "Visit",
+    "PASCAL",
+    "MitraClip"
+   ],
+   [
+    "",
+    "",
+    "(N=117)",
+    "(N=63)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "Summary Statistic*",
+    ""
+   ],
+   [
+    "Parameter",
+    "Visit",
+    "PASCAL",
+    "MitraClip"
+   ],
+   [
+    "",
+    "",
+    "(N=117)",
+    "(N=63)"
+   ],
+   [
+    "",
+    "30 days",
+    "57.7 \u00b1 7.34 (108)",
+    "55.4 \u00b1 8.27 (62)"
+   ],
+   [
+    "",
+    "6 months",
+    "56.4 \u00b1 7.71 (95)",
+    "55.8 \u00b1 7.27 (52)"
+   ],
+   [
+    "Transmitral antegrade mean gradient (mmHg)",
+    "Baseline",
+    "2.5 \u00b1 1.14 (113)",
+    "2.4 \u00b1 1.06 (59)"
+   ],
+   [
+    "",
+    "Discharge\u2020",
+    "3.8 \u00b1 1.54 (115)",
+    "3.6 \u00b1 1.36 (62)"
+   ],
+   [
+    "",
+    "30 days",
+    "3.7 \u00b1 1.67 (108)",
+    "3.6 \u00b1 1.56 (62)"
+   ],
+   [
+    "",
+    "6 months",
+    "3.7 \u00b1 1.68 (92)",
+    "3.4 \u00b1 1.33 (51)"
+   ]
+  ]
+ }
+]

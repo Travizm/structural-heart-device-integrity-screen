@@ -1,0 +1,2237 @@
+[
+ {
+  "page": 15,
+  "n_rows": 38,
+  "header": [
+   [
+    "",
+    "RCT",
+    "RCT Surgery",
+    ""
+   ],
+   [
+    "",
+    "MitraClip",
+    "Control",
+    ""
+   ],
+   [
+    "Baseline Characteristic",
+    "",
+    "",
+    "p-value"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "RCT",
+    "RCT Surgery",
+    ""
+   ],
+   [
+    "",
+    "MitraClip",
+    "Control",
+    ""
+   ],
+   [
+    "Baseline Characteristic",
+    "",
+    "",
+    "p-value"
+   ],
+   [
+    "",
+    "% (n/N)",
+    "% (n/N)",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N = 184)",
+    "(N = 95)",
+    ""
+   ],
+   [
+    "Age (years), Mean \u00b1 SD (N)",
+    "67.3\u00b112.8 (184)",
+    "65.7\u00b112.9 (95)",
+    "0.321"
+   ],
+   [
+    "Patients over 75 years of age",
+    "29.9% (55/184)",
+    "27.4% (26/95)",
+    "0.679"
+   ],
+   [
+    "Female Gender",
+    "37.5% (69/184)",
+    "33.7% (32/95)",
+    "0.600"
+   ],
+   [
+    "Coronary Artery Disease",
+    "47.0% (86/183)",
+    "46.3% (44/95)",
+    ">0.99"
+   ],
+   [
+    "Prior Myocardial Infarction",
+    "21.9% (40/183)",
+    "21.3% (20/94)",
+    ">0.99"
+   ],
+   [
+    "Atrial Fibrillation History",
+    "33.7% (59/175)",
+    "39.3% (35/89)",
+    "0.415"
+   ],
+   [
+    "Prior Stroke",
+    "1.6% (3/184)",
+    "3.2% (3/95)",
+    "0.413"
+   ],
+   [
+    "Diabetes",
+    "7.6% (14/184)",
+    "10.5% (10/95)",
+    "0.500"
+   ],
+   [
+    "Moderate to Severe Renal Disease",
+    "3.3% (6/184)",
+    "2.1% (2/95)",
+    "0.720"
+   ],
+   [
+    "Chronic Obstructive Pulmonary Disease (w/ or w/o Home O ) 2",
+    "14.8% (27/183)",
+    "14.7% (14/95)",
+    ">0.99"
+   ],
+   [
+    "Previous Cardiovascular Surgery",
+    "22.3% (41/184)",
+    "18.9% (18/95)",
+    "0.541"
+   ],
+   [
+    "Previous Percutaneous Coronary Intervention",
+    "24.0% (44/183)",
+    "15.8% (15/95)",
+    "0.124"
+   ],
+   [
+    "NYHA Class III/IV Heart Failure",
+    "51.1% (94/184)",
+    "47.4% (45/95)",
+    "0.614"
+   ],
+   [
+    "Functional MR Etiology",
+    "26.6% (49/184)",
+    "27.4% (26/95)",
+    "0.888"
+   ],
+   [
+    "LV Ejection Fraction (%), Mean \u00b1 SD (N)",
+    "60.0\u00b110.1 (182)",
+    "60.6\u00b111.0 (95)",
+    "0.649"
+   ],
+   [
+    "LV Internal Diameter systole (cm), Mean \u00b1 SD (N)",
+    "3.7\u00b10.9 (181)",
+    "3.5\u00b10.8 (94)",
+    "0.161"
+   ],
+   [
+    "30-Day Safety (Major Adverse Eventa) Endpoint Results",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Intention to Treat Analysis (Superiority \uf064 = 2%)",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "p-value"
+   ],
+   [
+    "Safety Endpoint (%)",
+    "15.0% (27/180)",
+    "47.9% (45/94)",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "(Superiority)"
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Difference (MitraClip \u2013 Surgery), 95% CI",
+    "-32.9% (-45.0%, -20.7%)",
+    "",
+    "< 0.0001"
+   ],
+   [
+    "12-Month Effectiveness Endpoint Results",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Per Protocol Analysis",
+    "",
+    "",
+    "p-value"
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "(Margin of decreased effectiveness: \uf064 = -31%)",
+    "",
+    "",
+    "(Non-inferiority b)"
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Freedom from death, MV surgery or re-op and MR > 2+, n (%)c",
+    "72.4% (97/134)",
+    "87.8% (65/74)",
+    ""
+   ],
+   [
+    "MitraClip \u2013 Surgery, (95% LCB)",
+    "-15.4% (-25.4%)",
+    "",
+    "0.0012"
+   ],
+   [
+    "Freedom from death, MV surgery or re-op and MR > 1+, n (%)d",
+    "45.1% (37/82)",
+    "68.9% (51/74)",
+    ""
+   ],
+   [
+    "MitraClip \u2013 Surgery, (95% LCB)",
+    "-23.8% (-37.7%)",
+    "",
+    "0.1692"
+   ]
+  ]
+ },
+ {
+  "page": 17,
+  "n_rows": 38,
+  "header": [
+   [
+    "",
+    "Integrated HSR Cohort"
+   ],
+   [
+    "Baseline Characteristic",
+    "% (n/N)"
+   ],
+   [
+    "",
+    "(N = 351)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Integrated HSR Cohort"
+   ],
+   [
+    "Baseline Characteristic",
+    "% (n/N)"
+   ],
+   [
+    "",
+    "(N = 351)"
+   ],
+   [
+    "Age (years), Mean \u00b1 SD (N)",
+    "75.7\u00b110.5 (351)"
+   ],
+   [
+    "Patients over 75 years of age",
+    "58.1% (204/351)"
+   ],
+   [
+    "Female Gender",
+    "39.0% (137/351)"
+   ],
+   [
+    "Coronary Artery Disease",
+    "82.2% (287/349)"
+   ],
+   [
+    "Prior Myocardial Infarction",
+    "50.7% (177/349)"
+   ],
+   [
+    "Atrial Fibrillation History",
+    "68.5% (217/317)"
+   ],
+   [
+    "Prior Stroke",
+    "12.8% (45/351)"
+   ],
+   [
+    "Diabetes",
+    "39.4% (138/350)"
+   ],
+   [
+    "Moderate to Severe Renal Disease",
+    "30.5% (107/351)"
+   ],
+   [
+    "Chronic Obstructive Pulmonary Disease",
+    ""
+   ],
+   [
+    "",
+    "28.9% (101/350)"
+   ],
+   [
+    "(w/ or w/o Home O2)",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "Previous Cardiovascular Surgery",
+    "59.8% (210/351)"
+   ],
+   [
+    "Previous Percutaneous Coronary Intervention",
+    "49.9% (175/331)"
+   ],
+   [
+    "NYHA Class III/IV Heart Failure",
+    "84.9% (298/351)"
+   ],
+   [
+    "Functional MR Etiology",
+    "70.1% (246/351)"
+   ],
+   [
+    "LV Ejection Fraction (%), Mean \u00b1 SD (N)",
+    "47.5 \u00b1 14.2 (318)"
+   ],
+   [
+    "LV Internal Diameter systole (cm), Mean \u00b1 SD (N)",
+    "4.4 \u00b1 1.1 (323)"
+   ],
+   [
+    "Primary Safety Endpoint",
+    ""
+   ],
+   [
+    "Procedural Mortality",
+    "4.8% (17/351)"
+   ],
+   [
+    "97.5% Upper Confidence Bound",
+    "7.6%"
+   ],
+   [
+    "Average STS Predicted Replacement Mortality Risk (determined at",
+    ""
+   ],
+   [
+    "",
+    "11.3%"
+   ],
+   [
+    "enrollment)",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "Average STS Predicted Repair Mortality Risk (calculated",
+    ""
+   ],
+   [
+    "",
+    "7.6%"
+   ],
+   [
+    "retrospectively using STS version 2.61)",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "Major Effectiveness Endpoint",
+    ""
+   ],
+   [
+    "Left Ventricular End Diastolic Volume (Change from baseline)",
+    "-17.9ml"
+   ],
+   [
+    "Left Ventricular Internal Dimension, diastole (Change from baseline)",
+    "-0.2cm"
+   ],
+   [
+    "Left Ventricular End Diastolic Volume (Change from baseline)",
+    "-8.1ml"
+   ],
+   [
+    "Left Ventricular Internal Dimension, systole (Change from baseline)",
+    "-0.1cm"
+   ]
+  ]
+ },
+ {
+  "page": 19,
+  "n_rows": 31,
+  "header": [
+   [
+    "",
+    "Prohibitive Risk DMR"
+   ],
+   [
+    "",
+    "MitraClip Patients"
+   ],
+   [
+    "Baseline Characteristica",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Prohibitive Risk DMR"
+   ],
+   [
+    "",
+    "MitraClip Patients"
+   ],
+   [
+    "Baseline Characteristica",
+    ""
+   ],
+   [
+    "",
+    "% (n/N)"
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N = 127)"
+   ],
+   [
+    "Age (years), Mean\u00b1SD (N)",
+    "82.4\u00b18.7 (127)"
+   ],
+   [
+    "Patients over 75 years of age",
+    "83.5% (106/127)"
+   ],
+   [
+    "Female Gender",
+    "44.9% (57/127)"
+   ],
+   [
+    "Body Mass Index (kg/m2), Mean\u00b1SD (N)",
+    "25.0\u00b15.7 (127)"
+   ],
+   [
+    "Coronary Artery Disease",
+    "72.8% (91/125)"
+   ],
+   [
+    "Prior Myocardial Infarction",
+    "24.4% (31/127)"
+   ],
+   [
+    "Atrial Fibrillation History",
+    "70.5% (86/122)"
+   ],
+   [
+    "Prior Stroke",
+    "10.2% (13/127)"
+   ],
+   [
+    "Diabetes",
+    "29.9% (38/127)"
+   ],
+   [
+    "Moderate to Severe Renal Disease",
+    "28.3% (36/127)"
+   ],
+   [
+    "Cardiomyopathy",
+    "23.6% (30/127)"
+   ],
+   [
+    "Chronic Obstructive Pulmonary Disease",
+    ""
+   ],
+   [
+    "",
+    "31.5% (40/127)"
+   ],
+   [
+    "(w/ or w/o Home O2)",
+    ""
+   ],
+   [
+    "",
+    ""
+   ],
+   [
+    "Hypertension",
+    "88.2% (112/127)"
+   ],
+   [
+    "Previous Cardiovascular Surgery",
+    "48.0% (61/127)"
+   ],
+   [
+    "Previous Percutaneous Coronary Intervention",
+    "33.3% (42/126)"
+   ],
+   [
+    "NYHA Functional Class III/IV Heart Failure",
+    "86.6% (110/127)"
+   ],
+   [
+    "LV Ejection Fraction (%), Mean\u00b1SD (N)",
+    "60.6\u00b19.5 (112)"
+   ],
+   [
+    "LV Internal Diameter, systole (cm), Mean\u00b1SD (N)",
+    "3.4\u00b10.8 (113)"
+   ],
+   [
+    "STS Mortality Risk (determined at enrollment for replacement)b,",
+    ""
+   ],
+   [
+    "",
+    "13.6\u00b17.9 (127)"
+   ],
+   [
+    "Mean\u00b1SD (N)",
+    ""
+   ],
+   [
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 20,
+  "n_rows": 20,
+  "header": [
+   [
+    "",
+    "Patients with STS",
+    "Patients with STS"
+   ],
+   [
+    "",
+    "Replacement Score",
+    "Replacement Score"
+   ],
+   [
+    "Prohibitive Risk Factora",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Patients with STS",
+    "Patients with STS"
+   ],
+   [
+    "",
+    "Replacement Score",
+    "Replacement Score"
+   ],
+   [
+    "Prohibitive Risk Factora",
+    "",
+    ""
+   ],
+   [
+    "",
+    "\uf0b3 8%",
+    "< 8%"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "(N = 101)",
+    "(N = 26)"
+   ],
+   [
+    "Porcelain Aorta",
+    "5.0% (5/101)",
+    "30.8%(8/26)"
+   ],
+   [
+    "Frailty",
+    "9.9% (10/101)",
+    "7.7%(2/26)"
+   ],
+   [
+    "Hostile chest",
+    "15.8% (16/101)",
+    "19.2%(5/26)"
+   ],
+   [
+    "Severe liver disease or cirrhosis",
+    "1.0% (1/101)",
+    "15.4%(4/26)"
+   ],
+   [
+    "Severe pulmonary hypertension",
+    "5.0% (5/101)",
+    "11.5%(3/26)"
+   ],
+   [
+    "Unusual extensive circumstance:",
+    "",
+    ""
+   ],
+   [
+    "RV dysfunction with severe tricuspid regurgitation",
+    "5.0% (5/101)",
+    "0.0% (0/26)"
+   ],
+   [
+    "Chemotherapy for malignancy",
+    "5.0% (5/101)",
+    "3.8%(1/26)"
+   ],
+   [
+    "Major bleeding diathesis",
+    "5.9% (6/101)",
+    "7.7%(2/26)"
+   ],
+   [
+    "Immobility",
+    "4.0% (4/101)",
+    "3.8%(1/26)"
+   ],
+   [
+    "AIDS",
+    "0.0% (0/101)",
+    "3.8%(1/26)"
+   ],
+   [
+    "Severe dementia",
+    "2.0% (2/101)",
+    "7.7%(2/26)"
+   ],
+   [
+    "High risk of aspiration",
+    "3.0% (3/101)",
+    "15.4%(4/26)"
+   ],
+   [
+    "IMA at high risk of injury",
+    "20.8% (21/101)",
+    "15.4%(4/26)b"
+   ]
+  ]
+ },
+ {
+  "page": 20,
+  "n_rows": 8,
+  "header": [
+   [
+    "Follow- up Visit",
+    "# Visits",
+    "# Missed Visit\u2020",
+    "# Deaths before visit",
+    "# Withdrawn before visit",
+    "Not due for visit",
+    "Visit Compliance\u00a7",
+    "",
+    "Clinical",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Follow-up",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Occurred",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Follow- up Visit",
+    "# Visits",
+    "# Missed Visit\u2020",
+    "# Deaths before visit",
+    "# Withdrawn before visit",
+    "Not due for visit",
+    "Visit Compliance\u00a7",
+    "",
+    "Clinical",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Follow-up",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Occurred",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "In\u00a7\u00a7",
+    ""
+   ],
+   [
+    "Baseline",
+    "127",
+    "-",
+    "-",
+    "-",
+    "-",
+    "100%",
+    "100%",
+    "",
+    ""
+   ],
+   [
+    "30-Day",
+    "115",
+    "2",
+    "9",
+    "1",
+    "0",
+    "98.4%",
+    "97.6%",
+    "",
+    ""
+   ],
+   [
+    "12-Month",
+    "91",
+    "2",
+    "30",
+    "4",
+    "0",
+    "98.4%",
+    "95.3%",
+    "",
+    ""
+   ],
+   [
+    "2-Year",
+    "53",
+    "5",
+    "41",
+    "7",
+    "21",
+    "94.9%",
+    "88.7%",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 25,
+  "n_rows": 23,
+  "header": [
+   [
+    "",
+    "",
+    "Duke High Risk"
+   ],
+   [
+    "",
+    "Prohibitive Risk",
+    "DMR"
+   ],
+   [
+    "Baseline Characteristic",
+    "DMR MitraClip",
+    "Medical Therapy"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "Duke High Risk"
+   ],
+   [
+    "",
+    "Prohibitive Risk",
+    "DMR"
+   ],
+   [
+    "Baseline Characteristic",
+    "DMR MitraClip",
+    "Medical Therapy"
+   ],
+   [
+    "",
+    "Cohort",
+    "Cohort"
+   ],
+   [
+    "",
+    "% (n/N)",
+    "% (n/N)"
+   ],
+   [
+    "",
+    "(N = 127)",
+    "(N = 65)"
+   ],
+   [
+    "Age (years), Mean\u00b1SD (N)",
+    "82.4\u00b18.7 (127)",
+    "76.8\u00b111.3 (65)"
+   ],
+   [
+    "Patients over 75 years of age",
+    "83.5% (106/127)",
+    "67.7% (44/65)"
+   ],
+   [
+    "Male Gender",
+    "55.1% (70/127)",
+    "36.9% (24/65)"
+   ],
+   [
+    "Body Mass Index (kg/m2), Mean\u00b1SD (N)",
+    "25.0\u00b15.7 (127)",
+    "25.4\u00b15.0(65)"
+   ],
+   [
+    "Prior Myocardial Infarction",
+    "24.4% (31/127)",
+    "33.8% (22/65)"
+   ],
+   [
+    "Atrial Fibrillation History",
+    "70.5% (86/122)",
+    "58.5% (38/65)"
+   ],
+   [
+    "Prior Stroke",
+    "10.2% (13/127)",
+    "18.5% (12/65)"
+   ],
+   [
+    "COPD with Home Oxygen",
+    "13.4% (17/127)",
+    "6.2% (4/65)"
+   ],
+   [
+    "Hypertension",
+    "88.2% (112/127)",
+    "75.4% (49/65)"
+   ],
+   [
+    "Diabetes",
+    "29.9% (38/127)",
+    "36.9% (24/65)"
+   ],
+   [
+    "Moderate to Severe Renal Disease",
+    "28.3% (36/127)",
+    "20.0% (13/65)"
+   ],
+   [
+    "Previous Cardiovascular Surgery",
+    "48.0% (61/127)",
+    "56.9% (37/65)"
+   ],
+   [
+    "Previous Percutaneous Coronary Intervention",
+    "33.3% (42/126)",
+    "58.5% (38/65)"
+   ],
+   [
+    "NYHA Functional Class III/IV",
+    "86.6% (110/127)",
+    "43.8% (28/65)"
+   ],
+   [
+    "STS Predicted Mortality Risk",
+    "13.2\u00b17.3 (127)",
+    "13.3\u00b19.0"
+   ],
+   [
+    "LV Ejection Fraction (%), Mean\u00b1SD (N)",
+    "60.6\u00b19.5 (112)",
+    "44.9\u00b111.7 (65)"
+   ],
+   [
+    "LV Internal Diameter, systole (cm), Mean\u00b1SD (N)",
+    "3.4\u00b10.8 (113)",
+    "3.4\u00b10.9 (65)"
+   ]
+  ]
+ },
+ {
+  "page": 26,
+  "n_rows": 16,
+  "header": [
+   [
+    "",
+    "Time Post Index",
+    "",
+    "Baseline",
+    "",
+    "",
+    "30 Days",
+    "",
+    "",
+    "6 Months",
+    "",
+    "",
+    "12 Months",
+    ""
+   ],
+   [
+    "",
+    "Procedure",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Prohibitive Risk DMR",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Time Post Index",
+    "",
+    "Baseline",
+    "",
+    "",
+    "30 Days",
+    "",
+    "",
+    "6 Months",
+    "",
+    "",
+    "12 Months",
+    ""
+   ],
+   [
+    "",
+    "Procedure",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Prohibitive Risk DMR",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "MitraClip Patients (N =",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "127)",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "# At Risk",
+    "",
+    "",
+    "127",
+    "",
+    "",
+    "117",
+    "",
+    "",
+    "106",
+    "",
+    "85",
+    ""
+   ],
+   [
+    "",
+    "# Events",
+    "",
+    "",
+    "0",
+    "",
+    "",
+    "8",
+    "",
+    "",
+    "19",
+    "",
+    "31",
+    ""
+   ],
+   [
+    "",
+    "% Event Free",
+    "",
+    "",
+    "100%",
+    "",
+    "",
+    "93.6%",
+    "",
+    "",
+    "84.8%",
+    "",
+    "75.2%",
+    ""
+   ],
+   [
+    "",
+    "95% CIa",
+    "",
+    "",
+    "-",
+    "",
+    "",
+    "[87.6%, 96.8%]",
+    "",
+    "",
+    "[77.2%, 90.0%]",
+    "",
+    "[66.1%, 82.1%]",
+    ""
+   ],
+   [
+    "",
+    "Duke High Risk DMR",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Medical Therapy",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Patients (N = 65)",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "# At Risk",
+    "",
+    "",
+    "65",
+    "",
+    "",
+    "57",
+    "",
+    "",
+    "49",
+    "",
+    "39",
+    ""
+   ],
+   [
+    "",
+    "# Events",
+    "",
+    "",
+    "0",
+    "",
+    "",
+    "7",
+    "",
+    "",
+    "13",
+    "",
+    "19",
+    ""
+   ],
+   [
+    "",
+    "% Event Free",
+    "",
+    "",
+    "100%",
+    "",
+    "",
+    "89.1%",
+    "",
+    "",
+    "79.6%",
+    "",
+    "69.4%",
+    ""
+   ],
+   [
+    "",
+    "95% CIa",
+    "",
+    "",
+    "-",
+    "",
+    "",
+    "[78.5%, 94.7%]",
+    "",
+    "",
+    "[67.4%, 87.6%]",
+    "",
+    "[56.3%, 79.3%]",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 27,
+  "n_rows": 15,
+  "header": [
+   [
+    "",
+    "Baseline",
+    "Dischargea",
+    "12 Months"
+   ],
+   [
+    "MR Severity",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "% (n/N)",
+    "% (n/N)",
+    "% (n/N)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Baseline",
+    "Dischargea",
+    "12 Months"
+   ],
+   [
+    "MR Severity",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "% (n/N)",
+    "% (n/N)",
+    "% (n/N)"
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "0 : None",
+    "0",
+    "1.6% (2/123)",
+    "0"
+   ],
+   [
+    "1+: Mild",
+    "0",
+    "52.0% (64/123)",
+    "36.9% (31/84)"
+   ],
+   [
+    "2+: Moderate",
+    "9.7% (12/124)",
+    "28.5% (35/123)",
+    "46.4% (39/84)"
+   ],
+   [
+    "3+: Moderate-to-severe",
+    "58.9% (73/124)",
+    "13.0% (16/123)",
+    "13.1% (11/84)"
+   ],
+   [
+    "4+: Severe",
+    "31.5% (39/124)",
+    "4.9% (6/123)",
+    "3.6% (3/84)"
+   ],
+   [
+    "Missing",
+    "3",
+    "3",
+    "13"
+   ],
+   [
+    "Death",
+    "0",
+    "1",
+    "30"
+   ],
+   [
+    "MR \u2264 2+ in surviving patients",
+    "9.7% (12/124)",
+    "82.1% (101/123)",
+    "83.3% (70/84)"
+   ],
+   [
+    "MR \u2264 1+ in surviving patients",
+    "0.0% (0/124)",
+    "53.7% (66/123)",
+    "36.9% (31/84)"
+   ],
+   [
+    "Freedom from Death and MR > 2+",
+    "9.7% (12/124)",
+    "81.5% (101/124)",
+    "61.4% (70/114)"
+   ],
+   [
+    "Freedom from Death and MR > 1+",
+    "0.0% (0/124)",
+    "53.2% (66/124)",
+    "27.2% (31/114)"
+   ]
+  ]
+ },
+ {
+  "page": 28,
+  "n_rows": 19,
+  "header": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "Difference",
+    "%Change"
+   ],
+   [
+    "LV Measurement",
+    "N",
+    "Baseline",
+    "12-month",
+    "(12-month -",
+    "(12-month -"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "Baseline)",
+    "Baseline)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "Difference",
+    "%Change"
+   ],
+   [
+    "LV Measurement",
+    "N",
+    "Baseline",
+    "12-month",
+    "(12-month -",
+    "(12-month -"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "Baseline)",
+    "Baseline)"
+   ],
+   [
+    "LVEDV, ml",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Mean\u00b1SD",
+    "69",
+    "125.1\u00b140.1",
+    "108.5\u00b137.9",
+    "-16.6\u00b122.9",
+    "-11.5\u00b117.9"
+   ],
+   [
+    "Median",
+    "",
+    "119.7",
+    "104.7",
+    "-12.3",
+    "-10.2"
+   ],
+   [
+    "95% CIb,c",
+    "",
+    "",
+    "",
+    "(-22.1, -11.1)",
+    "(-15.9, -7.2)"
+   ],
+   [
+    "LVIDd, cm",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Mean\u00b1SD",
+    "80",
+    "5.0\u00b10.6",
+    "4.8\u00b10.6",
+    "-0.2\u00b10.4",
+    "-3.7\u00b18.2"
+   ],
+   [
+    "Median",
+    "",
+    "5.1",
+    "4.9",
+    "-0.2",
+    "-4.0"
+   ],
+   [
+    "95% CIb,c",
+    "",
+    "",
+    "",
+    "(-0.3, -0.1)",
+    "(-5.6, -1.9)"
+   ],
+   [
+    "LVESV, ml",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Mean\u00b1SD",
+    "69",
+    "49.1\u00b124.5",
+    "46.1\u00b121.4",
+    "-3.0\u00b113.7",
+    "-1.3\u00b127.0"
+   ],
+   [
+    "Median",
+    "",
+    "45.7",
+    "41.0",
+    "-1.5",
+    "-2.7"
+   ],
+   [
+    "95% CIb,c",
+    "",
+    "",
+    "",
+    "(-6.3, 0.3)",
+    "(-7.7, 5.2)"
+   ],
+   [
+    "LVIDs, cm",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Mean\u00b1SD",
+    "75",
+    "3.4\u00b10.7",
+    "3.3\u00b10.7",
+    "-0.1\u00b10.5",
+    "-0.2\u00b116.4"
+   ],
+   [
+    "Median",
+    "",
+    "3.2",
+    "3.3",
+    "-0.1",
+    "-2.3"
+   ],
+   [
+    "95% CIb,c",
+    "",
+    "",
+    "",
+    "(-0.2, 0.1)",
+    "(-4.0, 3.6)"
+   ]
+  ]
+ },
+ {
+  "page": 29,
+  "n_rows": 15,
+  "header": [
+   [
+    "",
+    "Baseline",
+    "30 Days",
+    "12 Months"
+   ],
+   [
+    "NYHA Functional Class",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "% (n/N)",
+    "% (n/N)",
+    "% (n/N)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Baseline",
+    "30 Days",
+    "12 Months"
+   ],
+   [
+    "NYHA Functional Class",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "% (n/N)",
+    "% (n/N)",
+    "% (n/N)"
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "I",
+    "2.4% (3/127)",
+    "33.6% (38/113)",
+    "40.5% (34/84)"
+   ],
+   [
+    "II",
+    "11.0% (14/127)",
+    "48.7% (55/113)",
+    "46.4% (39/84)"
+   ],
+   [
+    "III",
+    "63.8% (81/127)",
+    "15.9% (18/113)",
+    "10.7% (9/84)"
+   ],
+   [
+    "IV",
+    "22.8% (29/127)",
+    "1.8% (2/113)",
+    "2.4% (2/84)"
+   ],
+   [
+    "Missing",
+    "0",
+    "5",
+    "13"
+   ],
+   [
+    "Death",
+    "0",
+    "9",
+    "30"
+   ],
+   [
+    "NYHA I/II in surviving patients",
+    "13.4% (17/127)",
+    "82.3% (93/113)",
+    "86.9% (73/84)"
+   ],
+   [
+    "Freedom from Death and",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "13.4% (17/127)",
+    "76.2% (93/122)",
+    "64.0% (73/114)"
+   ],
+   [
+    "NYHA Class III/IV",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 29,
+  "n_rows": 8,
+  "header": [
+   [
+    "",
+    "NYHA Class Change",
+    "",
+    "",
+    "Number of Patients",
+    ""
+   ],
+   [
+    "3 Class Improvement",
+    "",
+    "",
+    "4",
+    "",
+    ""
+   ],
+   [
+    "2 Class Improvement",
+    "",
+    "",
+    "26",
+    "",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "NYHA Class Change",
+    "",
+    "",
+    "Number of Patients",
+    ""
+   ],
+   [
+    "3 Class Improvement",
+    "",
+    "",
+    "4",
+    "",
+    ""
+   ],
+   [
+    "2 Class Improvement",
+    "",
+    "",
+    "26",
+    "",
+    ""
+   ],
+   [
+    "1 Class Improvement",
+    "",
+    "",
+    "43",
+    "",
+    ""
+   ],
+   [
+    "No Change",
+    "",
+    "",
+    "9",
+    "",
+    ""
+   ],
+   [
+    "1 Class Worsening",
+    "",
+    "",
+    "2",
+    "",
+    ""
+   ],
+   [
+    "Death",
+    "",
+    "",
+    "30",
+    "",
+    ""
+   ],
+   [
+    "Missing",
+    "",
+    "",
+    "13",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 30,
+  "n_rows": 17,
+  "header": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "Difference"
+   ],
+   [
+    "Component",
+    "N",
+    "Baseline",
+    "12-month",
+    "(12-month -"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "Baseline)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "",
+    "",
+    "",
+    "Difference"
+   ],
+   [
+    "Component",
+    "N",
+    "Baseline",
+    "12-month",
+    "(12-month -"
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    "Baseline)"
+   ],
+   [
+    "Physical Component",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Summary Score",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Mean\u00b1SD",
+    "73",
+    "33.4\u00b18.6",
+    "39.4\u00b110.5",
+    "6.0\u00b18.6"
+   ],
+   [
+    "Median",
+    "",
+    "32.4",
+    "40.7",
+    "5.6"
+   ],
+   [
+    "95% CI b,c",
+    "",
+    "",
+    "",
+    "(4.0, 8.0)"
+   ],
+   [
+    "Mental Component",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Summary Score",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "Mean\u00b1SD",
+    "73",
+    "46.6\u00b113.4",
+    "52.2\u00b110.2",
+    "5.6\u00b114.0"
+   ],
+   [
+    "Median",
+    "",
+    "49.8",
+    "54.0",
+    "3.2"
+   ],
+   [
+    "95% CI b,c",
+    "",
+    "",
+    "",
+    "(2.3, 8.9)"
+   ]
+  ]
+ },
+ {
+  "page": 32,
+  "n_rows": 5,
+  "header": [
+   [
+    "Component",
+    "Minimally Important Difference",
+    "Completers Analysis"
+   ],
+   [
+    "Physical Component",
+    "SCCa (3.1)",
+    "63.0% (46/73)"
+   ],
+   [
+    "Summary Score",
+    "SEMb (2.2)",
+    "68.5% (50/73)"
+   ]
+  ],
+  "rows": [
+   [
+    "Component",
+    "Minimally Important Difference",
+    "Completers Analysis"
+   ],
+   [
+    "Physical Component",
+    "SCCa (3.1)",
+    "63.0% (46/73)"
+   ],
+   [
+    "Summary Score",
+    "SEMb (2.2)",
+    "68.5% (50/73)"
+   ],
+   [
+    "Mental Component",
+    "SCCa (3.8)",
+    "49.3% (36/73)"
+   ],
+   [
+    "Summary Score",
+    "SEMb (2.7)",
+    "53.4% (39/73)"
+   ]
+  ]
+ },
+ {
+  "page": 32,
+  "n_rows": 11,
+  "header": [
+   [
+    "",
+    "12 months",
+    "Post-discharge through"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Pre-enrollment",
+    "12 months"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "12 months",
+    "Post-discharge through"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "Pre-enrollment",
+    "12 months"
+   ],
+   [
+    "",
+    "",
+    ""
+   ],
+   [
+    "# Patients for Analysis",
+    "127",
+    "120"
+   ],
+   [
+    "# Patients with Events",
+    "48",
+    "13"
+   ],
+   [
+    "# Events",
+    "85",
+    "17"
+   ],
+   [
+    "Follow-up (Patient-Years)",
+    "127",
+    "97"
+   ],
+   [
+    "Ratea",
+    "0.67",
+    "0.18"
+   ],
+   [
+    "(95% Two-sided CI a,b)",
+    "(0.54, 0.83)",
+    "(0.11, 0.28)"
+   ],
+   [
+    "# days hospitalized (Mean\u00b1SD)",
+    "6.0\u00b14.5",
+    "5.9\u00b13.8"
+   ]
+  ]
+ },
+ {
+  "page": 33,
+  "n_rows": 8,
+  "header": [
+   [
+    "Effectiveness \u00a7 Measure",
+    "",
+    "Prohibitive Risk DMR",
+    ""
+   ],
+   [
+    "",
+    "",
+    "MitraClip Cohort",
+    ""
+   ],
+   [
+    "",
+    "",
+    "(N=127)",
+    ""
+   ]
+  ],
+  "rows": [
+   [
+    "Effectiveness \u00a7 Measure",
+    "",
+    "Prohibitive Risk DMR",
+    ""
+   ],
+   [
+    "",
+    "",
+    "MitraClip Cohort",
+    ""
+   ],
+   [
+    "",
+    "",
+    "(N=127)",
+    ""
+   ],
+   [
+    "Improvement in LVEDV at 1 year",
+    "-17\u00b123",
+    "",
+    ""
+   ],
+   [
+    "Improvement in LVESV at 1 year",
+    "-3\u00b114",
+    "",
+    ""
+   ],
+   [
+    "Improvement in SF-36 PCS at 1 year",
+    "6.0\u00b18.6",
+    "",
+    ""
+   ],
+   [
+    "Improvement in SF-36 MCS at 1 year",
+    "5.6\u00b114.0",
+    "",
+    ""
+   ],
+   [
+    "NYHA Class III or IV: Baseline \uf0ae 1 year",
+    "85% \uf0ae 13%",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "page": 33,
+  "n_rows": 11,
+  "header": [
+   [
+    "",
+    "Baseline",
+    "12 Months",
+    "2 Years"
+   ],
+   [
+    "MR Severity",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "% (n/N)",
+    "% (n/N)",
+    "% (n/N)"
+   ]
+  ],
+  "rows": [
+   [
+    "",
+    "Baseline",
+    "12 Months",
+    "2 Years"
+   ],
+   [
+    "MR Severity",
+    "",
+    "",
+    ""
+   ],
+   [
+    "",
+    "% (n/N)",
+    "% (n/N)",
+    "% (n/N)"
+   ],
+   [
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
+    "0 : None",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "1+: Mild",
+    "0",
+    "36.9% (31/84)",
+    "35.0% (14/40)"
+   ],
+   [
+    "2+: Moderate",
+    "9.7% (12/124)",
+    "46.4% (39/84)",
+    "47.5% (19/40)"
+   ],
+   [
+    "3+: Moderate-to-severe",
+    "58.9% (73/124)",
+    "13.1% (11/84)",
+    "15.0% (6/40)"
+   ],
+   [
+    "4+: Severe",
+    "31.5% (39/124)",
+    "3.6% (3/84)",
+    "2.5% (1/40)"
+   ],
+   [
+    "MR \u2264 2+ in surviving patients",
+    "9.7% (12/124)",
+    "83.3% (70/84)",
+    "82.5% (33/40)"
+   ],
+   [
+    "MR \u2264 1+ in surviving patients",
+    "0.0% (0/124)",
+    "36.9% (31/84)",
+    "35.0% (14/40)"
+   ]
+  ]
+ }
+]
