@@ -366,3 +366,7 @@ Zenodo record published: https://zenodo.org/records/25858342, DOI 10.5281/zenodo
 ## v1.7 — DOI versions
 
 Zenodo v2 published: https://zenodo.org/records/25858436, DOI 10.5281/zenodo.25858436, file shd-public-v2.0.zip 41,326,269 bytes (same as local). Concept DOI 10.5281/zenodo.25858341 now cited in the header and Data and code availability, with the version DOIs listed. Zenodo shows 'Version v2' from the version count although the Version field is empty (v1 also had it empty); the keyword 'randomised control trials' typo carried over to v2.
+
+## v1.8 — competing interests disclosed
+
+The author is an employee of Abbott (structural heart). The Declarations line 'The author declares no competing interests' was replaced with a disclosure naming the six of 17 screened trials that involve Abbott devices (MitraClip: EVEREST II, COAPT, CLASP IID; Amplatzer PFO Occluder: RESPECT; Portico: PORTICO; TriClip: TRILUMINATE) and stating the work is in the author's own time, not sanctioned by Abbott, no Abbott funding/data/support and no Abbott role.
