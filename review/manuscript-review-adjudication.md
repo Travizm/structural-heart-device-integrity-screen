@@ -354,3 +354,7 @@ Author ORCID iD 0009-0007-0610-1442 (registered 1 January 2027) added to the byl
   internal files dropped (COST_ESTIMATE.md, cost_estimate.json, token_cost_model.py, deposit_github.sh,
   zotero_*.py, Rplots.pdf, debug_cat_all*.R, test_si_cat_all.R, probe_*.py, summarise_d.py);
   absolute working paths in scripts replaced by repository-relative paths.
+
+## v1.5 — two limitations added
+
+Limitations now also state: the study was not preregistered (§2.3); and single author with no independent human re-extraction (the extraction audit, §2.2, is a scripted check), with the analysis AI-assisted throughout (§7).

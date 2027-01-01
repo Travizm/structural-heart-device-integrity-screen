@@ -198,6 +198,8 @@ What would strengthen the result: the supplement types that publish no SSED (35 
 - No post-baseline outcome checks, no image or text checks in this study.
 - Power (simulation, 2,000 replicates per cell, p-values independent): the per-trial false-flag rate under the null is 0.05 (0.0515 at k = 22), and 0.55 of simulated 17-trial corpora flag at least one trial by chance. For a tampered baseline table whose p-values follow Beta(a,1) with mean p = 0.40 the flag rule detects 39% of trials at k = 15, 51% at k = 22, 75% at k = 40 and 95% at k = 76; at mean p = 0.35 the rates are 70%, 84%, 97% and 100%, and at 0.45 they are 14% to 43%. So the screen detects gross distortion (mean p around 0.35 or lower in a moderate-sized table) and is underpowered for smaller shifts; in the simulation a pooled D over the 96 simulated continuous p-values, and the any-trial-flagged test over 17 trials, both reach power 1.0 at mean p = 0.35 (the paper's own pooled test uses 505 variables and was not simulated). The simulation assumes independent p-values, so the trial-level figures are optimistic.
 - The exclusion of rows (42 of 547) depended on their observed p-values.
+- The study was not preregistered (§2.3); the screen definition, the flag rule and the analysis choices were fixed while the work was in progress, and the review record (`review/`) is the trace of what changed and why.
+- Single author: no independent human re-extraction or re-coding of the baseline tables (the extraction audit, §2.2, is a scripted 98-row comparison against the SSED text), and the analysis was AI-assisted throughout (§7).
 
 ## 6. Conclusion
 
