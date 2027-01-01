@@ -7,13 +7,13 @@ baseline-distribution study of 17 randomised trials from FDA premarket summaries
 Author: Travis Driessen — ORCID
 [0009-0007-0610-1442](https://orcid.org/0009-0007-0610-1442).
 
-Read the paper: `manuscript.html` (rendered) or `manuscript.md` (source).
+Read the paper: `preprint.pdf` (16 pp., the file to upload to a preprint server), `manuscript.html` (rendered) or `manuscript.md` (source).
 
 ## What is here
 
 | path | what |
 |---|---|
-| `manuscript.md`, `manuscript.html`, `manuscript.css` | the preprint (4 tables, 2 figures) |
+| `preprint.pdf`, `manuscript.md`, `manuscript.html`, `manuscript.css` | the preprint (4 tables, 2 figures) |
 | `STROBE_checklist.md` | STROBE cross-sectional checklist mapped to the manuscript |
 | `evidence/` | extracted baseline statistics, per-trial screen results, `reappraised` outputs, extraction audit, exclusion log, population labels, supplement classification, power simulation |
 | `sseds/`, `sseds_supp/` | the 14 original and 17 supplemental FDA Summary of Safety and Effectiveness Data (public documents) |
