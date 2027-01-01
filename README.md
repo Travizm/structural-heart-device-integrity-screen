@@ -2,7 +2,7 @@
 
 Preprint: **Statistical integrity screening of pivotal structural-heart device trials: a
 baseline-distribution study of 17 randomised trials from FDA premarket summaries**
-(v1.0, 1 January 2027 — not peer reviewed).
+(v1.0, 1 January 2027 — not peer reviewed). DOI: [10.5281/zenodo.25858342](https://doi.org/10.5281/zenodo.25858342) · archived at https://zenodo.org/records/25858342
 
 Author: Travis Driessen — ORCID
 [0009-0007-0610-1442](https://orcid.org/0009-0007-0610-1442).

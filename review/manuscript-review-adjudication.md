@@ -358,3 +358,7 @@ Author ORCID iD 0009-0007-0610-1442 (registered 1 January 2027) added to the byl
 ## v1.5 — two limitations added
 
 Limitations now also state: the study was not preregistered (§2.3); and single author with no independent human re-extraction (the extraction audit, §2.2, is a scripted check), with the analysis AI-assisted throughout (§7).
+
+## v1.6 — DOI added
+
+Zenodo record published: https://zenodo.org/records/25858342, DOI 10.5281/zenodo.25858342 (concept DOI 10.5281/zenodo.25858341); one file, shd-public-v1.0.zip, 41,325,289 bytes — byte-identical in size to the local v1.5 zip. DOI added to the header line and to Data and code availability; README carries it too.
