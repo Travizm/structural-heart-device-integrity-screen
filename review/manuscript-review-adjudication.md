@@ -370,3 +370,7 @@ Zenodo v2 published: https://zenodo.org/records/25858436, DOI 10.5281/zenodo.258
 ## v1.8 — competing interests disclosed
 
 The author is an employee of Abbott (structural heart). The Declarations line 'The author declares no competing interests' was replaced with a disclosure naming the six of 17 screened trials that involve Abbott devices (MitraClip: EVEREST II, COAPT, CLASP IID; Amplatzer PFO Occluder: RESPECT; Portico: PORTICO; TriClip: TRILUMINATE) and stating the work is in the author's own time, not sanctioned by Abbott, no Abbott funding/data/support and no Abbott role.
+
+## v1.9 — concept DOI only in the text
+
+A version DOI printed in the file goes stale the moment a new version is published (the v3 text would have cited the v2 DOI). The header and Data and code availability now cite the concept DOI 10.5281/zenodo.25858341 only; the version DOIs live in the Zenodo record metadata, the README and ORCID.
