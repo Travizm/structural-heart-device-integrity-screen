@@ -362,3 +362,7 @@ Limitations now also state: the study was not preregistered (§2.3); and single 
 ## v1.6 — DOI added
 
 Zenodo record published: https://zenodo.org/records/25858342, DOI 10.5281/zenodo.25858342 (concept DOI 10.5281/zenodo.25858341); one file, shd-public-v1.0.zip, 41,325,289 bytes — byte-identical in size to the local v1.5 zip. DOI added to the header line and to Data and code availability; README carries it too.
+
+## v1.7 — DOI versions
+
+Zenodo v2 published: https://zenodo.org/records/25858436, DOI 10.5281/zenodo.25858436, file shd-public-v2.0.zip 41,326,269 bytes (same as local). Concept DOI 10.5281/zenodo.25858341 now cited in the header and Data and code availability, with the version DOIs listed. Zenodo shows 'Version v2' from the version count although the Version field is empty (v1 also had it empty); the keyword 'randomised control trials' typo carried over to v2.

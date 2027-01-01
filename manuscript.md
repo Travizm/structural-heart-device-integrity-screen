@@ -1,6 +1,6 @@
 # Statistical integrity screening of pivotal structural-heart device trials: a baseline-distribution study of 17 randomised trials from FDA premarket summaries
 
-**Preprint v1.0 — 1 January 2027** — short report; not peer reviewed. DOI: [10.5281/zenodo.25858342](https://doi.org/10.5281/zenodo.25858342). Affiliation: independent researcher, Brisbane. AI-use and review process in §7; CRediT author statement; SHA-256 manifest (`SHA256SUMS`); the review record is in `review/manuscript-review-adjudication.md`; code, data and the source SSEDs: https://github.com/Travizm/structural-heart-device-integrity-screen
+**Preprint v1.0 — 1 January 2027** — short report; not peer reviewed. DOI: [10.5281/zenodo.25858341](https://doi.org/10.5281/zenodo.25858341) (all versions; this version [10.5281/zenodo.25858436](https://doi.org/10.5281/zenodo.25858436)). Affiliation: independent researcher, Brisbane. AI-use and review process in §7; CRediT author statement; SHA-256 manifest (`SHA256SUMS`); the review record is in `review/manuscript-review-adjudication.md`; code, data and the source SSEDs: https://github.com/Travizm/structural-heart-device-integrity-screen
 
 **Author:** Travis Driessen¹ (ORCID [0009-0007-0610-1442](https://orcid.org/0009-0007-0610-1442))
 ¹ Independent researcher, Brisbane, Queensland, Australia.
@@ -219,7 +219,7 @@ The draft was then reviewed by three further models under a scripted adversarial
 
 ## Data and code availability
 
-FDA SSEDs are public: `sseds/` (14) and `sseds_supp/` (17). Derived data, the extraction and analysis scripts, the exclusion log and the figure files are in the repository https://github.com/Travizm/structural-heart-device-integrity-screen (`evidence/`, `figures/`, scripts in §2.4); archived at Zenodo, DOI [10.5281/zenodo.25858342](https://doi.org/10.5281/zenodo.25858342). No proprietary data.
+FDA SSEDs are public: `sseds/` (14) and `sseds_supp/` (17). Derived data, the extraction and analysis scripts, the exclusion log and the figure files are in the repository https://github.com/Travizm/structural-heart-device-integrity-screen (`evidence/`, `figures/`, scripts in §2.4); archived at Zenodo, DOI [10.5281/zenodo.25858341](https://doi.org/10.5281/zenodo.25858341) (all versions; v1 [10.5281/zenodo.25858342](https://doi.org/10.5281/zenodo.25858342); v2 [10.5281/zenodo.25858436](https://doi.org/10.5281/zenodo.25858436)). No proprietary data.
 
 ## Figure legends
 
